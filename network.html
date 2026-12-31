@@ -453,6 +453,34 @@ function flash(msg){
   clearTimeout(el._t); el._t = setTimeout(() => { el.style.display = "none"; }, 3600);
 }
 
+let _suppressHistory = false;
+function pushRoute(hash, stateObj){
+  if (_suppressHistory) return;
+  const target = "#" + hash;
+  if (location.hash === target) return;
+  try { history.pushState(stateObj || { hash }, "", target); } catch (e) {}
+}
+function applyRouteFromHash(){
+  const raw = (location.hash || "").replace(/^#/, "");
+  _suppressHistory = true;
+  try {
+    if (!raw || raw === "clusters") { showLanding(); return; }
+    if (raw === "overview") { showOverview(); return; }
+    if (raw === "grid") { showClusterGrid(); return; }
+    if (raw === "islands") { showIslands(); return; }
+    const parts = raw.split("/");
+    if (parts[0] === "cluster" && parts[1] !== undefined) { showCluster(Number(parts[1]), parts[2] ? decodeURIComponent(parts[2]) : undefined); return; }
+    if (parts[0] === "sub" && parts[2] !== undefined) { showSub(Number(parts[1]), Number(parts[2]), parts[3] ? decodeURIComponent(parts[3]) : undefined); return; }
+    if (parts[0] === "subsub" && parts[3] !== undefined) { showSubSub(Number(parts[1]), Number(parts[2]), Number(parts[3]), parts[4] ? decodeURIComponent(parts[4]) : undefined); return; }
+    if (parts[0] === "subgrid" && parts[1] !== undefined) { showSubGrid(Number(parts[1])); return; }
+    if (parts[0] === "ego" && parts[1]) { showEgo(decodeURIComponent(parts[1])); return; }
+    if (parts[0] === "complex" && parts[1]) { focusAF3Complex(decodeURIComponent(parts[1])); return; }
+    showLanding();
+  } finally {
+    _suppressHistory = false;
+  }
+}
+
 async function boot(){
   try {
     const [mRes, nRes, eRes, lRes] = await Promise.all([
@@ -482,7 +510,13 @@ async function boot(){
     renderLandingCards();
     initEvents();
     document.getElementById("loading").style.display = "none";
-    showLanding();
+    window.addEventListener("popstate", () => applyRouteFromHash());
+    if (location.hash && location.hash !== "#") {
+      applyRouteFromHash();
+    } else {
+      try { history.replaceState({ hash: "clusters" }, "", "#clusters"); } catch (e) {}
+      _suppressHistory = true; showLanding(); _suppressHistory = false;
+    }
   } catch (err) {
     document.getElementById("loading").innerHTML =
       '<div style="max-width:460px;text-align:center;padding:20px;font-size:13.5px;color:#b91c1c"><b>Could not load network data.</b><br><br>' +
@@ -587,6 +621,7 @@ function setBreadcrumb(parts){
 }
 
 function showLanding(){
+  pushRoute("clusters");
   viewMode = "landing";
   document.getElementById("landing").style.display = "block";
   document.getElementById("grid-view").style.display = "none";
@@ -605,6 +640,7 @@ function showNetView(){
 }
 
 function showOverview(){
+  pushRoute("overview");
   setActiveTab("tab-full");
   netState = { level: "overview", ci: -1, si: -1, ssi: -1, title: "Full Network Atlas", theme: META.n_clusters + " biological theme clusters", geneIds: null, egoId: null };
   RULE.colorMode = "group";
@@ -616,6 +652,7 @@ function showOverview(){
 
 function showCluster(ci, focusNodeId){
   const c = META.clusters[ci]; if (!c) return;
+  pushRoute("cluster/" + ci + (focusNodeId ? "/" + encodeURIComponent(focusNodeId) : ""));
   setActiveTab("");
   netState = { level: "cluster", ci, si: -1, ssi: -1, title: c.label + " \u00b7 " + c.hub, theme: c.theme, geneIds: null, egoId: null };
   RULE.colorMode = c.n_subclusters > 1 ? "sub" : "group";
@@ -631,6 +668,7 @@ function showCluster(ci, focusNodeId){
 function showSub(ci, si, focusNodeId){
   const c = META.clusters[ci]; if (!c) return;
   const s = c.subclusters[si]; if (!s) return;
+  pushRoute("sub/" + ci + "/" + si + (focusNodeId ? "/" + encodeURIComponent(focusNodeId) : ""));
   setActiveTab("");
   netState = { level: "sub", ci, si, ssi: -1, title: s.label + " \u00b7 " + s.hub, theme: s.theme || c.theme, geneIds: null, egoId: null };
   RULE.colorMode = s.has_subsub ? "sub" : "group";
@@ -648,6 +686,7 @@ function showSubSub(ci, si, ssi, focusNodeId){
   const c = META.clusters[ci]; if (!c) return;
   const s = c.subclusters[si]; if (!s) return;
   const ss = s.subsubs[ssi]; if (!ss) return;
+  pushRoute("subsub/" + ci + "/" + si + "/" + ssi + (focusNodeId ? "/" + encodeURIComponent(focusNodeId) : ""));
   setActiveTab("");
   netState = { level: "subsub", ci, si, ssi, title: ss.label + " \u00b7 " + ss.hub, theme: ss.theme || s.theme, geneIds: null, egoId: null };
   RULE.colorMode = "group";
@@ -663,6 +702,7 @@ function showSubSub(ci, si, ssi, focusNodeId){
 }
 
 function showIslands(focusNodeId){
+  pushRoute("islands");
   setActiveTab("");
   netState = { level: "islands", ci: -1, si: -1, ssi: -1, title: "Small Islands", theme: META.islands.n_components + " small disconnected interaction groups", geneIds: null, egoId: null };
   RULE.colorMode = "group";
@@ -674,6 +714,7 @@ function showIslands(focusNodeId){
 
 function showEgo(nodeId){
   const n = nodeById.get(nodeId); if (!n) return;
+  pushRoute("ego/" + encodeURIComponent(nodeId));
   const set = new Set([nodeId]);
   (allAdj.get(nodeId) || []).forEach(e => { if (edgePasses(e)) { set.add(e.u); set.add(e.v); } });
   setActiveTab("");
@@ -688,6 +729,7 @@ function showEgo(nodeId){
 
 /* ── Grid views (Cluster Grid & Sub-cluster Grid) ── */
 function showClusterGrid(){
+  pushRoute("grid");
   viewMode = "grid";
   document.getElementById("landing").style.display = "none";
   document.getElementById("net-view").style.display = "none";
@@ -711,6 +753,7 @@ function showClusterGrid(){
 
 function showSubGrid(ci){
   const c = META.clusters[ci]; if (!c) return;
+  pushRoute("subgrid/" + ci);
   viewMode = "grid";
   document.getElementById("landing").style.display = "none";
   document.getElementById("net-view").style.display = "none";
@@ -1447,13 +1490,17 @@ function selectComplex(fam){
 
 function focusAF3Complex(fam){
   const c = META.complexes[fam]; if (!c) return;
+  pushRoute("complex/" + encodeURIComponent(fam));
   // Find majority cluster for this complex; if all in one cluster, open that cluster, else open Overview!
   const ciCounts = new Map();
   c.genes.forEach(g => { const n = nodeById.get(g); if (n && n.ci >= 0) ciCounts.set(n.ci, (ciCounts.get(n.ci)||0) + 1); });
   let bestCi = -1, bestCnt = 0;
   ciCounts.forEach((cnt, ci) => { if (cnt > bestCnt) { bestCnt = cnt; bestCi = ci; } });
+  const prevSuppress = _suppressHistory;
+  _suppressHistory = true;
   if (bestCi >= 0 && bestCnt >= c.genes.length - 1) showCluster(bestCi);
   else showOverview();
+  _suppressHistory = prevSuppress;
   selectComplex(fam);
 }
 
