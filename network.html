@@ -555,20 +555,18 @@ async function boot(){
     initEvents();
     window.addEventListener("popstate", () => applyRouteFromHash());
 
-    // Start silent background prefetch of Stage 2 (529 KB gzip) immediately!
-    const bgGraph = ensureGraphLoaded();
-
     const rawHash = (location.hash || "").replace(/^#/, "");
     if (rawHash && rawHash !== "clusters") {
-      // Deep link into a canvas/grid view -> wait for Stage 2 before hiding spinner
-      await bgGraph;
+      // Deep link into a canvas/grid view -> load Stage 2 immediately before hiding spinner
+      await ensureGraphLoaded();
       document.getElementById("loading").style.display = "none";
       applyRouteFromHash();
     } else {
-      // Normal landing -> HIDE SPINNER INSTANTLY (0 blocking wait on edges/layouts!)
+      // Normal landing -> HIDE SPINNER INSTANTLY (0 blocking wait on edges/layouts!), then prefetch Stage 2
       try { history.replaceState({ hash: "clusters" }, "", "#clusters"); } catch (e) {}
       _suppressHistory = true; showLanding(); _suppressHistory = false;
       document.getElementById("loading").style.display = "none";
+      setTimeout(() => { ensureGraphLoaded().catch(() => {}); }, 80);
     }
   } catch (err) {
     document.getElementById("loading").innerHTML =
