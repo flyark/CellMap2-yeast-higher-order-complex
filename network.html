@@ -96,7 +96,7 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family
 .ccard-id{font-family:var(--mono);font-size:12.5px;font-weight:700;padding:1px 7px;border-radius:5px;color:#fff;flex:0 0 auto}
 .ccard-hub{font-family:var(--mono);font-size:12.5px;font-weight:600;color:var(--ink2)}
 .ccard-3d{font-family:var(--mono);font-size:11px;font-weight:600;padding:2px 7px;border-radius:99px;background:var(--af3-bg);color:var(--af3);border:1px solid #d5c1fb;white-space:nowrap}
-.ccard-theme{font-size:13.5px;font-weight:600;color:var(--ink);line-height:1.35}
+.ccard-theme{font-size:13.5px;font-weight:600;color:var(--ink);line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ccard-meta{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
 .kn-bar{height:5px;border-radius:3px;background:var(--novel-bg);overflow:hidden;display:flex;margin-top:2px}
 .kn-bar .k{background:var(--known)} .kn-bar .n{background:#3b82c4}
@@ -142,8 +142,11 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family
 
 /* GO enrichment tabs */
 .go-tabs{display:flex;gap:4px;margin-bottom:7px}
-.go-tab{flex:1;padding:4px;font-family:var(--mono);font-size:11px;font-weight:600;border:1px solid var(--hair2);border-radius:5px;background:var(--surface);color:var(--ink2);cursor:pointer;text-align:center}
+.go-tab{flex:1;padding:4px;font-family:var(--mono);font-size:11px;font-weight:600;border:1px solid var(--hair2);border-radius:5px;background:var(--surface);color:var(--ink2);cursor:pointer;text-align:center;white-space:nowrap}
 .go-tab.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.go-tab.dim{opacity:0.42}
+.fpr-pill{font-family:var(--mono);font-size:10.5px;font-weight:600;padding:1px 5px;border-radius:4px}
+.fpr1{background:#f3e8ff;color:#6b21a8} .fpr5{background:#e6f0fc;color:#1e4e8c} .fpr10{background:#fef3c7;color:#92400e} .fpr0{background:var(--surface2);color:var(--muted)}
 .go-item{margin-bottom:7px}
 .go-top{display:flex;justify-content:space-between;gap:6px;font-size:11.5px;color:var(--ink);line-height:1.3}
 .go-p{font-family:var(--mono);font-size:10.5px;color:var(--brand);font-weight:600;white-space:nowrap}
@@ -358,8 +361,10 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family
             <button class="cbtn on" data-fpr="10">10%</button>
             <button class="cbtn" data-fpr="5">5%</button>
             <button class="cbtn" data-fpr="1">1%</button>
-            <button class="cbtn on" data-gate="or" title="Best iLIS or Average iLIS passes cutoff">OR</button>
-            <button class="cbtn" data-gate="and" title="Both Best iLIS and Average iLIS pass cutoff">AND</button>
+            <button class="cbtn on" data-gate="or" title="Best iLIS or Avg iLIS passes cutoff">OR</button>
+            <button class="cbtn" data-gate="and" title="Both Best iLIS and Avg iLIS pass cutoff">AND</button>
+            <button class="cbtn" data-gate="best" title="Best iLIS only">Best</button>
+            <button class="cbtn" data-gate="avg" title="Avg iLIS only">Avg</button>
           </span>
           <span class="cg">
             <span class="cg-lbl">Type</span>
@@ -382,6 +387,9 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family
             <button class="cbtn on" data-cross="faint" title="Faint inter-cluster edges (3%)">Faint</button>
             <button class="cbtn" data-cross="off" title="Hide inter-cluster edges">Off</button>
             <button class="cbtn" data-cross="normal" title="Normal inter-cluster edges">On</button>
+          </span>
+          <span class="cg" id="edge-lbl-cg" style="display:none">
+            <label style="display:inline-flex;align-items:center;gap:4px;cursor:pointer;font-family:var(--mono);font-size:10.5px;color:var(--ink2)" title="Show Best iLIS values on edges in focused subviews"><input type="checkbox" id="edgeLblChk">Show iLIS</label>
           </span>
           <span class="cg">
             <button class="cbtn" onclick="fitView()" title="Reset zoom and pan">Fit</button>
@@ -443,7 +451,7 @@ let resLoaded = false, resPromise = null, RESIDUES = null;
 // Active viewer state
 let viewMode = "landing";     // landing | grid | net
 let netState = { level: "overview", ci: -1, si: -1, ssi: -1, title: "", theme: "", geneIds: null, egoId: null };
-let RULE = { fpr: "10", gate: "or", ev: "all", colorMode: "group", edgeOpacity: 0.22, crossMode: "faint" };
+let RULE = { fpr: "10", gate: "or", ev: "all", colorMode: "group", edgeOpacity: 0.22, crossMode: "faint", showEdgeScore: false };
 let activeNodes = [], activeEdges = [], activeById = new Map(), activeNbrs = new Map(), activePos = new Map();
 let centroids = [];
 let selected = null, hovered = null, hoveredGroup = null, complexOverlay = null;
@@ -633,7 +641,7 @@ function renderLandingCards(){
         '<div style="display:flex;align-items:center;gap:7px"><span class="ccard-id" style="background:' + c.color + '">' + c.label + '</span><span class="ccard-hub">' + c.hub + '</span></div>' +
         (c.af3.length ? '<span class="ccard-3d">' + c.af3.length + ' 3D</span>' : '') +
       '</div>' +
-      '<div class="ccard-theme">' + (c.theme || "Unannotated cluster") + '</div>' +
+      '<div class="ccard-theme" title="' + (c.theme || "") + '">' + (c.theme || "Unannotated cluster") + '</div>' +
       '<div class="ccard-meta">' + c.n_nodes + ' proteins &middot; ' + c.n_edges.toLocaleString() + ' PPIs &middot; ' + subTxt + '</div>' +
       '<div class="kn-bar" title="' + kPct + '% known, ' + nPct + '% novel"><div class="k" style="width:' + kPct + '%"></div><div class="n" style="width:' + nPct + '%"></div></div>' +
       '<div class="ccard-kn-lbl"><span>Known ' + kPct + '%</span><span>Novel ' + nPct + '%</span></div>' +
@@ -896,7 +904,10 @@ function drawMiniCanvas(cv, ns, lay, colFn){
 /* ── Active Graph Computation ── */
 function edgePasses(e){
   const [b, a] = CUT[RULE.fpr];
-  const scoreOk = RULE.gate === "or" ? (e.iLIS >= b || e.avg >= a) : (e.iLIS >= b && e.avg >= a);
+  const scoreOk = RULE.gate === "or" ? (e.iLIS >= b || e.avg >= a)
+    : RULE.gate === "and" ? (e.iLIS >= b && e.avg >= a)
+    : RULE.gate === "best" ? (e.iLIS >= b)
+    : (e.avg >= a);
   if (!scoreOk) return false;
   if (RULE.ev === "known" && !e.k) return false;
   if (RULE.ev === "novel" && e.k) return false;
@@ -985,8 +996,9 @@ function loadActiveGraph(focusNodeId){
     });
   }
 
-  // Show Inter-cluster edge toggle only in Overview
+  // Show Inter-cluster toggle only in Overview; Show iLIS edge labels only in focused subviews
   document.getElementById("cross-cg").style.display = netState.level === "overview" ? "inline-flex" : "none";
+  document.getElementById("edge-lbl-cg").style.display = netState.level !== "overview" ? "inline-flex" : "none";
   updateRuleCaption();
   renderSidebar();
   fitView();
@@ -1004,8 +1016,10 @@ function loadActiveGraph(focusNodeId){
 
 function updateRuleCaption(){
   const [b, a] = CUT[RULE.fpr];
-  document.getElementById("rule-text").textContent =
-    "Best \u2265 " + b.toFixed(3) + (RULE.gate === "or" ? " or " : " and ") + "Avg \u2265 " + a.toFixed(3) + " (FPR " + RULE.fpr + "%)";
+  const txt = RULE.gate === "best" ? ("Best iLIS \u2265 " + b.toFixed(3))
+    : RULE.gate === "avg" ? ("Avg iLIS \u2265 " + a.toFixed(3))
+    : ("Best iLIS \u2265 " + b.toFixed(3) + (RULE.gate === "or" ? " or " : " and ") + "Avg iLIS \u2265 " + a.toFixed(3));
+  document.getElementById("rule-text").textContent = txt + " (FPR " + RULE.fpr + "%)";
 }
 
 function renderSidebar(){
@@ -1021,22 +1035,17 @@ function renderSidebar(){
   const kPct = activeEdges.length ? Math.round(100 * nKnown / activeEdges.length) : 0;
   sbStats.textContent = activeNodes.length.toLocaleString() + " proteins \u00b7 " + activeEdges.length.toLocaleString() + " edges (" + kPct + "% known)";
 
-  // Action buttons in sidebar header
+  // Action buttons in sidebar header (no redundant duplicates of top tabs/breadcrumbs)
   let btns = "";
-  if (netState.level === "cluster") {
-    btns += '<button class="sb-btn" onclick="showLanding()">&larr; All Clusters</button>';
-    if (META.clusters[netState.ci].n_subclusters > 1) btns += '<button class="sb-btn" onclick="showSubGrid(' + netState.ci + ')">Sub-cluster Grid</button>';
+  if (netState.level === "cluster" && META.clusters[netState.ci].n_subclusters > 1) {
+    btns += '<button class="sb-btn" onclick="showSubGrid(' + netState.ci + ')">Sub-cluster Grid</button>';
   } else if (netState.level === "sub") {
     btns += '<button class="sb-btn" onclick="showCluster(' + netState.ci + ')">&larr; ' + META.clusters[netState.ci].label + '</button>';
   } else if (netState.level === "subsub") {
     btns += '<button class="sb-btn" onclick="showSub(' + netState.ci + ',' + netState.si + ')">&larr; ' + META.clusters[netState.ci].subclusters[netState.si].label + '</button>';
-  } else if (netState.level !== "overview") {
-    btns += '<button class="sb-btn" onclick="showLanding()">&larr; All Clusters</button>';
-  } else {
-    btns += '<button class="sb-btn" onclick="showLanding()">&larr; Cluster Cards</button>';
-    btns += '<button class="sb-btn" onclick="showClusterGrid()">Cluster Grid</button>';
   }
   sbBtns.innerHTML = btns;
+  sbBtns.style.display = btns ? "flex" : "none";
 
   // Sidebar body sections
   let html = "";
@@ -1084,11 +1093,16 @@ function renderSidebar(){
     curGO = ss.go; curAF3 = ss.af3;
   }
 
-  // GO enrichment widget
+  // GO enrichment widget (compact 1-line tabs with counts, dimmed when 0)
   if (curGO) {
+    const defNs = ["bp","mf","cc"].find(ns => (curGO[ns]||[]).length > 0) || "bp";
+    const tabHtml = ["bp","mf","cc"].map(ns => {
+      const cnt = (curGO[ns]||[]).length;
+      return '<button class="go-tab' + (ns === defNs ? ' on' : '') + (cnt === 0 ? ' dim' : '') + '" onclick="switchGOTab(this,\'' + ns + '\')">' + ns.toUpperCase() + ' (' + cnt + ')</button>';
+    }).join("");
     html += '<div class="sb-sec"><div class="sb-sec-hdr"><span>SGD GO Enrichment</span><span>&minus;log10 FDR</span></div>' +
-      '<div class="go-tabs"><button class="go-tab on" onclick="switchGOTab(this,\'bp\')">BP</button><button class="go-tab" onclick="switchGOTab(this,\'mf\')">MF</button><button class="go-tab" onclick="switchGOTab(this,\'cc\')">CC</button></div>' +
-      '<div id="go-list">' + renderGOList(curGO.bp) + '</div></div>';
+      '<div class="go-tabs">' + tabHtml + '</div>' +
+      '<div id="go-list">' + renderGOList(curGO[defNs]) + '</div></div>';
     window._curGO = curGO;
   }
 
@@ -1262,6 +1276,15 @@ function draw(targetCtx, wOverride, hOverride){
     const rgb = e.k ? (e.iLIS >= T01 ? "154,88,0" : "196,122,18") : (e.iLIS >= T01 ? "22,68,128" : "46,108,176");
     c.strokeStyle = "rgba(" + rgb + "," + alpha.toFixed(3) + ")";
     c.beginPath(); c.moveTo(ax, ay); c.lineTo(bx, by); c.stroke();
+    if (RULE.showEdgeScore && !isOver && (isEmph || (!focus && activeEdges.length <= 120))) {
+      const mx = (ax + bx) / 2, my = (ay + by) / 2;
+      c.font = "600 9.5px IBM Plex Mono, monospace";
+      c.textAlign = "center"; c.textBaseline = "middle"; c.lineJoin = "round";
+      c.strokeStyle = "rgba(255,255,255,0.92)"; c.lineWidth = 3;
+      c.strokeText(e.iLIS.toFixed(2), mx, my);
+      c.fillStyle = e.k ? "#92400e" : "#1e4e8c";
+      c.fillText(e.iLIS.toFixed(2), mx, my);
+    }
   });
 
   // 2) NODES — crisp white ring border around EVERY node so nodes pop off edges!
@@ -1500,11 +1523,13 @@ function selectNode(n){
     const resOther = rPair ? (e.u === n.id ? rPair[1] : rPair[0]) : null;
     const names = grp.map(([,o]) => '<a class="uni" href="javascript:void(0)" onclick="jumpToNode(\'' + o.id + '\')">' + o.sym + '</a>').join(", ");
     const known = grp.some(([x]) => x.k);
+    const bCls = e.iLIS >= T01 ? "fpr1" : e.iLIS >= T05 ? "fpr5" : e.iLIS >= T10 ? "fpr10" : "fpr0";
+    const aCls = e.avg >= A01 ? "fpr1" : e.avg >= A05 ? "fpr5" : e.avg >= A10 ? "fpr10" : "fpr0";
     html += '<div class="row"><div class="rh"><b>' + names + '</b>' +
       '<span class="tag ' + (known ? 'k' : 'n') + '">' + (known ? 'known' : 'novel') + '</span>' +
       (grp.length > 1 ? '<span class="tag i">&times;' + grp.length + ' identical</span>' : '') +
-      '<span style="font-family:var(--mono);font-size:11px">Best <b>' + e.iLIS.toFixed(3) + '</b></span>' +
-      '<span style="font-family:var(--mono);font-size:11px;color:var(--muted)">Avg ' + e.avg.toFixed(3) + '</span></div>' +
+      '<span class="fpr-pill ' + bCls + '">Best iLIS ' + e.iLIS.toFixed(3) + '</span>' +
+      '<span class="fpr-pill ' + aCls + '">Avg iLIS ' + e.avg.toFixed(3) + '</span></div>' +
       '<div class="res" data-ei="' + e.i + '" data-rev="' + (e.u === n.id ? '0' : '1') + '" data-s="' + n.sym + '" data-o="' + other.sym + '">' +
       (rPair ? (n.sym + ': ' + (resSelf || '&mdash;') + '<br>' + other.sym + ': ' + (resOther || '&mdash;')) : 'Loading interface residues&hellip;') +
       '</div></div>';
@@ -1740,6 +1765,17 @@ function initEvents(){
     RULE.edgeOpacity = Number(e.target.value) / 100;
     document.getElementById("opVal").textContent = e.target.value + "%";
     draw();
+  });
+  document.getElementById("edgeLblChk").addEventListener("change", e => {
+    RULE.showEdgeScore = e.target.checked;
+    draw();
+  });
+  window.addEventListener("keydown", e => {
+    if (e.key === "Escape") {
+      if (document.getElementById("modal-bg").classList.contains("show")) { closeGeneListModal(); return; }
+      if (selected || complexOverlay) { selected = null; complexOverlay = null; document.getElementById("complexSelect").value = ""; closePanel(); draw(); }
+      document.getElementById("sr-drop").style.display = "none";
+    }
   });
 
   // Canvas mouse interactions
