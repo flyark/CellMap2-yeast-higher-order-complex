@@ -7,7 +7,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='5' cy='5' r='2.6' fill='%232E6B9E'/><circle cx='11' cy='6' r='2.6' fill='%23D95F02'/><circle cx='8' cy='11' r='2.6' fill='%232CA068'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
 <style>
 :root{
   --bg:#f6f7f9; --surface:#ffffff; --surface2:#f0f2f6; --ink:#0f172a; --ink2:#2c374b; --muted:#4a5568;
@@ -437,6 +437,8 @@ const SUB_PAL = [
 let META = null, NODES = [], EDGES = [], LAYOUTS = {};
 let nodeById = new Map(), allAdj = new Map(), geneToComplexes = new Map();
 let clipZipCache = null;
+let graphLoaded = false, graphPromise = null;
+let resLoaded = false, resPromise = null, RESIDUES = null;
 
 // Active viewer state
 let viewMode = "landing";     // landing | grid | net
@@ -460,44 +462,78 @@ function pushRoute(hash, stateObj){
   if (location.hash === target) return;
   try { history.pushState(stateObj || { hash }, "", target); } catch (e) {}
 }
-function applyRouteFromHash(){
+async function applyRouteFromHash(){
   const raw = (location.hash || "").replace(/^#/, "");
   _suppressHistory = true;
   try {
     if (!raw || raw === "clusters") { showLanding(); return; }
-    if (raw === "overview") { showOverview(); return; }
-    if (raw === "grid") { showClusterGrid(); return; }
-    if (raw === "islands") { showIslands(); return; }
+    if (raw === "overview") { await showOverview(); return; }
+    if (raw === "grid") { await showClusterGrid(); return; }
+    if (raw === "islands") { await showIslands(); return; }
     const parts = raw.split("/");
-    if (parts[0] === "cluster" && parts[1] !== undefined) { showCluster(Number(parts[1]), parts[2] ? decodeURIComponent(parts[2]) : undefined); return; }
-    if (parts[0] === "sub" && parts[2] !== undefined) { showSub(Number(parts[1]), Number(parts[2]), parts[3] ? decodeURIComponent(parts[3]) : undefined); return; }
-    if (parts[0] === "subsub" && parts[3] !== undefined) { showSubSub(Number(parts[1]), Number(parts[2]), Number(parts[3]), parts[4] ? decodeURIComponent(parts[4]) : undefined); return; }
-    if (parts[0] === "subgrid" && parts[1] !== undefined) { showSubGrid(Number(parts[1])); return; }
-    if (parts[0] === "ego" && parts[1]) { showEgo(decodeURIComponent(parts[1])); return; }
-    if (parts[0] === "complex" && parts[1]) { focusAF3Complex(decodeURIComponent(parts[1])); return; }
+    if (parts[0] === "cluster" && parts[1] !== undefined) { await showCluster(Number(parts[1]), parts[2] ? decodeURIComponent(parts[2]) : undefined); return; }
+    if (parts[0] === "sub" && parts[2] !== undefined) { await showSub(Number(parts[1]), Number(parts[2]), parts[3] ? decodeURIComponent(parts[3]) : undefined); return; }
+    if (parts[0] === "subsub" && parts[3] !== undefined) { await showSubSub(Number(parts[1]), Number(parts[2]), Number(parts[3]), parts[4] ? decodeURIComponent(parts[4]) : undefined); return; }
+    if (parts[0] === "subgrid" && parts[1] !== undefined) { await showSubGrid(Number(parts[1])); return; }
+    if (parts[0] === "ego" && parts[1]) { await ensureGraphLoaded(); showEgo(decodeURIComponent(parts[1])); return; }
+    if (parts[0] === "complex" && parts[1]) { await focusAF3Complex(decodeURIComponent(parts[1])); return; }
     showLanding();
   } finally {
     _suppressHistory = false;
   }
 }
 
-async function boot(){
-  try {
-    const [mRes, nRes, eRes, lRes] = await Promise.all([
-      fetch("data/network_clusters.json"),
-      fetch("data/network_nodes.json"),
-      fetch("data/network_edges.json"),
-      fetch("data/network_layouts.json")
-    ]);
-    if (!mRes.ok || !nRes.ok || !eRes.ok || !lRes.ok) throw new Error("Failed to load network data files");
-    [META, NODES, EDGES, LAYOUTS] = await Promise.all([mRes.json(), nRes.json(), eRes.json(), lRes.json()]);
-
+function ensureGraphLoaded(){
+  if (graphLoaded) return Promise.resolve();
+  if (graphPromise) return graphPromise;
+  graphPromise = fetch("data/network_graph.json").then(r => {
+    if (!r.ok) throw new Error("Failed to load network graph");
+    return r.json();
+  }).then(g => {
+    NODES = g.nodes;
     NODES.forEach(n => { nodeById.set(n.id, n); allAdj.set(n.id, []); });
+    EDGES = g.edges.map((row, ei) => ({
+      i: ei, u: NODES[row[0]].id, v: NODES[row[1]].id,
+      iLIS: row[2] / 10000, avg: row[3] / 10000, k: row[4]
+    }));
     EDGES.forEach(e => {
       const a = allAdj.get(e.u), b = allAdj.get(e.v);
       if (a) a.push(e);
       if (b && e.v !== e.u) b.push(e);
     });
+    LAYOUTS = {};
+    for (const [lk, flat] of Object.entries(g.layouts)) {
+      const m = {};
+      for (let j = 0; j < flat.length; j += 3) {
+        m[NODES[flat[j]].id] = [flat[j + 1], flat[j + 2]];
+      }
+      LAYOUTS[lk] = m;
+    }
+    graphLoaded = true;
+  });
+  return graphPromise;
+}
+
+function ensureResiduesLoaded(){
+  if (resLoaded) return Promise.resolve();
+  if (resPromise) return resPromise;
+  resPromise = fetch("data/network_residues.json").then(r => {
+    if (!r.ok) throw new Error("Failed to load interface residues");
+    return r.json();
+  }).then(arr => {
+    RESIDUES = arr;
+    resLoaded = true;
+  });
+  return resPromise;
+}
+
+async function boot(){
+  try {
+    // Stage 1: Fetch ONLY compact clusters metadata (~107 KB gzip) -> instant Landing paint!
+    const mRes = await fetch("data/network_clusters.json");
+    if (!mRes.ok) throw new Error("Failed to load cluster metadata");
+    META = await mRes.json();
+
     Object.entries(META.complexes || {}).forEach(([fam, c]) => {
       c.genes.forEach(g => {
         if (!geneToComplexes.has(g)) geneToComplexes.set(g, []);
@@ -509,13 +545,22 @@ async function boot(){
     renderLandingHero();
     renderLandingCards();
     initEvents();
-    document.getElementById("loading").style.display = "none";
     window.addEventListener("popstate", () => applyRouteFromHash());
-    if (location.hash && location.hash !== "#") {
+
+    // Start silent background prefetch of Stage 2 (529 KB gzip) immediately!
+    const bgGraph = ensureGraphLoaded();
+
+    const rawHash = (location.hash || "").replace(/^#/, "");
+    if (rawHash && rawHash !== "clusters") {
+      // Deep link into a canvas/grid view -> wait for Stage 2 before hiding spinner
+      await bgGraph;
+      document.getElementById("loading").style.display = "none";
       applyRouteFromHash();
     } else {
+      // Normal landing -> HIDE SPINNER INSTANTLY (0 blocking wait on edges/layouts!)
       try { history.replaceState({ hash: "clusters" }, "", "#clusters"); } catch (e) {}
       _suppressHistory = true; showLanding(); _suppressHistory = false;
+      document.getElementById("loading").style.display = "none";
     }
   } catch (err) {
     document.getElementById("loading").innerHTML =
@@ -639,7 +684,8 @@ function showNetView(){
   resizeCanvas();
 }
 
-function showOverview(){
+async function showOverview(){
+  if (!graphLoaded) { flash("Loading network\u2026"); await ensureGraphLoaded(); }
   pushRoute("overview");
   setActiveTab("tab-full");
   netState = { level: "overview", ci: -1, si: -1, ssi: -1, title: "Full Network Atlas", theme: META.n_clusters + " biological theme clusters", geneIds: null, egoId: null };
@@ -650,7 +696,8 @@ function showOverview(){
   loadActiveGraph();
 }
 
-function showCluster(ci, focusNodeId){
+async function showCluster(ci, focusNodeId){
+  if (!graphLoaded) { flash("Loading cluster\u2026"); await ensureGraphLoaded(); }
   const c = META.clusters[ci]; if (!c) return;
   pushRoute("cluster/" + ci + (focusNodeId ? "/" + encodeURIComponent(focusNodeId) : ""));
   setActiveTab("");
@@ -665,7 +712,8 @@ function showCluster(ci, focusNodeId){
   loadActiveGraph(focusNodeId);
 }
 
-function showSub(ci, si, focusNodeId){
+async function showSub(ci, si, focusNodeId){
+  if (!graphLoaded) { flash("Loading sub-cluster\u2026"); await ensureGraphLoaded(); }
   const c = META.clusters[ci]; if (!c) return;
   const s = c.subclusters[si]; if (!s) return;
   pushRoute("sub/" + ci + "/" + si + (focusNodeId ? "/" + encodeURIComponent(focusNodeId) : ""));
@@ -682,7 +730,8 @@ function showSub(ci, si, focusNodeId){
   loadActiveGraph(focusNodeId);
 }
 
-function showSubSub(ci, si, ssi, focusNodeId){
+async function showSubSub(ci, si, ssi, focusNodeId){
+  if (!graphLoaded) { flash("Loading module\u2026"); await ensureGraphLoaded(); }
   const c = META.clusters[ci]; if (!c) return;
   const s = c.subclusters[si]; if (!s) return;
   const ss = s.subsubs[ssi]; if (!ss) return;
@@ -701,7 +750,8 @@ function showSubSub(ci, si, ssi, focusNodeId){
   loadActiveGraph(focusNodeId);
 }
 
-function showIslands(focusNodeId){
+async function showIslands(focusNodeId){
+  if (!graphLoaded) { flash("Loading islands\u2026"); await ensureGraphLoaded(); }
   pushRoute("islands");
   setActiveTab("");
   netState = { level: "islands", ci: -1, si: -1, ssi: -1, title: "Small Islands", theme: META.islands.n_components + " small disconnected interaction groups", geneIds: null, egoId: null };
@@ -728,7 +778,8 @@ function showEgo(nodeId){
 }
 
 /* ── Grid views (Cluster Grid & Sub-cluster Grid) ── */
-function showClusterGrid(){
+async function showClusterGrid(){
+  if (!graphLoaded) { flash("Loading cluster grid\u2026"); await ensureGraphLoaded(); }
   pushRoute("grid");
   viewMode = "grid";
   document.getElementById("landing").style.display = "none";
@@ -751,7 +802,8 @@ function showClusterGrid(){
   });
 }
 
-function showSubGrid(ci){
+async function showSubGrid(ci){
+  if (!graphLoaded) { flash("Loading sub-cluster grid\u2026"); await ensureGraphLoaded(); }
   const c = META.clusters[ci]; if (!c) return;
   pushRoute("subgrid/" + ci);
   viewMode = "grid";
@@ -1443,8 +1495,9 @@ function selectNode(n){
   html += '<div style="font-family:var(--mono);font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;margin-bottom:4px">Partners in view (' + edges.length + ')</div>';
   groups.forEach(grp => {
     const [e, other] = grp[0];
-    const resSelf = e.u === n.id ? e.rA : e.rB;
-    const resOther = e.u === n.id ? e.rB : e.rA;
+    const rPair = RESIDUES ? RESIDUES[e.i] : null;
+    const resSelf = rPair ? (e.u === n.id ? rPair[0] : rPair[1]) : null;
+    const resOther = rPair ? (e.u === n.id ? rPair[1] : rPair[0]) : null;
     const names = grp.map(([,o]) => '<a class="uni" href="javascript:void(0)" onclick="jumpToNode(\'' + o.id + '\')">' + o.sym + '</a>').join(", ");
     const known = grp.some(([x]) => x.k);
     html += '<div class="row"><div class="rh"><b>' + names + '</b>' +
@@ -1452,9 +1505,21 @@ function selectNode(n){
       (grp.length > 1 ? '<span class="tag i">&times;' + grp.length + ' identical</span>' : '') +
       '<span style="font-family:var(--mono);font-size:11px">Best <b>' + e.iLIS.toFixed(3) + '</b></span>' +
       '<span style="font-family:var(--mono);font-size:11px;color:var(--muted)">Avg ' + e.avg.toFixed(3) + '</span></div>' +
-      '<div class="res">' + n.sym + ': ' + (resSelf || '&mdash;') + '<br>' + other.sym + ': ' + (resOther || '&mdash;') + '</div></div>';
+      '<div class="res" data-ei="' + e.i + '" data-rev="' + (e.u === n.id ? '0' : '1') + '" data-s="' + n.sym + '" data-o="' + other.sym + '">' +
+      (rPair ? (n.sym + ': ' + (resSelf || '&mdash;') + '<br>' + other.sym + ': ' + (resOther || '&mdash;')) : 'Loading interface residues&hellip;') +
+      '</div></div>';
   });
   document.getElementById("panelBody").innerHTML = html;
+  if (!resLoaded) {
+    ensureResiduesLoaded().then(() => {
+      if (!selected || selected.id !== n.id) return;
+      document.querySelectorAll("#panelBody .res[data-ei]").forEach(el => {
+        const pair = RESIDUES[Number(el.dataset.ei)] || ["",""];
+        const rev = el.dataset.rev === "1";
+        el.innerHTML = el.dataset.s + ": " + ((rev ? pair[1] : pair[0]) || "&mdash;") + "<br>" + el.dataset.o + ": " + ((rev ? pair[0] : pair[1]) || "&mdash;");
+      });
+    }).catch(() => {});
+  }
 }
 
 function selectComplex(fam){
@@ -1488,7 +1553,8 @@ function selectComplex(fam){
   draw();
 }
 
-function focusAF3Complex(fam){
+async function focusAF3Complex(fam){
+  if (!graphLoaded) { flash("Loading complex\u2026"); await ensureGraphLoaded(); }
   const c = META.complexes[fam]; if (!c) return;
   pushRoute("complex/" + encodeURIComponent(fam));
   // Find majority cluster for this complex; if all in one cluster, open that cluster, else open Overview!
@@ -1554,7 +1620,8 @@ async function openClip(gene){
 /* ── Protein List Modal ── */
 function openGeneListModal(){ document.getElementById("modal-bg").classList.add("show"); document.getElementById("geneListBox").focus(); }
 function closeGeneListModal(){ document.getElementById("modal-bg").classList.remove("show"); }
-function applyGeneList(){
+async function applyGeneList(){
+  if (!graphLoaded) { flash("Loading network\u2026"); await ensureGraphLoaded(); }
   const raw = document.getElementById("geneListBox").value;
   const tokens = raw.split(/[\s,;\t\n]+/).map(s => s.trim().toUpperCase()).filter(Boolean);
   if (!tokens.length) { flash("Paste at least one gene name, ORF, or UniProt accession."); return; }
@@ -1585,16 +1652,20 @@ function triggerDownload(blob, filename){
   a.href = URL.createObjectURL(blob); a.download = filename; a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }
-function exportNodesCSV(){
+async function exportNodesCSV(){
+  if (!graphLoaded) await ensureGraphLoaded();
   const hdr = "id,symbol,orf,uniprot_acc,length_aa,degree,cluster,subcluster,module,description\n";
   const rows = NODES.map(n => [n.id, n.sym, n.orf, n.acc, n.len, n.deg, n.cl, n.sl, n.ssl, '"' + (n.desc||"").replace(/"/g,'""') + '"'].join(","));
   triggerDownload(new Blob([hdr + rows.join("\n")], { type: "text/csv" }), "cellmap2_network_nodes.csv");
 }
-function exportEdgesCSV(){
+async function exportEdgesCSV(){
+  if (!graphLoaded) await ensureGraphLoaded();
+  if (!resLoaded) await ensureResiduesLoaded();
   const hdr = "protein_A,symbol_A,protein_B,symbol_B,best_iLIS,avg_iLIS,known_cellmap2,interface_residues_A,interface_residues_B\n";
   const rows = EDGES.filter(edgePasses).map(e => {
     const a = nodeById.get(e.u), b = nodeById.get(e.v);
-    return [e.u, a ? a.sym : e.u, e.v, b ? b.sym : e.v, e.iLIS, e.avg, e.k, '"' + (e.rA||"") + '"', '"' + (e.rB||"") + '"'].join(",");
+    const rp = RESIDUES ? (RESIDUES[e.i] || ["",""]) : ["",""];
+    return [e.u, a ? a.sym : e.u, e.v, b ? b.sym : e.v, e.iLIS, e.avg, e.k, '"' + rp[0] + '"', '"' + rp[1] + '"'].join(",");
   });
   triggerDownload(new Blob([hdr + rows.join("\n")], { type: "text/csv" }), "cellmap2_network_edges.csv");
 }
@@ -1728,9 +1799,10 @@ function initEvents(){
   // Global search dropdown
   const sBox = document.getElementById("search");
   const sDrop = document.getElementById("sr-drop");
-  sBox.addEventListener("input", () => {
+  sBox.addEventListener("input", async () => {
     const q = sBox.value.trim().toLowerCase();
     if (!q) { sDrop.style.display = "none"; return; }
+    if (!graphLoaded) await ensureGraphLoaded();
     const exact = [], partial = [];
     for (const n of NODES) {
       const s = n.sym.toLowerCase(), o = (n.orf||"").toLowerCase(), a = (n.acc||"").toLowerCase();
