@@ -165,13 +165,14 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family
 
 /* Floating Canvas Controls */
 #ctrl{position:absolute;top:10px;left:10px;z-index:8;background:rgba(255,255,255,0.95);border:1px solid var(--hair2);
-  border-radius:8px;padding:6px 10px;box-shadow:0 4px 14px rgba(15,23,42,0.08);
-  display:flex;align-items:center;gap:8px;flex-wrap:wrap;max-width:calc(100% - 20px);font-size:11.5px}
-.cg{display:inline-flex;align-items:center;gap:3px;padding-right:8px;border-right:1px solid var(--hair)}
+  border-radius:8px;padding:5px 9px;box-shadow:0 4px 14px rgba(15,23,42,0.08);
+  display:flex;align-items:center;gap:6px;flex-wrap:wrap;max-width:calc(100% - 20px);font-size:11.5px}
+.cg{display:inline-flex;align-items:center;gap:2.5px;padding-right:6px;border-right:1px solid var(--hair)}
 .cg:last-child{border-right:none;padding-right:0}
-.cg-lbl{font-family:var(--mono);font-size:10.5px;font-weight:700;color:var(--muted);margin-right:2px;text-transform:uppercase}
-.cbtn{font-family:var(--mono);font-size:11px;font-weight:500;padding:3px 7px;border:1px solid var(--hair2);border-radius:4px;
-  background:#fff;color:var(--ink2);cursor:pointer}
+.cg-lbl{font-family:var(--mono);font-size:10px;font-weight:700;color:var(--muted);margin-right:2px;text-transform:uppercase}
+.cbtn{font-family:var(--mono);font-size:11px;font-weight:500;padding:2.5px 6px;border:1px solid var(--hair2);border-radius:4px;
+  background:#fff;color:var(--ink2);cursor:pointer;white-space:nowrap}
+#opSlider{width:62px}
 .cbtn:hover{border-color:var(--brand);color:var(--brand)}
 .cbtn.on{background:var(--brand);color:#fff;border-color:var(--brand)}
 .cbtn.on-k{background:var(--known);color:#fff;border-color:var(--known)}
@@ -227,7 +228,7 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family
 #panel .tag.n{background:var(--novel-bg);color:var(--novel)}
 #panel .tag.i{background:#f3edfe;color:#5b21b6}
 #panel a.uni{color:var(--brand);font-weight:600;text-decoration:underline;text-decoration-color:rgba(35,78,130,0.35)}
-#panel .missing{color:#94a3b8;text-decoration:line-through}
+#panel .missing{color:var(--muted);text-decoration:line-through}
 
 /* Modal (Protein List) */
 #modal-bg{display:none;position:fixed;inset:0;background:rgba(15,23,42,0.48);z-index:60;align-items:center;justify-content:center}
@@ -245,6 +246,12 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family
 #flash{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#0f172a;color:#fff;
   padding:8px 14px;border-radius:7px;font-size:12.5px;z-index:99;display:none;box-shadow:0 8px 24px rgba(0,0,0,0.25)}
 
+@media (max-width:1380px){
+  #ctrl{padding:4px 7px;gap:5px}
+  .cg{gap:2px;padding-right:5px}
+  .cbtn{padding:2px 5px;font-size:10.5px}
+  #opSlider{width:46px}
+}
 @media (max-width:980px){
   #sidebar{width:240px;flex:0 0 240px}
   #complexSelect{display:none}
@@ -253,6 +260,7 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family
 @media (max-width:720px){
   #sidebar{display:none}
   #bc{display:none}
+  input[type=text],input[type=search],select,textarea{font-size:16px !important}
 }
 </style>
 </head>
@@ -526,7 +534,7 @@ function ensureResiduesLoaded(){
   if (resLoaded) return Promise.resolve();
   if (resPromise) return resPromise;
   resPromise = fetch("data/network_residues.json").then(r => {
-    if (!r.ok) throw new Error("Failed to load interface residues");
+    if (!r.ok) throw new Error("Failed to load interaction residues");
     return r.json();
   }).then(arr => {
     RESIDUES = arr;
@@ -1529,7 +1537,7 @@ function selectNode(n){
       '<span class="fpr-pill ' + bCls + '">Best iLIS ' + e.iLIS.toFixed(3) + '</span>' +
       '<span class="fpr-pill ' + aCls + '">Avg iLIS ' + e.avg.toFixed(3) + '</span></div>' +
       '<div class="res" data-ei="' + e.i + '" data-rev="' + (e.u === n.id ? '0' : '1') + '" data-s="' + n.sym + '" data-o="' + other.sym + '">' +
-      (rPair ? (n.sym + ': ' + (resSelf || '&mdash;') + '<br>' + other.sym + ': ' + (resOther || '&mdash;')) : 'Loading interface residues&hellip;') +
+      (rPair ? (n.sym + ': ' + (resSelf || '&mdash;') + '<br>' + other.sym + ': ' + (resOther || '&mdash;')) : 'Loading interaction residues&hellip;') +
       '</div></div>';
   });
   document.getElementById("panelBody").innerHTML = html;
