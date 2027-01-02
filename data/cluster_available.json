@@ -294,9 +294,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 2,
   "has_PAE": true,
-  "iLIS": 0.4343,
+  "iLIS": 0.4395,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -308,36 +308,36 @@
   "ptm": 0.5,
   "flcc_223": 1.0,
   "target_sub": "EAF1",
-  "iLIS_best": 0.4343,
-  "iLIS_avg": 0.4343,
-  "ipTM_best": 0.58,
-  "ipTM_avg": 0.58,
+  "iLIS_best": 0.3662,
+  "iLIS_avg": 0.3632,
+  "ipTM_best": 0.8,
+  "ipTM_avg": 0.794,
   "conn_total": 5,
   "connections": [
    {
     "a": "AF9",
     "b": "EAF1",
-    "iLIS_best": 0.269
+    "iLIS_best": 0.295
    },
    {
     "a": "AF9",
     "b": "SWC4",
-    "iLIS_best": 0.45
+    "iLIS_best": 0.454
    },
    {
     "a": "ARP4",
     "b": "EAF1",
-    "iLIS_best": 0.493
+    "iLIS_best": 0.506
    },
    {
     "a": "ARP4",
     "b": "SWC4",
-    "iLIS_best": 0.5
+    "iLIS_best": 0.501
    },
    {
     "a": "EAF1",
     "b": "SWC4",
-    "iLIS_best": 0.459
+    "iLIS_best": 0.46
    }
   ],
   "chain_genes": {
@@ -543,9 +543,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 4,
   "has_PAE": true,
-  "iLIS": 0.4036,
+  "iLIS": 0.409,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -557,26 +557,26 @@
   "ptm": 0.49,
   "flcc_223": 1.0,
   "target_sub": "IES4",
-  "iLIS_best": 0.4036,
-  "iLIS_avg": 0.4036,
-  "ipTM_best": 0.49,
-  "ipTM_avg": 0.49,
+  "iLIS_best": 0.2045,
+  "iLIS_avg": 0.2002,
+  "ipTM_best": 0.71,
+  "ipTM_avg": 0.71,
   "conn_total": 3,
   "connections": [
    {
     "a": "AF9",
     "b": "SWC4",
-    "iLIS_best": 0.463
+    "iLIS_best": 0.469
    },
    {
     "a": "ARP4",
     "b": "IES4",
-    "iLIS_best": 0.335
+    "iLIS_best": 0.355
    },
    {
     "a": "ARP4",
     "b": "SWC4",
-    "iLIS_best": 0.413
+    "iLIS_best": 0.419
    }
   ],
   "chain_genes": {
@@ -985,9 +985,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.3476,
+  "iLIS": 0.3513,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -999,31 +999,31 @@
   "ptm": 0.65,
   "flcc_223": 1.0,
   "target_sub": "ASG7",
-  "iLIS_best": 0.3476,
-  "iLIS_avg": 0.3476,
-  "ipTM_best": 0.6,
-  "ipTM_avg": 0.6,
+  "iLIS_best": 0.2342,
+  "iLIS_avg": 0.2317,
+  "ipTM_best": 0.68,
+  "ipTM_avg": 0.68,
   "conn_total": 4,
   "connections": [
    {
     "a": "AFB1",
     "b": "STE3",
-    "iLIS_best": 0.261
+    "iLIS_best": 0.267
    },
    {
     "a": "ASG7",
     "b": "SST2",
-    "iLIS_best": 0.357
+    "iLIS_best": 0.367
    },
    {
     "a": "ASG7",
     "b": "STE3",
-    "iLIS_best": 0.347
+    "iLIS_best": 0.357
    },
    {
     "a": "SST2",
     "b": "STE3",
-    "iLIS_best": 0.425
+    "iLIS_best": 0.429
    }
   ],
   "chain_genes": {
@@ -1104,16 +1104,16 @@
   "ptm": 0.38,
   "flcc_223": 1.0,
   "target_sub": "AIM11",
-  "iLIS_best": 0.3701,
-  "iLIS_avg": 0.3701,
-  "ipTM_best": 0.33,
-  "ipTM_avg": 0.33,
+  "iLIS_best": 0.193,
+  "iLIS_avg": 0.1823,
+  "ipTM_best": 0.52,
+  "ipTM_avg": 0.514,
   "conn_total": 3,
   "connections": [
    {
     "a": "AIM11",
     "b": "GEP7",
-    "iLIS_best": 0.254
+    "iLIS_best": 0.256
    },
    {
     "a": "GEP7",
@@ -1446,9 +1446,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.5086,
+  "iLIS": 0.5139,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -1460,31 +1460,31 @@
   "ptm": 0.75,
   "flcc_223": 1.0,
   "target_sub": "MNN9",
-  "iLIS_best": 0.5086,
-  "iLIS_avg": 0.5086,
-  "ipTM_best": 0.75,
-  "ipTM_avg": 0.75,
+  "iLIS_best": 0.4111,
+  "iLIS_avg": 0.4055,
+  "ipTM_best": 0.83,
+  "ipTM_avg": 0.828,
   "conn_total": 8,
   "connections": [
    {
     "a": "ANP1",
     "b": "MNN10",
-    "iLIS_best": 0.559
+    "iLIS_best": 0.568
    },
    {
     "a": "ANP1",
     "b": "MNN9",
-    "iLIS_best": 0.573
+    "iLIS_best": 0.576
    },
    {
     "a": "ANP1",
     "b": "YCT3",
-    "iLIS_best": 0.564
+    "iLIS_best": 0.573
    },
    {
     "a": "MNN10",
     "b": "MNN11",
-    "iLIS_best": 0.549
+    "iLIS_best": 0.552
    },
    {
     "a": "MNN10",
@@ -1494,17 +1494,17 @@
    {
     "a": "MNN10",
     "b": "YCT3",
-    "iLIS_best": 0.58
+    "iLIS_best": 0.585
    },
    {
     "a": "MNN11",
     "b": "YCT3",
-    "iLIS_best": 0.526
+    "iLIS_best": 0.531
    },
    {
     "a": "MNN9",
     "b": "YCT3",
-    "iLIS_best": 0.329
+    "iLIS_best": 0.348
    }
   ],
   "chain_genes": {
@@ -1532,9 +1532,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.49,
+  "iLIS": 0.4904,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -1546,16 +1546,16 @@
   "ptm": 0.68,
   "flcc_223": 1.0,
   "target_sub": "VAN1",
-  "iLIS_best": 0.49,
-  "iLIS_avg": 0.49,
-  "ipTM_best": 0.66,
-  "ipTM_avg": 0.66,
+  "iLIS_best": 0.2943,
+  "iLIS_avg": 0.2926,
+  "ipTM_best": 0.76,
+  "ipTM_avg": 0.76,
   "conn_total": 6,
   "connections": [
    {
     "a": "ANP1",
     "b": "MNN10",
-    "iLIS_best": 0.508
+    "iLIS_best": 0.513
    },
    {
     "a": "ANP1",
@@ -1565,22 +1565,22 @@
    {
     "a": "ANP1",
     "b": "YCT3",
-    "iLIS_best": 0.514
+    "iLIS_best": 0.515
    },
    {
     "a": "MNN10",
     "b": "MNN11",
-    "iLIS_best": 0.525
+    "iLIS_best": 0.535
    },
    {
     "a": "MNN10",
     "b": "YCT3",
-    "iLIS_best": 0.558
+    "iLIS_best": 0.56
    },
    {
     "a": "MNN11",
     "b": "YCT3",
-    "iLIS_best": 0.511
+    "iLIS_best": 0.516
    }
   ],
   "chain_genes": {
@@ -1924,10 +1924,10 @@
   "ptm": 0.85,
   "flcc_223": 1.0,
   "target_sub": "ARC15",
-  "iLIS_best": 0.575,
-  "iLIS_avg": 0.575,
-  "ipTM_best": 0.83,
-  "ipTM_avg": 0.83,
+  "iLIS_best": 0.2875,
+  "iLIS_avg": 0.2861,
+  "ipTM_best": 0.88,
+  "ipTM_avg": 0.88,
   "conn_total": 5,
   "connections": [
    {
@@ -1948,12 +1948,12 @@
    {
     "a": "ARPC2",
     "b": "ARPC4",
-    "iLIS_best": 0.608
+    "iLIS_best": 0.609
    },
    {
     "a": "ARPC4",
     "b": "ARPC5",
-    "iLIS_best": 0.585
+    "iLIS_best": 0.587
    }
   ],
   "chain_genes": {
@@ -2154,9 +2154,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.4507,
+  "iLIS": 0.4508,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -2168,36 +2168,36 @@
   "ptm": 0.52,
   "flcc_223": 1.0,
   "target_sub": "NPL6",
-  "iLIS_best": 0.4507,
-  "iLIS_avg": 0.4507,
-  "ipTM_best": 0.48,
-  "ipTM_avg": 0.48,
+  "iLIS_best": 0.2254,
+  "iLIS_avg": 0.2249,
+  "ipTM_best": 0.78,
+  "ipTM_avg": 0.78,
   "conn_total": 5,
   "connections": [
    {
     "a": "ARP7",
     "b": "ARP9",
-    "iLIS_best": 0.537
+    "iLIS_best": 0.539
    },
    {
     "a": "ARP7",
     "b": "RSC8",
-    "iLIS_best": 0.406
+    "iLIS_best": 0.417
    },
    {
     "a": "ARP7",
     "b": "RT102",
-    "iLIS_best": 0.439
+    "iLIS_best": 0.443
    },
    {
     "a": "ARP9",
     "b": "RT102",
-    "iLIS_best": 0.46
+    "iLIS_best": 0.461
    },
    {
     "a": "RSC7",
     "b": "RSC8",
-    "iLIS_best": 0.411
+    "iLIS_best": 0.418
    }
   ],
   "chain_genes": {
@@ -3036,9 +3036,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 4,
   "has_PAE": true,
-  "iLIS": 0.409,
+  "iLIS": 0.4093,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -3050,26 +3050,26 @@
   "ptm": 0.52,
   "flcc_223": 1.0,
   "target_sub": "SFH1",
-  "iLIS_best": 0.409,
-  "iLIS_avg": 0.409,
-  "ipTM_best": 0.47,
-  "ipTM_avg": 0.47,
+  "iLIS_best": 0.2047,
+  "iLIS_avg": 0.2043,
+  "ipTM_best": 0.78,
+  "ipTM_avg": 0.774,
   "conn_total": 5,
   "connections": [
    {
     "a": "ARP7",
     "b": "ARP9",
-    "iLIS_best": 0.529
+    "iLIS_best": 0.532
    },
    {
     "a": "ARP7",
     "b": "RSC8",
-    "iLIS_best": 0.409
+    "iLIS_best": 0.416
    },
    {
     "a": "ARP7",
     "b": "RT102",
-    "iLIS_best": 0.43
+    "iLIS_best": 0.443
    },
    {
     "a": "ARP9",
@@ -3079,7 +3079,7 @@
    {
     "a": "RSC8",
     "b": "SFH1",
-    "iLIS_best": 0.224
+    "iLIS_best": 0.229
    }
   ],
   "chain_genes": {
@@ -3528,9 +3528,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 4,
   "has_PAE": true,
-  "iLIS": 0.4314,
+  "iLIS": 0.4324,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -3542,10 +3542,10 @@
   "ptm": 0.52,
   "flcc_223": 1.0,
   "target_sub": "SNF12",
-  "iLIS_best": 0.4314,
-  "iLIS_avg": 0.4314,
-  "ipTM_best": 0.45,
-  "ipTM_avg": 0.45,
+  "iLIS_best": 0.2162,
+  "iLIS_avg": 0.2148,
+  "ipTM_best": 0.76,
+  "ipTM_avg": 0.76,
   "conn_total": 5,
   "connections": [
    {
@@ -3561,7 +3561,7 @@
    {
     "a": "ARP7",
     "b": "RT102",
-    "iLIS_best": 0.416
+    "iLIS_best": 0.417
    },
    {
     "a": "ARP9",
@@ -3571,7 +3571,7 @@
    {
     "a": "RSC8",
     "b": "SNF12",
-    "iLIS_best": 0.47
+    "iLIS_best": 0.484
    }
   ],
   "chain_genes": {
@@ -4097,11 +4097,11 @@
   "ptm": 0.32,
   "flcc_223": 1.0,
   "target_sub": "DAD2",
-  "iLIS_best": 0.3349,
-  "iLIS_avg": 0.3349,
-  "ipTM_best": 0.33,
-  "ipTM_avg": 0.33,
-  "conn_total": 5,
+  "iLIS_best": 0.3195,
+  "iLIS_avg": 0.2927,
+  "ipTM_best": 0.44,
+  "ipTM_avg": 0.426,
+  "conn_total": 6,
   "connections": [
    {
     "a": "ASK1",
@@ -4111,12 +4111,17 @@
    {
     "a": "ASK1",
     "b": "DAD2",
-    "iLIS_best": 0.541
+    "iLIS_best": 0.553
+   },
+   {
+    "a": "ASK1",
+    "b": "DAM1",
+    "iLIS_best": 0.353
    },
    {
     "a": "DAD1",
     "b": "DAD2",
-    "iLIS_best": 0.152
+    "iLIS_best": 0.16
    },
    {
     "a": "DAD1",
@@ -4126,7 +4131,7 @@
    {
     "a": "DAD2",
     "b": "DAM1",
-    "iLIS_best": 0.311
+    "iLIS_best": 0.335
    }
   ],
   "chain_genes": {
@@ -4363,9 +4368,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.2947,
+  "iLIS": 0.3107,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -4377,16 +4382,21 @@
   "ptm": 0.33,
   "flcc_223": 1.0,
   "target_sub": "DUO1",
-  "iLIS_best": 0.2947,
-  "iLIS_avg": 0.2947,
-  "ipTM_best": 0.34,
-  "ipTM_avg": 0.34,
-  "conn_total": 5,
+  "iLIS_best": 0.2589,
+  "iLIS_avg": 0.2294,
+  "ipTM_best": 0.52,
+  "ipTM_avg": 0.498,
+  "conn_total": 6,
   "connections": [
    {
     "a": "ASK1",
     "b": "DAD1",
-    "iLIS_best": 0.291
+    "iLIS_best": 0.304
+   },
+   {
+    "a": "ASK1",
+    "b": "DAM1",
+    "iLIS_best": 0.212
    },
    {
     "a": "ASK1",
@@ -4396,17 +4406,17 @@
    {
     "a": "DAD1",
     "b": "DAM1",
-    "iLIS_best": 0.445
+    "iLIS_best": 0.473
    },
    {
     "a": "DAD1",
     "b": "DUO1",
-    "iLIS_best": 0.193
+    "iLIS_best": 0.206
    },
    {
     "a": "DAM1",
     "b": "DUO1",
-    "iLIS_best": 0.314
+    "iLIS_best": 0.345
    }
   ],
   "chain_genes": {
@@ -4528,10 +4538,10 @@
   "ptm": 0.46,
   "flcc_223": 1.0,
   "target_sub": "ATG36",
-  "iLIS_best": 0.4791,
-  "iLIS_avg": 0.4791,
-  "ipTM_best": 0.46,
-  "ipTM_avg": 0.46,
+  "iLIS_best": 0.3194,
+  "iLIS_avg": 0.3,
+  "ipTM_best": 0.7,
+  "ipTM_avg": 0.688,
   "conn_total": 4,
   "connections": [
    {
@@ -4552,7 +4562,7 @@
    {
     "a": "PEX19",
     "b": "PEX3",
-    "iLIS_best": 0.518
+    "iLIS_best": 0.528
    }
   ],
   "chain_genes": {
@@ -5388,9 +5398,9 @@
   "flcc_223": 1.0,
   "target_sub": "ATP17",
   "iLIS_best": 0.5049,
-  "iLIS_avg": 0.5049,
-  "ipTM_best": 0.72,
-  "ipTM_avg": 0.72,
+  "iLIS_avg": 0.4922,
+  "ipTM_best": 0.75,
+  "ipTM_avg": 0.74,
   "conn_total": 6,
   "connections": [
    {
@@ -5899,9 +5909,9 @@
   ],
   "n": 6,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 2,
   "has_PAE": true,
-  "iLIS": 0.327,
+  "iLIS": 0.353,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 6
@@ -5913,10 +5923,10 @@
   "ptm": 0.63,
   "flcc_223": 0.8333,
   "target_sub": "MER1",
-  "iLIS_best": 0.327,
-  "iLIS_avg": 0.327,
-  "ipTM_best": 0.56,
-  "ipTM_avg": 0.56,
+  "iLIS_best": 0.1962,
+  "iLIS_avg": 0.1921,
+  "ipTM_best": 0.82,
+  "ipTM_avg": 0.818,
   "conn_total": 9,
   "connections": [
    {
@@ -5937,12 +5947,12 @@
    {
     "a": "PRP39",
     "b": "PRP42",
-    "iLIS_best": 0.502
+    "iLIS_best": 0.506
    },
    {
     "a": "PRP39",
     "b": "RU1C",
-    "iLIS_best": 0.223
+    "iLIS_best": 0.237
    },
    {
     "a": "PRP39",
@@ -5957,12 +5967,12 @@
    {
     "a": "PRP42",
     "b": "SNU56",
-    "iLIS_best": 0.506
+    "iLIS_best": 0.509
    },
    {
     "a": "RU1C",
     "b": "SNU56",
-    "iLIS_best": 0.282
+    "iLIS_best": 0.29
    }
   ],
   "chain_genes": {
@@ -6616,21 +6626,21 @@
   "ptm": 0.48,
   "flcc_223": 1.0,
   "target_sub": "NIC96",
-  "iLIS_best": 0.3007,
-  "iLIS_avg": 0.3007,
-  "ipTM_best": 0.41,
-  "ipTM_avg": 0.41,
+  "iLIS_best": 0.1831,
+  "iLIS_avg": 0.1789,
+  "ipTM_best": 0.49,
+  "ipTM_avg": 0.482,
   "conn_total": 6,
   "connections": [
    {
     "a": "BBP1",
     "b": "NDC1",
-    "iLIS_best": 0.246
+    "iLIS_best": 0.277
    },
    {
     "a": "NDC1",
     "b": "NIC96",
-    "iLIS_best": 0.306
+    "iLIS_best": 0.311
    },
    {
     "a": "NDC1",
@@ -6640,12 +6650,12 @@
    {
     "a": "NDC1",
     "b": "NUP59",
-    "iLIS_best": 0.196
+    "iLIS_best": 0.205
    },
    {
     "a": "NIC96",
     "b": "NUP59",
-    "iLIS_best": 0.394
+    "iLIS_best": 0.395
    },
    {
     "a": "NUP53",
@@ -6950,9 +6960,9 @@
   ],
   "n": 6,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.5366,
+  "iLIS": 0.554,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 6
@@ -6964,10 +6974,10 @@
   "ptm": 0.76,
   "flcc_223": 1.0,
   "target_sub": "TRS20",
-  "iLIS_best": 0.5366,
-  "iLIS_avg": 0.5366,
-  "ipTM_best": 0.75,
-  "ipTM_avg": 0.75,
+  "iLIS_best": 0.2862,
+  "iLIS_avg": 0.2721,
+  "ipTM_best": 0.89,
+  "ipTM_avg": 0.882,
   "conn_total": 8,
   "connections": [
    {
@@ -7003,7 +7013,7 @@
    {
     "a": "TRS20",
     "b": "TRS31",
-    "iLIS_best": 0.528
+    "iLIS_best": 0.54
    },
    {
     "a": "TRS23",
@@ -7691,10 +7701,10 @@
   "ptm": 0.74,
   "flcc_223": 1.0,
   "target_sub": "YPT1",
-  "iLIS_best": 0.4212,
-  "iLIS_avg": 0.4212,
-  "ipTM_best": 0.72,
-  "ipTM_avg": 0.72,
+  "iLIS_best": 0.2527,
+  "iLIS_avg": 0.2493,
+  "ipTM_best": 0.83,
+  "ipTM_avg": 0.826,
   "conn_total": 9,
   "connections": [
    {
@@ -7710,22 +7720,22 @@
    {
     "a": "BET3",
     "b": "YPT1",
-    "iLIS_best": 0.214
+    "iLIS_best": 0.218
    },
    {
     "a": "BET5",
     "b": "TRS23",
-    "iLIS_best": 0.563
+    "iLIS_best": 0.567
    },
    {
     "a": "BET5",
     "b": "TRS33",
-    "iLIS_best": 0.301
+    "iLIS_best": 0.309
    },
    {
     "a": "BET5",
     "b": "YPT1",
-    "iLIS_best": 0.394
+    "iLIS_best": 0.397
    },
    {
     "a": "TRS23",
@@ -7740,7 +7750,7 @@
    {
     "a": "TRS31",
     "b": "YPT1",
-    "iLIS_best": 0.291
+    "iLIS_best": 0.292
    }
   ],
   "chain_genes": {
@@ -8115,9 +8125,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.4667,
+  "iLIS": 0.4723,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -8129,16 +8139,16 @@
   "ptm": 0.69,
   "flcc_223": 1.0,
   "target_sub": "BIM1",
-  "iLIS_best": 0.4667,
-  "iLIS_avg": 0.4667,
-  "ipTM_best": 0.66,
-  "ipTM_avg": 0.66,
+  "iLIS_best": 0.3936,
+  "iLIS_avg": 0.3897,
+  "ipTM_best": 0.84,
+  "ipTM_avg": 0.834,
   "conn_total": 5,
   "connections": [
    {
     "a": "BIM1",
     "b": "CENPI",
-    "iLIS_best": 0.221
+    "iLIS_best": 0.231
    },
    {
     "a": "BIM1",
@@ -8148,17 +8158,17 @@
    {
     "a": "CENPH",
     "b": "CENPI",
-    "iLIS_best": 0.631
+    "iLIS_best": 0.646
    },
    {
     "a": "CENPH",
     "b": "CENPK",
-    "iLIS_best": 0.65
+    "iLIS_best": 0.662
    },
    {
     "a": "CENPI",
     "b": "CENPK",
-    "iLIS_best": 0.598
+    "iLIS_best": 0.604
    }
   ],
   "chain_genes": {
@@ -8537,10 +8547,10 @@
   "ptm": 0.58,
   "flcc_223": 1.0,
   "target_sub": "BMT5",
-  "iLIS_best": 0.4462,
-  "iLIS_avg": 0.4462,
-  "ipTM_best": 0.52,
-  "ipTM_avg": 0.52,
+  "iLIS_best": 0.2231,
+  "iLIS_avg": 0.2204,
+  "ipTM_best": 0.91,
+  "ipTM_avg": 0.91,
   "conn_total": 3,
   "connections": [
    {
@@ -8551,12 +8561,12 @@
    {
     "a": "FKBP4",
     "b": "NOP2",
-    "iLIS_best": 0.414
+    "iLIS_best": 0.417
    },
    {
     "a": "NIP7",
     "b": "NOP2",
-    "iLIS_best": 0.583
+    "iLIS_best": 0.584
    }
   ],
   "chain_genes": {
@@ -9023,9 +9033,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 2,
   "has_PAE": true,
-  "iLIS": 0.3799,
+  "iLIS": 0.3853,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -9037,16 +9047,16 @@
   "ptm": 0.75,
   "flcc_223": 1.0,
   "target_sub": "",
-  "iLIS_best": 0.3799,
-  "iLIS_avg": 0.3799,
-  "ipTM_best": 0.66,
-  "ipTM_avg": 0.66,
+  "iLIS_best": 0.3211,
+  "iLIS_avg": 0.3189,
+  "ipTM_best": 0.82,
+  "ipTM_avg": 0.816,
   "conn_total": 5,
   "connections": [
    {
     "a": "CBP7",
     "b": "CBP8",
-    "iLIS_best": 0.441
+    "iLIS_best": 0.455
    },
    {
     "a": "CBP7",
@@ -9056,17 +9066,17 @@
    {
     "a": "CBP8",
     "b": "CBT1",
-    "iLIS_best": 0.467
+    "iLIS_best": 0.475
    },
    {
     "a": "CBP8",
     "b": "MRX4",
-    "iLIS_best": 0.305
+    "iLIS_best": 0.314
    },
    {
     "a": "CBT1",
     "b": "MRX4",
-    "iLIS_best": 0.307
+    "iLIS_best": 0.329
    }
   ],
   "chain_genes": {
@@ -10231,9 +10241,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 2,
   "has_PAE": true,
-  "iLIS": 0.4895,
+  "iLIS": 0.4917,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -10245,10 +10255,10 @@
   "ptm": 0.49,
   "flcc_223": 1.0,
   "target_sub": "CSE4",
-  "iLIS_best": 0.4895,
-  "iLIS_avg": 0.4895,
-  "ipTM_best": 0.47,
-  "ipTM_avg": 0.47,
+  "iLIS_best": 0.3933,
+  "iLIS_avg": 0.39,
+  "ipTM_best": 0.54,
+  "ipTM_avg": 0.534,
   "conn_total": 8,
   "connections": [
    {
@@ -10259,17 +10269,17 @@
    {
     "a": "CENPA",
     "b": "CENPU",
-    "iLIS_best": 0.389
+    "iLIS_best": 0.396
    },
    {
     "a": "CENPP",
     "b": "CENPQ",
-    "iLIS_best": 0.51
+    "iLIS_best": 0.516
    },
    {
     "a": "CENPP",
     "b": "CENPU",
-    "iLIS_best": 0.51
+    "iLIS_best": 0.514
    },
    {
     "a": "CENPP",
@@ -10284,12 +10294,12 @@
    {
     "a": "CENPQ",
     "b": "NKP1",
-    "iLIS_best": 0.477
+    "iLIS_best": 0.479
    },
    {
     "a": "CENPU",
     "b": "NKP1",
-    "iLIS_best": 0.515
+    "iLIS_best": 0.524
    }
   ],
   "chain_genes": {
@@ -11000,9 +11010,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 4,
   "has_PAE": true,
-  "iLIS": 0.5872,
+  "iLIS": 0.5952,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -11014,41 +11024,41 @@
   "ptm": 0.69,
   "flcc_223": 1.0,
   "target_sub": "CNN1",
-  "iLIS_best": 0.5872,
-  "iLIS_avg": 0.5872,
-  "ipTM_best": 0.66,
-  "ipTM_avg": 0.66,
+  "iLIS_best": 0.5952,
+  "iLIS_avg": 0.5909,
+  "ipTM_best": 0.84,
+  "ipTM_avg": 0.834,
   "conn_total": 6,
   "connections": [
    {
     "a": "CENPH",
     "b": "CENPI",
-    "iLIS_best": 0.636
+    "iLIS_best": 0.647
    },
    {
     "a": "CENPH",
     "b": "CENPK",
-    "iLIS_best": 0.652
+    "iLIS_best": 0.664
    },
    {
     "a": "CENPH",
     "b": "CENPT",
-    "iLIS_best": 0.554
+    "iLIS_best": 0.563
    },
    {
     "a": "CENPI",
     "b": "CENPK",
-    "iLIS_best": 0.601
+    "iLIS_best": 0.614
    },
    {
     "a": "CENPI",
     "b": "CENPT",
-    "iLIS_best": 0.513
+    "iLIS_best": 0.521
    },
    {
     "a": "CENPK",
     "b": "CENPT",
-    "iLIS_best": 0.567
+    "iLIS_best": 0.569
    }
   ],
   "chain_genes": {
@@ -11421,9 +11431,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 4,
   "has_PAE": true,
-  "iLIS": 0.4397,
+  "iLIS": 0.4398,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -11435,26 +11445,31 @@
   "ptm": 0.68,
   "flcc_223": 1.0,
   "target_sub": "CTF3",
-  "iLIS_best": 0.4397,
-  "iLIS_avg": 0.4397,
-  "ipTM_best": 0.65,
-  "ipTM_avg": 0.65,
-  "conn_total": 7,
+  "iLIS_best": 0.3198,
+  "iLIS_avg": 0.3153,
+  "ipTM_best": 0.81,
+  "ipTM_avg": 0.806,
+  "conn_total": 8,
   "connections": [
    {
     "a": "CENPI",
     "b": "CENPL",
-    "iLIS_best": 0.445
+    "iLIS_best": 0.448
+   },
+   {
+    "a": "CENPI",
+    "b": "CENPN",
+    "iLIS_best": 0.127
    },
    {
     "a": "CENPI",
     "b": "CENPO",
-    "iLIS_best": 0.278
+    "iLIS_best": 0.282
    },
    {
     "a": "CENPI",
     "b": "CENPP",
-    "iLIS_best": 0.334
+    "iLIS_best": 0.344
    },
    {
     "a": "CENPL",
@@ -11464,17 +11479,17 @@
    {
     "a": "CENPN",
     "b": "CENPO",
-    "iLIS_best": 0.543
+    "iLIS_best": 0.544
    },
    {
     "a": "CENPN",
     "b": "CENPP",
-    "iLIS_best": 0.445
+    "iLIS_best": 0.448
    },
    {
     "a": "CENPO",
     "b": "CENPP",
-    "iLIS_best": 0.515
+    "iLIS_best": 0.516
    }
   ],
   "chain_genes": {
@@ -12189,9 +12204,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.4876,
+  "iLIS": 0.4927,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -12203,41 +12218,41 @@
   "ptm": 0.68,
   "flcc_223": 1.0,
   "target_sub": "AME1",
-  "iLIS_best": 0.4876,
-  "iLIS_avg": 0.4876,
-  "ipTM_best": 0.7,
-  "ipTM_avg": 0.7,
+  "iLIS_best": 0.2956,
+  "iLIS_avg": 0.2943,
+  "ipTM_best": 0.81,
+  "ipTM_avg": 0.81,
   "conn_total": 6,
   "connections": [
    {
     "a": "CENPL",
     "b": "CENPN",
-    "iLIS_best": 0.536
+    "iLIS_best": 0.541
    },
    {
     "a": "CENPN",
     "b": "CENPO",
-    "iLIS_best": 0.58
+    "iLIS_best": 0.587
    },
    {
     "a": "CENPN",
     "b": "CENPP",
-    "iLIS_best": 0.476
+    "iLIS_best": 0.481
    },
    {
     "a": "CENPN",
     "b": "CENPU",
-    "iLIS_best": 0.388
+    "iLIS_best": 0.391
    },
    {
     "a": "CENPO",
     "b": "CENPP",
-    "iLIS_best": 0.535
+    "iLIS_best": 0.551
    },
    {
     "a": "CENPP",
     "b": "CENPU",
-    "iLIS_best": 0.41
+    "iLIS_best": 0.415
    }
   ],
   "chain_genes": {
@@ -12602,9 +12617,9 @@
   ],
   "n": 7,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.4912,
+  "iLIS": 0.4926,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 7
@@ -12616,16 +12631,16 @@
   "ptm": 0.72,
   "flcc_223": 1.0,
   "target_sub": "",
-  "iLIS_best": 0.4912,
-  "iLIS_avg": 0.4912,
-  "ipTM_best": 0.73,
-  "ipTM_avg": 0.73,
+  "iLIS_best": 0.4223,
+  "iLIS_avg": 0.421,
+  "ipTM_best": 0.8,
+  "ipTM_avg": 0.8,
   "conn_total": 18,
   "connections": [
    {
     "a": "CENPN",
     "b": "CENPO",
-    "iLIS_best": 0.57
+    "iLIS_best": 0.577
    },
    {
     "a": "CENPN",
@@ -12635,22 +12650,22 @@
    {
     "a": "CENPN",
     "b": "CENPQ",
-    "iLIS_best": 0.438
+    "iLIS_best": 0.447
    },
    {
     "a": "CENPN",
     "b": "CENPU",
-    "iLIS_best": 0.418
+    "iLIS_best": 0.431
    },
    {
     "a": "CENPN",
     "b": "NKP1",
-    "iLIS_best": 0.436
+    "iLIS_best": 0.453
    },
    {
     "a": "CENPN",
     "b": "NKP2",
-    "iLIS_best": 0.202
+    "iLIS_best": 0.206
    },
    {
     "a": "CENPO",
@@ -12660,42 +12675,42 @@
    {
     "a": "CENPO",
     "b": "CENPQ",
-    "iLIS_best": 0.514
+    "iLIS_best": 0.515
    },
    {
     "a": "CENPO",
     "b": "NKP1",
-    "iLIS_best": 0.511
+    "iLIS_best": 0.523
    },
    {
     "a": "CENPO",
     "b": "NKP2",
-    "iLIS_best": 0.517
+    "iLIS_best": 0.522
    },
    {
     "a": "CENPP",
     "b": "CENPQ",
-    "iLIS_best": 0.524
+    "iLIS_best": 0.525
    },
    {
     "a": "CENPP",
     "b": "CENPU",
-    "iLIS_best": 0.514
+    "iLIS_best": 0.517
    },
    {
     "a": "CENPP",
     "b": "NKP1",
-    "iLIS_best": 0.488
+    "iLIS_best": 0.494
    },
    {
     "a": "CENPQ",
     "b": "CENPU",
-    "iLIS_best": 0.544
+    "iLIS_best": 0.548
    },
    {
     "a": "CENPQ",
     "b": "NKP1",
-    "iLIS_best": 0.529
+    "iLIS_best": 0.532
    },
    {
     "a": "CENPQ",
@@ -12705,12 +12720,12 @@
    {
     "a": "CENPU",
     "b": "NKP1",
-    "iLIS_best": 0.539
+    "iLIS_best": 0.541
    },
    {
     "a": "NKP1",
     "b": "NKP2",
-    "iLIS_best": 0.585
+    "iLIS_best": 0.586
    }
   ],
   "chain_genes": {
@@ -13461,9 +13476,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.375,
+  "iLIS": 0.3972,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -13475,16 +13490,16 @@
   "ptm": 0.5,
   "flcc_223": 1.0,
   "target_sub": "",
-  "iLIS_best": 0.375,
-  "iLIS_avg": 0.375,
-  "ipTM_best": 0.52,
-  "ipTM_avg": 0.52,
+  "iLIS_best": 0.2625,
+  "iLIS_avg": 0.2418,
+  "ipTM_best": 0.82,
+  "ipTM_avg": 0.82,
   "conn_total": 7,
   "connections": [
    {
     "a": "CFT2",
     "b": "PCF11",
-    "iLIS_best": 0.317
+    "iLIS_best": 0.32
    },
    {
     "a": "CLP1",
@@ -13504,7 +13519,7 @@
    {
     "a": "PCF11",
     "b": "RNA14",
-    "iLIS_best": 0.25
+    "iLIS_best": 0.272
    },
    {
     "a": "PCF11",
@@ -13514,7 +13529,7 @@
    {
     "a": "RNA14",
     "b": "RNA15",
-    "iLIS_best": 0.423
+    "iLIS_best": 0.426
    }
   ],
   "chain_genes": {
@@ -14651,9 +14666,9 @@
   ],
   "n": 6,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 2,
   "has_PAE": true,
-  "iLIS": 0.459,
+  "iLIS": 0.4602,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 6
@@ -14665,21 +14680,21 @@
   "ptm": 0.54,
   "flcc_223": 1.0,
   "target_sub": "SYF2",
-  "iLIS_best": 0.459,
-  "iLIS_avg": 0.459,
-  "ipTM_best": 0.54,
-  "ipTM_avg": 0.54,
+  "iLIS_best": 0.2148,
+  "iLIS_avg": 0.214,
+  "ipTM_best": 0.75,
+  "ipTM_avg": 0.746,
   "conn_total": 7,
   "connections": [
    {
     "a": "CLF1",
     "b": "NTC20",
-    "iLIS_best": 0.464
+    "iLIS_best": 0.475
    },
    {
     "a": "CLF1",
     "b": "PRP45",
-    "iLIS_best": 0.426
+    "iLIS_best": 0.428
    },
    {
     "a": "CLF1",
@@ -14689,7 +14704,7 @@
    {
     "a": "CLF1",
     "b": "SYF2",
-    "iLIS_best": 0.534
+    "iLIS_best": 0.54
    },
    {
     "a": "CWC23",
@@ -14699,12 +14714,12 @@
    {
     "a": "PRP45",
     "b": "PRP46",
-    "iLIS_best": 0.501
+    "iLIS_best": 0.514
    },
    {
     "a": "PRP45",
     "b": "SYF2",
-    "iLIS_best": 0.309
+    "iLIS_best": 0.315
    }
   ],
   "chain_genes": {
@@ -15632,9 +15647,9 @@
   ],
   "n": 6,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.4317,
+  "iLIS": 0.44,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 6
@@ -15646,56 +15661,56 @@
   "ptm": 0.67,
   "flcc_223": 1.0,
   "target_sub": "USB1",
-  "iLIS_best": 0.4317,
-  "iLIS_avg": 0.4317,
-  "ipTM_best": 0.63,
-  "ipTM_avg": 0.63,
+  "iLIS_best": 0.264,
+  "iLIS_avg": 0.26,
+  "ipTM_best": 0.71,
+  "ipTM_avg": 0.702,
   "conn_total": 9,
   "connections": [
    {
     "a": "CLF1",
     "b": "NTC20",
-    "iLIS_best": 0.528
+    "iLIS_best": 0.531
    },
    {
     "a": "CLF1",
     "b": "SYF1",
+    "iLIS_best": 0.472
+   },
+   {
+    "a": "CLF1",
+    "b": "SYF2",
     "iLIS_best": 0.47
    },
    {
     "a": "CLF1",
-    "b": "SYF2",
-    "iLIS_best": 0.467
-   },
-   {
-    "a": "CLF1",
     "b": "USB1",
-    "iLIS_best": 0.112
+    "iLIS_best": 0.12
    },
    {
     "a": "ISY1",
     "b": "SYF1",
-    "iLIS_best": 0.492
+    "iLIS_best": 0.494
    },
    {
     "a": "NTC20",
     "b": "SYF1",
-    "iLIS_best": 0.525
+    "iLIS_best": 0.529
    },
    {
     "a": "NTC20",
     "b": "SYF2",
-    "iLIS_best": 0.387
+    "iLIS_best": 0.427
    },
    {
     "a": "SYF1",
     "b": "SYF2",
-    "iLIS_best": 0.499
+    "iLIS_best": 0.505
    },
    {
     "a": "SYF1",
     "b": "USB1",
-    "iLIS_best": 0.405
+    "iLIS_best": 0.421
    }
   ],
   "chain_genes": {
@@ -16190,9 +16205,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.4205,
+  "iLIS": 0.4545,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -16204,31 +16219,36 @@
   "ptm": 0.57,
   "flcc_223": 1.0,
   "target_sub": "FIP1",
-  "iLIS_best": 0.4205,
-  "iLIS_avg": 0.4205,
-  "ipTM_best": 0.61,
-  "ipTM_avg": 0.61,
-  "conn_total": 6,
+  "iLIS_best": 0.28,
+  "iLIS_avg": 0.253,
+  "ipTM_best": 0.85,
+  "ipTM_avg": 0.844,
+  "conn_total": 7,
   "connections": [
    {
     "a": "CLP1",
     "b": "PCF11",
-    "iLIS_best": 0.601
+    "iLIS_best": 0.606
+   },
+   {
+    "a": "CLP1",
+    "b": "RNA14",
+    "iLIS_best": 0.281
    },
    {
     "a": "CLP1",
     "b": "RNA15",
-    "iLIS_best": 0.442
+    "iLIS_best": 0.443
    },
    {
     "a": "FIP1",
     "b": "RNA14",
-    "iLIS_best": 0.254
+    "iLIS_best": 0.261
    },
    {
     "a": "PCF11",
     "b": "RNA14",
-    "iLIS_best": 0.286
+    "iLIS_best": 0.296
    },
    {
     "a": "PCF11",
@@ -16238,7 +16258,7 @@
    {
     "a": "RNA14",
     "b": "RNA15",
-    "iLIS_best": 0.443
+    "iLIS_best": 0.458
    }
   ],
   "chain_genes": {
@@ -16670,21 +16690,21 @@
   "ptm": 0.49,
   "flcc_223": 1.0,
   "target_sub": "EMG1",
-  "iLIS_best": 0.3936,
-  "iLIS_avg": 0.3936,
-  "ipTM_best": 0.49,
-  "ipTM_avg": 0.49,
+  "iLIS_best": 0.1968,
+  "iLIS_avg": 0.1958,
+  "ipTM_best": 0.75,
+  "ipTM_avg": 0.75,
   "conn_total": 3,
   "connections": [
    {
     "a": "CMS1",
     "b": "RCL1",
-    "iLIS_best": 0.431
+    "iLIS_best": 0.433
    },
    {
     "a": "NEP1",
     "b": "NOP14",
-    "iLIS_best": 0.334
+    "iLIS_best": 0.342
    },
    {
     "a": "NOP14",
@@ -17203,10 +17223,10 @@
   "ptm": 0.49,
   "flcc_223": 1.0,
   "target_sub": "NOC4",
-  "iLIS_best": 0.4063,
-  "iLIS_avg": 0.4063,
-  "ipTM_best": 0.45,
-  "ipTM_avg": 0.45,
+  "iLIS_best": 0.2031,
+  "iLIS_avg": 0.1967,
+  "ipTM_best": 0.75,
+  "ipTM_avg": 0.738,
   "conn_total": 3,
   "connections": [
    {
@@ -17217,7 +17237,7 @@
    {
     "a": "NOC4",
     "b": "NOP14",
-    "iLIS_best": 0.482
+    "iLIS_best": 0.489
    },
    {
     "a": "NOP14",
@@ -18107,16 +18127,16 @@
   "ptm": 0.56,
   "flcc_223": 1.0,
   "target_sub": "DIP2",
-  "iLIS_best": 0.3211,
-  "iLIS_avg": 0.3211,
-  "ipTM_best": 0.47,
-  "ipTM_avg": 0.47,
+  "iLIS_best": 0.1607,
+  "iLIS_avg": 0.1571,
+  "ipTM_best": 0.67,
+  "ipTM_avg": 0.66,
   "conn_total": 3,
   "connections": [
    {
     "a": "CMS1",
     "b": "RCL1",
-    "iLIS_best": 0.253
+    "iLIS_best": 0.258
    },
    {
     "a": "NOP14",
@@ -18652,10 +18672,10 @@
   "ptm": 0.71,
   "flcc_223": 1.0,
   "target_sub": "",
-  "iLIS_best": 0.4063,
-  "iLIS_avg": 0.4063,
-  "ipTM_best": 0.64,
-  "ipTM_avg": 0.64,
+  "iLIS_best": 0.1625,
+  "iLIS_avg": 0.1609,
+  "ipTM_best": 0.77,
+  "ipTM_avg": 0.762,
   "conn_total": 4,
   "connections": [
    {
@@ -18671,12 +18691,12 @@
    {
     "a": "COQ3",
     "b": "COQ6",
-    "iLIS_best": 0.474
+    "iLIS_best": 0.477
    },
    {
     "a": "COQ4",
     "b": "COQ6",
-    "iLIS_best": 0.451
+    "iLIS_best": 0.456
    }
   ],
   "chain_genes": {
@@ -18752,9 +18772,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 4,
   "has_PAE": true,
-  "iLIS": 0.3564,
+  "iLIS": 0.4137,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -18766,36 +18786,36 @@
   "ptm": 0.7,
   "flcc_223": 0.8,
   "target_sub": "COQ9",
-  "iLIS_best": 0.3564,
-  "iLIS_avg": 0.3564,
-  "ipTM_best": 0.63,
-  "ipTM_avg": 0.63,
+  "iLIS_best": 0.1813,
+  "iLIS_avg": 0.1754,
+  "ipTM_best": 0.78,
+  "ipTM_avg": 0.774,
   "conn_total": 5,
   "connections": [
    {
     "a": "COQ10",
     "b": "COQ6",
-    "iLIS_best": 0.159
+    "iLIS_best": 0.16
    },
    {
     "a": "COQ3",
     "b": "COQ5",
-    "iLIS_best": 0.463
+    "iLIS_best": 0.469
    },
    {
     "a": "COQ3",
     "b": "COQ6",
-    "iLIS_best": 0.481
+    "iLIS_best": 0.485
    },
    {
     "a": "COQ3",
     "b": "COQ9",
-    "iLIS_best": 0.27
+    "iLIS_best": 0.297
    },
    {
     "a": "COQ6",
     "b": "COQ9",
-    "iLIS_best": 0.409
+    "iLIS_best": 0.417
    }
   ],
   "chain_genes": {
@@ -19163,9 +19183,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.5194,
+  "iLIS": 0.5234,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -19177,8 +19197,8 @@
   "ptm": 0.87,
   "flcc_223": 1.0,
   "target_sub": "COX3",
-  "iLIS_best": 0.5194,
-  "iLIS_avg": 0.5194,
+  "iLIS_best": 0.5234,
+  "iLIS_avg": 0.5205,
   "ipTM_best": 0.86,
   "ipTM_avg": 0.86,
   "conn_total": 6,
@@ -19186,32 +19206,32 @@
    {
     "a": "COX1",
     "b": "COX12",
-    "iLIS_best": 0.501
+    "iLIS_best": 0.505
    },
    {
     "a": "COX1",
     "b": "COX2",
-    "iLIS_best": 0.582
+    "iLIS_best": 0.587
    },
    {
     "a": "COX1",
     "b": "COX3",
-    "iLIS_best": 0.573
+    "iLIS_best": 0.578
    },
    {
     "a": "COX12",
     "b": "COX2",
-    "iLIS_best": 0.554
+    "iLIS_best": 0.56
    },
    {
     "a": "COX12",
     "b": "COX3",
-    "iLIS_best": 0.452
+    "iLIS_best": 0.455
    },
    {
     "a": "COX2",
     "b": "COX3",
-    "iLIS_best": 0.455
+    "iLIS_best": 0.463
    }
   ],
   "chain_genes": {
@@ -19599,10 +19619,10 @@
   "ptm": 0.84,
   "flcc_223": 1.0,
   "target_sub": "COX5A",
-  "iLIS_best": 0.5193,
-  "iLIS_avg": 0.5193,
-  "ipTM_best": 0.81,
-  "ipTM_avg": 0.81,
+  "iLIS_best": 0.4327,
+  "iLIS_avg": 0.4312,
+  "ipTM_best": 0.84,
+  "ipTM_avg": 0.84,
   "conn_total": 5,
   "connections": [
    {
@@ -19618,7 +19638,7 @@
    {
     "a": "COX1",
     "b": "COX5A",
-    "iLIS_best": 0.467
+    "iLIS_best": 0.477
    },
    {
     "a": "COX12",
@@ -19628,7 +19648,7 @@
    {
     "a": "COX2",
     "b": "COX5A",
-    "iLIS_best": 0.464
+    "iLIS_best": 0.466
    }
   ],
   "chain_genes": {
@@ -20000,9 +20020,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.5352,
+  "iLIS": 0.5364,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -20014,36 +20034,36 @@
   "ptm": 0.85,
   "flcc_223": 1.0,
   "target_sub": "COX9",
-  "iLIS_best": 0.5352,
-  "iLIS_avg": 0.5352,
-  "ipTM_best": 0.83,
-  "ipTM_avg": 0.83,
+  "iLIS_best": 0.447,
+  "iLIS_avg": 0.4455,
+  "ipTM_best": 0.84,
+  "ipTM_avg": 0.84,
   "conn_total": 5,
   "connections": [
    {
     "a": "COX1",
     "b": "COX12",
-    "iLIS_best": 0.504
+    "iLIS_best": 0.508
    },
    {
     "a": "COX1",
     "b": "COX2",
-    "iLIS_best": 0.587
+    "iLIS_best": 0.59
    },
    {
     "a": "COX1",
     "b": "COX9",
-    "iLIS_best": 0.471
+    "iLIS_best": 0.474
    },
    {
     "a": "COX12",
     "b": "COX2",
-    "iLIS_best": 0.559
+    "iLIS_best": 0.56
    },
    {
     "a": "COX2",
     "b": "COX9",
-    "iLIS_best": 0.554
+    "iLIS_best": 0.555
    }
   ],
   "chain_genes": {
@@ -20417,9 +20437,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 2,
   "has_PAE": true,
-  "iLIS": 0.399,
+  "iLIS": 0.4088,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -20431,41 +20451,41 @@
   "ptm": 0.82,
   "flcc_223": 1.0,
   "target_sub": "PET100",
-  "iLIS_best": 0.399,
-  "iLIS_avg": 0.399,
-  "ipTM_best": 0.78,
-  "ipTM_avg": 0.78,
+  "iLIS_best": 0.4088,
+  "iLIS_avg": 0.403,
+  "ipTM_best": 0.84,
+  "ipTM_avg": 0.84,
   "conn_total": 6,
   "connections": [
    {
     "a": "COX1",
     "b": "COX12",
-    "iLIS_best": 0.45
+    "iLIS_best": 0.459
    },
    {
     "a": "COX1",
     "b": "COX2",
-    "iLIS_best": 0.577
+    "iLIS_best": 0.583
    },
    {
     "a": "COX1",
     "b": "PT100",
-    "iLIS_best": 0.385
+    "iLIS_best": 0.402
    },
    {
     "a": "COX12",
     "b": "COX2",
-    "iLIS_best": 0.507
+    "iLIS_best": 0.515
    },
    {
     "a": "COX12",
     "b": "PT100",
-    "iLIS_best": 0.139
+    "iLIS_best": 0.147
    },
    {
     "a": "COX2",
     "b": "PT100",
-    "iLIS_best": 0.336
+    "iLIS_best": 0.353
    }
   ],
   "chain_genes": {
@@ -20827,9 +20847,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.3852,
+  "iLIS": 0.4222,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -20842,9 +20862,9 @@
   "flcc_223": 1.0,
   "target_sub": "RCF2",
   "iLIS_best": 0.3852,
-  "iLIS_avg": 0.3852,
-  "ipTM_best": 0.78,
-  "ipTM_avg": 0.78,
+  "iLIS_avg": 0.3631,
+  "ipTM_best": 0.85,
+  "ipTM_avg": 0.842,
   "conn_total": 6,
   "connections": [
    {
@@ -20870,7 +20890,7 @@
    {
     "a": "COX12",
     "b": "RCF2",
-    "iLIS_best": 0.286
+    "iLIS_best": 0.292
    },
    {
     "a": "COX2",
@@ -21669,9 +21689,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.4042,
+  "iLIS": 0.4115,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -21683,31 +21703,31 @@
   "ptm": 0.69,
   "flcc_223": 1.0,
   "target_sub": "SCO2",
-  "iLIS_best": 0.4042,
-  "iLIS_avg": 0.4042,
-  "ipTM_best": 0.63,
-  "ipTM_avg": 0.63,
+  "iLIS_best": 0.2743,
+  "iLIS_avg": 0.2709,
+  "ipTM_best": 0.74,
+  "ipTM_avg": 0.736,
   "conn_total": 4,
   "connections": [
    {
     "a": "COX18",
     "b": "MSS2",
-    "iLIS_best": 0.463
+    "iLIS_best": 0.467
    },
    {
     "a": "COX18",
     "b": "PNT1",
-    "iLIS_best": 0.406
+    "iLIS_best": 0.423
    },
    {
     "a": "MSS2",
     "b": "PNT1",
-    "iLIS_best": 0.46
+    "iLIS_best": 0.464
    },
    {
     "a": "MSS2",
     "b": "SCO2",
-    "iLIS_best": 0.287
+    "iLIS_best": 0.297
    }
   ],
   "chain_genes": {
@@ -22850,9 +22870,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.3573,
+  "iLIS": 0.4157,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -22864,11 +22884,11 @@
   "ptm": 0.48,
   "flcc_223": 0.6,
   "target_sub": "RAD24",
-  "iLIS_best": 0.3573,
-  "iLIS_avg": 0.3573,
-  "ipTM_best": 0.48,
-  "ipTM_avg": 0.48,
-  "conn_total": 5,
+  "iLIS_best": 0.1886,
+  "iLIS_avg": 0.185,
+  "ipTM_best": 0.77,
+  "ipTM_avg": 0.752,
+  "conn_total": 6,
   "connections": [
    {
     "a": "CTF18",
@@ -22878,12 +22898,17 @@
    {
     "a": "CTF18",
     "b": "DCC1",
-    "iLIS_best": 0.433
+    "iLIS_best": 0.44
+   },
+   {
+    "a": "CTF18",
+    "b": "RAD24",
+    "iLIS_best": 0.113
    },
    {
     "a": "CTF8",
     "b": "DCC1",
-    "iLIS_best": 0.431
+    "iLIS_best": 0.435
    },
    {
     "a": "CTF8",
@@ -23684,9 +23709,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.3288,
+  "iLIS": 0.3319,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -23698,26 +23723,26 @@
   "ptm": 0.56,
   "flcc_223": 1.0,
   "target_sub": "DCC1",
-  "iLIS_best": 0.3288,
-  "iLIS_avg": 0.3288,
-  "ipTM_best": 0.52,
-  "ipTM_avg": 0.52,
+  "iLIS_best": 0.1659,
+  "iLIS_avg": 0.1643,
+  "ipTM_best": 0.78,
+  "ipTM_avg": 0.772,
   "conn_total": 5,
   "connections": [
    {
     "a": "CTF18",
     "b": "DCC1",
-    "iLIS_best": 0.332
+    "iLIS_best": 0.345
    },
    {
     "a": "CTF18",
     "b": "RFC4",
-    "iLIS_best": 0.317
+    "iLIS_best": 0.32
    },
    {
     "a": "CTF18",
     "b": "RFC5",
-    "iLIS_best": 0.201
+    "iLIS_best": 0.22
    },
    {
     "a": "RAD24",
@@ -24255,10 +24280,10 @@
   "ptm": 0.57,
   "flcc_223": 1.0,
   "target_sub": "RFC3",
-  "iLIS_best": 0.3904,
-  "iLIS_avg": 0.3904,
-  "ipTM_best": 0.53,
-  "ipTM_avg": 0.53,
+  "iLIS_best": 0.2342,
+  "iLIS_avg": 0.2333,
+  "ipTM_best": 0.8,
+  "ipTM_avg": 0.794,
   "conn_total": 6,
   "connections": [
    {
@@ -24269,7 +24294,7 @@
    {
     "a": "CTF18",
     "b": "RFC3",
-    "iLIS_best": 0.374
+    "iLIS_best": 0.376
    },
    {
     "a": "CTF18",
@@ -24284,12 +24309,12 @@
    {
     "a": "RFC2",
     "b": "RFC3",
-    "iLIS_best": 0.429
+    "iLIS_best": 0.449
    },
    {
     "a": "RFC2",
     "b": "RFC5",
-    "iLIS_best": 0.45
+    "iLIS_best": 0.46
    }
   ],
   "chain_genes": {
@@ -25785,9 +25810,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.3291,
+  "iLIS": 0.3532,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -25799,26 +25824,26 @@
   "ptm": 0.43,
   "flcc_223": 1.0,
   "target_sub": "PRP11",
-  "iLIS_best": 0.3291,
-  "iLIS_avg": 0.3291,
-  "ipTM_best": 0.47,
-  "ipTM_avg": 0.47,
+  "iLIS_best": 0.2303,
+  "iLIS_avg": 0.2242,
+  "ipTM_best": 0.65,
+  "ipTM_avg": 0.628,
   "conn_total": 7,
   "connections": [
    {
     "a": "CUS1",
     "b": "HSH49",
-    "iLIS_best": 0.474
+    "iLIS_best": 0.479
    },
    {
     "a": "CUS1",
     "b": "PRP11",
-    "iLIS_best": 0.179
+    "iLIS_best": 0.198
    },
    {
     "a": "CUS1",
     "b": "PRP9",
-    "iLIS_best": 0.5
+    "iLIS_best": 0.504
    },
    {
     "a": "CUS2",
@@ -25828,7 +25853,7 @@
    {
     "a": "HSH49",
     "b": "PRP11",
-    "iLIS_best": 0.255
+    "iLIS_best": 0.269
    },
    {
     "a": "HSH49",
@@ -26747,9 +26772,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 4,
   "has_PAE": true,
-  "iLIS": 0.5091,
+  "iLIS": 0.5248,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -26761,41 +26786,41 @@
   "ptm": 0.43,
   "flcc_223": 1.0,
   "target_sub": "DAD3",
-  "iLIS_best": 0.5091,
-  "iLIS_avg": 0.5091,
-  "ipTM_best": 0.54,
-  "ipTM_avg": 0.54,
+  "iLIS_best": 0.5248,
+  "iLIS_avg": 0.5134,
+  "ipTM_best": 0.7,
+  "ipTM_avg": 0.69,
   "conn_total": 6,
   "connections": [
    {
     "a": "DAD1",
     "b": "DAD3",
-    "iLIS_best": 0.596
+    "iLIS_best": 0.606
    },
    {
     "a": "DAD1",
     "b": "DAM1",
-    "iLIS_best": 0.614
+    "iLIS_best": 0.623
    },
    {
     "a": "DAD1",
     "b": "DUO1",
-    "iLIS_best": 0.286
+    "iLIS_best": 0.329
    },
    {
     "a": "DAD3",
     "b": "DAM1",
-    "iLIS_best": 0.597
+    "iLIS_best": 0.606
    },
    {
     "a": "DAD3",
     "b": "DUO1",
-    "iLIS_best": 0.552
+    "iLIS_best": 0.59
    },
    {
     "a": "DAM1",
     "b": "DUO1",
-    "iLIS_best": 0.408
+    "iLIS_best": 0.413
    }
   ],
   "chain_genes": {
@@ -27032,9 +27057,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.4598,
+  "iLIS": 0.4601,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -27046,16 +27071,16 @@
   "ptm": 0.4,
   "flcc_223": 1.0,
   "target_sub": "SPC34",
-  "iLIS_best": 0.4598,
-  "iLIS_avg": 0.4598,
-  "ipTM_best": 0.43,
-  "ipTM_avg": 0.43,
+  "iLIS_best": 0.3835,
+  "iLIS_avg": 0.3812,
+  "ipTM_best": 0.59,
+  "ipTM_avg": 0.586,
   "conn_total": 5,
   "connections": [
    {
     "a": "DAD1",
     "b": "DAM1",
-    "iLIS_best": 0.576
+    "iLIS_best": 0.577
    },
    {
     "a": "DAD1",
@@ -27065,17 +27090,17 @@
    {
     "a": "DAM1",
     "b": "DUO1",
-    "iLIS_best": 0.416
+    "iLIS_best": 0.438
    },
    {
     "a": "DAM1",
     "b": "SPC34",
-    "iLIS_best": 0.555
+    "iLIS_best": 0.562
    },
    {
     "a": "DUO1",
     "b": "SPC34",
-    "iLIS_best": 0.505
+    "iLIS_best": 0.517
    }
   ],
   "chain_genes": {
@@ -27183,9 +27208,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.3885,
+  "iLIS": 0.4019,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -27197,41 +27222,41 @@
   "ptm": 0.39,
   "flcc_223": 1.0,
   "target_sub": "DUO1",
-  "iLIS_best": 0.3885,
-  "iLIS_avg": 0.3885,
-  "ipTM_best": 0.4,
-  "ipTM_avg": 0.4,
+  "iLIS_best": 0.4019,
+  "iLIS_avg": 0.3965,
+  "ipTM_best": 0.47,
+  "ipTM_avg": 0.466,
   "conn_total": 6,
   "connections": [
    {
     "a": "DAM1",
     "b": "DUO1",
-    "iLIS_best": 0.457
+    "iLIS_best": 0.471
    },
    {
     "a": "DAM1",
     "b": "SPC19",
-    "iLIS_best": 0.28
+    "iLIS_best": 0.309
    },
    {
     "a": "DAM1",
     "b": "SPC34",
-    "iLIS_best": 0.518
+    "iLIS_best": 0.527
    },
    {
     "a": "DUO1",
     "b": "SPC19",
-    "iLIS_best": 0.204
+    "iLIS_best": 0.233
    },
    {
     "a": "DUO1",
     "b": "SPC34",
-    "iLIS_best": 0.482
+    "iLIS_best": 0.504
    },
    {
     "a": "SPC19",
     "b": "SPC34",
-    "iLIS_best": 0.389
+    "iLIS_best": 0.403
    }
   ],
   "chain_genes": {
@@ -27482,10 +27507,10 @@
   "ptm": 0.55,
   "flcc_223": 1.0,
   "target_sub": "GFD1",
-  "iLIS_best": 0.5715,
-  "iLIS_avg": 0.5715,
-  "ipTM_best": 0.59,
-  "ipTM_avg": 0.59,
+  "iLIS_best": 0.2858,
+  "iLIS_avg": 0.2822,
+  "ipTM_best": 0.78,
+  "ipTM_avg": 0.77,
   "conn_total": 3,
   "connections": [
    {
@@ -27501,7 +27526,7 @@
    {
     "a": "GLE1",
     "b": "NUP42",
-    "iLIS_best": 0.65
+    "iLIS_best": 0.654
    }
   ],
   "chain_genes": {
@@ -27629,9 +27654,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.496,
+  "iLIS": 0.5288,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -27643,16 +27668,16 @@
   "ptm": 0.46,
   "flcc_223": 1.0,
   "target_sub": "",
-  "iLIS_best": 0.496,
-  "iLIS_avg": 0.496,
-  "ipTM_best": 0.44,
-  "ipTM_avg": 0.44,
+  "iLIS_best": 0.2014,
+  "iLIS_avg": 0.1903,
+  "ipTM_best": 0.76,
+  "ipTM_avg": 0.748,
   "conn_total": 4,
   "connections": [
    {
     "a": "DBP5",
     "b": "GLE1",
-    "iLIS_best": 0.577
+    "iLIS_best": 0.581
    },
    {
     "a": "DBP5",
@@ -27662,12 +27687,12 @@
    {
     "a": "GLE1",
     "b": "NU100",
-    "iLIS_best": 0.384
+    "iLIS_best": 0.427
    },
    {
     "a": "GLE1",
     "b": "NUP42",
-    "iLIS_best": 0.556
+    "iLIS_best": 0.561
    }
   ],
   "chain_genes": {
@@ -28770,9 +28795,9 @@
   ],
   "n": 8,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 2,
   "has_PAE": true,
-  "iLIS": 0.3557,
+  "iLIS": 0.3627,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 8
@@ -28784,16 +28809,16 @@
   "ptm": 0.63,
   "flcc_223": 0.875,
   "target_sub": "TMA23",
-  "iLIS_best": 0.3557,
-  "iLIS_avg": 0.3557,
-  "ipTM_best": 0.6,
-  "ipTM_avg": 0.6,
+  "iLIS_best": 0.1849,
+  "iLIS_avg": 0.1832,
+  "ipTM_best": 0.75,
+  "ipTM_avg": 0.748,
   "conn_total": 14,
   "connections": [
    {
     "a": "DHR2",
     "b": "TMA23",
-    "iLIS_best": 0.222
+    "iLIS_best": 0.228
    },
    {
     "a": "FBRL",
@@ -28803,32 +28828,32 @@
    {
     "a": "FBRL",
     "b": "NOP58",
-    "iLIS_best": 0.469
+    "iLIS_best": 0.473
    },
    {
     "a": "FBRL",
     "b": "SNU13",
-    "iLIS_best": 0.367
+    "iLIS_best": 0.399
    },
    {
     "a": "FBRL",
     "b": "SRP40",
-    "iLIS_best": 0.486
+    "iLIS_best": 0.49
    },
    {
     "a": "FBRL",
     "b": "TMA23",
-    "iLIS_best": 0.308
+    "iLIS_best": 0.335
    },
    {
     "a": "NOP56",
     "b": "NOP58",
-    "iLIS_best": 0.517
+    "iLIS_best": 0.518
    },
    {
     "a": "NOP56",
     "b": "PXR1",
-    "iLIS_best": 0.37
+    "iLIS_best": 0.374
    },
    {
     "a": "NOP56",
@@ -28838,27 +28863,27 @@
    {
     "a": "NOP58",
     "b": "PXR1",
-    "iLIS_best": 0.336
+    "iLIS_best": 0.342
    },
    {
     "a": "NOP58",
     "b": "SNU13",
-    "iLIS_best": 0.299
+    "iLIS_best": 0.328
    },
    {
     "a": "NOP58",
     "b": "SRP40",
-    "iLIS_best": 0.297
+    "iLIS_best": 0.306
    },
    {
     "a": "NOP58",
     "b": "TMA23",
-    "iLIS_best": 0.365
+    "iLIS_best": 0.371
    },
    {
     "a": "SNU13",
     "b": "SRP40",
-    "iLIS_best": 0.256
+    "iLIS_best": 0.283
    }
   ],
   "chain_genes": {
@@ -29682,9 +29707,9 @@
   ],
   "n": 6,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.333,
+  "iLIS": 0.3686,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 6
@@ -29696,10 +29721,10 @@
   "ptm": 0.5,
   "flcc_223": 1.0,
   "target_sub": "",
-  "iLIS_best": 0.333,
-  "iLIS_avg": 0.333,
-  "ipTM_best": 0.4,
-  "ipTM_avg": 0.4,
+  "iLIS_best": 0.1779,
+  "iLIS_avg": 0.1763,
+  "ipTM_best": 0.84,
+  "ipTM_avg": 0.832,
   "conn_total": 8,
   "connections": [
    {
@@ -29710,17 +29735,17 @@
    {
     "a": "DNA2",
     "b": "RFA2",
-    "iLIS_best": 0.1
+    "iLIS_best": 0.126
    },
    {
     "a": "LCD1",
     "b": "RFA1",
-    "iLIS_best": 0.234
+    "iLIS_best": 0.254
    },
    {
     "a": "RFA1",
     "b": "RFA2",
-    "iLIS_best": 0.569
+    "iLIS_best": 0.575
    },
    {
     "a": "RFA1",
@@ -29730,17 +29755,17 @@
    {
     "a": "RFA1",
     "b": "RT105",
-    "iLIS_best": 0.235
+    "iLIS_best": 0.247
    },
    {
     "a": "RFA2",
     "b": "RFA3",
-    "iLIS_best": 0.557
+    "iLIS_best": 0.562
    },
    {
     "a": "RFA2",
     "b": "RT105",
-    "iLIS_best": 0.217
+    "iLIS_best": 0.23
    }
   ],
   "chain_genes": {
@@ -29923,9 +29948,9 @@
   ],
   "n": 7,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 2,
   "has_PAE": true,
-  "iLIS": 0.3434,
+  "iLIS": 0.3543,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 7
@@ -29937,26 +29962,26 @@
   "ptm": 0.5,
   "flcc_223": 0.8571,
   "target_sub": "",
-  "iLIS_best": 0.3434,
-  "iLIS_avg": 0.3434,
-  "ipTM_best": 0.48,
-  "ipTM_avg": 0.48,
+  "iLIS_best": 0.1526,
+  "iLIS_avg": 0.1509,
+  "ipTM_best": 0.67,
+  "ipTM_avg": 0.67,
   "conn_total": 9,
   "connections": [
    {
     "a": "DSL1",
     "b": "SEC39",
-    "iLIS_best": 0.358
+    "iLIS_best": 0.38
    },
    {
     "a": "DSL1",
     "b": "TIP20",
-    "iLIS_best": 0.38
+    "iLIS_best": 0.396
    },
    {
     "a": "SEC20",
     "b": "TIP20",
-    "iLIS_best": 0.541
+    "iLIS_best": 0.543
    },
    {
     "a": "SEC20",
@@ -29976,17 +30001,17 @@
    {
     "a": "TIP20",
     "b": "UFE1",
-    "iLIS_best": 0.137
+    "iLIS_best": 0.176
    },
    {
     "a": "TIP20",
     "b": "YOP1",
-    "iLIS_best": 0.168
+    "iLIS_best": 0.239
    },
    {
     "a": "UFE1",
     "b": "USE1",
-    "iLIS_best": 0.267
+    "iLIS_best": 0.273
    }
   ],
   "chain_genes": {
@@ -30331,9 +30356,9 @@
   "flcc_223": 1.0,
   "target_sub": "GCN3",
   "iLIS_best": 0.4266,
-  "iLIS_avg": 0.4266,
-  "ipTM_best": 0.71,
-  "ipTM_avg": 0.71,
+  "iLIS_avg": 0.4212,
+  "ipTM_best": 0.79,
+  "ipTM_avg": 0.788,
   "conn_total": 6,
   "connections": [
    {
@@ -30848,16 +30873,16 @@
   "ptm": 0.49,
   "flcc_223": 1.0,
   "target_sub": "HCR1",
-  "iLIS_best": 0.3238,
-  "iLIS_avg": 0.3238,
-  "ipTM_best": 0.5,
-  "ipTM_avg": 0.5,
+  "iLIS_best": 0.1943,
+  "iLIS_avg": 0.1929,
+  "ipTM_best": 0.81,
+  "ipTM_avg": 0.804,
   "conn_total": 6,
   "connections": [
    {
     "a": "EIF3B",
     "b": "EIF3G",
-    "iLIS_best": 0.313
+    "iLIS_best": 0.321
    },
    {
     "a": "EIF3B",
@@ -30872,17 +30897,17 @@
    {
     "a": "EIF3G",
     "b": "EIF3I",
-    "iLIS_best": 0.45
+    "iLIS_best": 0.451
    },
    {
     "a": "EIF3G",
     "b": "IF4A",
-    "iLIS_best": 0.204
+    "iLIS_best": 0.219
    },
    {
     "a": "EIF3I",
     "b": "IF4A",
-    "iLIS_best": 0.291
+    "iLIS_best": 0.318
    }
   ],
   "chain_genes": {
@@ -31553,9 +31578,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 2,
   "has_PAE": true,
-  "iLIS": 0.3357,
+  "iLIS": 0.3547,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -31567,31 +31592,31 @@
   "ptm": 0.48,
   "flcc_223": 1.0,
   "target_sub": "TIF3",
-  "iLIS_best": 0.3357,
-  "iLIS_avg": 0.3357,
-  "ipTM_best": 0.48,
-  "ipTM_avg": 0.48,
+  "iLIS_best": 0.2066,
+  "iLIS_avg": 0.1927,
+  "ipTM_best": 0.83,
+  "ipTM_avg": 0.83,
   "conn_total": 6,
   "connections": [
    {
     "a": "EIF3B",
     "b": "EIF3G",
-    "iLIS_best": 0.35
+    "iLIS_best": 0.353
    },
    {
     "a": "EIF3B",
     "b": "EIF3I",
-    "iLIS_best": 0.468
+    "iLIS_best": 0.475
    },
    {
     "a": "EIF3G",
     "b": "EIF3I",
-    "iLIS_best": 0.479
+    "iLIS_best": 0.481
    },
    {
     "a": "EIF3G",
     "b": "IF4A",
-    "iLIS_best": 0.185
+    "iLIS_best": 0.198
    },
    {
     "a": "EIF3G",
@@ -31601,7 +31626,7 @@
    {
     "a": "EIF3I",
     "b": "IF4A",
-    "iLIS_best": 0.255
+    "iLIS_best": 0.292
    }
   ],
   "chain_genes": {
@@ -31944,26 +31969,26 @@
   "ptm": 0.8,
   "flcc_223": 1.0,
   "target_sub": "",
-  "iLIS_best": 0.3845,
-  "iLIS_avg": 0.3845,
-  "ipTM_best": 0.78,
-  "ipTM_avg": 0.78,
+  "iLIS_best": 0.2564,
+  "iLIS_avg": 0.2551,
+  "ipTM_best": 0.88,
+  "ipTM_avg": 0.88,
   "conn_total": 14,
   "connections": [
    {
     "a": "ELP1",
     "b": "ELP2",
-    "iLIS_best": 0.331
+    "iLIS_best": 0.35
    },
    {
     "a": "ELP1",
     "b": "ELP3",
-    "iLIS_best": 0.504
+    "iLIS_best": 0.511
    },
    {
     "a": "ELP1",
     "b": "ELP4",
-    "iLIS_best": 0.35
+    "iLIS_best": 0.369
    },
    {
     "a": "ELP1",
@@ -31973,12 +31998,12 @@
    {
     "a": "ELP1",
     "b": "ELP6",
-    "iLIS_best": 0.392
+    "iLIS_best": 0.398
    },
    {
     "a": "ELP1",
     "b": "KTI12",
-    "iLIS_best": 0.306
+    "iLIS_best": 0.328
    },
    {
     "a": "ELP2",
@@ -31993,7 +32018,7 @@
    {
     "a": "ELP3",
     "b": "ELP4",
-    "iLIS_best": 0.318
+    "iLIS_best": 0.321
    },
    {
     "a": "ELP3",
@@ -32003,12 +32028,12 @@
    {
     "a": "ELP3",
     "b": "ELP6",
-    "iLIS_best": 0.409
+    "iLIS_best": 0.45
    },
    {
     "a": "ELP3",
     "b": "KTI12",
-    "iLIS_best": 0.331
+    "iLIS_best": 0.342
    },
    {
     "a": "ELP4",
@@ -32419,9 +32444,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.3926,
+  "iLIS": 0.3934,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -32433,21 +32458,21 @@
   "ptm": 0.75,
   "flcc_223": 1.0,
   "target_sub": "EMC3",
-  "iLIS_best": 0.3926,
-  "iLIS_avg": 0.3926,
-  "ipTM_best": 0.7,
-  "ipTM_avg": 0.7,
+  "iLIS_best": 0.3279,
+  "iLIS_avg": 0.3266,
+  "ipTM_best": 0.74,
+  "ipTM_avg": 0.74,
   "conn_total": 5,
   "connections": [
    {
     "a": "EMC1",
     "b": "EMC10",
-    "iLIS_best": 0.472
+    "iLIS_best": 0.476
    },
    {
     "a": "EMC1",
     "b": "EMC3",
-    "iLIS_best": 0.402
+    "iLIS_best": 0.403
    },
    {
     "a": "EMC1",
@@ -32457,12 +32482,12 @@
    {
     "a": "EMC10",
     "b": "SOP4",
-    "iLIS_best": 0.374
+    "iLIS_best": 0.375
    },
    {
     "a": "EMC3",
     "b": "SOP4",
-    "iLIS_best": 0.216
+    "iLIS_best": 0.237
    }
   ],
   "chain_genes": {
@@ -32599,9 +32624,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.4261,
+  "iLIS": 0.4318,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -32613,31 +32638,31 @@
   "ptm": 0.75,
   "flcc_223": 1.0,
   "target_sub": "EMC5",
-  "iLIS_best": 0.4261,
-  "iLIS_avg": 0.4261,
-  "ipTM_best": 0.7,
-  "ipTM_avg": 0.7,
+  "iLIS_best": 0.2878,
+  "iLIS_avg": 0.2853,
+  "ipTM_best": 0.74,
+  "ipTM_avg": 0.74,
   "conn_total": 4,
   "connections": [
    {
     "a": "EMC1",
     "b": "EMC10",
-    "iLIS_best": 0.469
+    "iLIS_best": 0.472
    },
    {
     "a": "EMC1",
     "b": "EMC5",
-    "iLIS_best": 0.373
+    "iLIS_best": 0.379
    },
    {
     "a": "EMC1",
     "b": "SOP4",
-    "iLIS_best": 0.493
+    "iLIS_best": 0.502
    },
    {
     "a": "EMC10",
     "b": "SOP4",
-    "iLIS_best": 0.37
+    "iLIS_best": 0.374
    }
   ],
   "chain_genes": {
@@ -33002,15 +33027,15 @@
   "flcc_223": 1.0,
   "target_sub": "ERP1",
   "iLIS_best": 0.4361,
-  "iLIS_avg": 0.4361,
-  "ipTM_best": 0.55,
-  "ipTM_avg": 0.55,
+  "iLIS_avg": 0.4269,
+  "ipTM_best": 0.6,
+  "ipTM_avg": 0.598,
   "conn_total": 6,
   "connections": [
    {
     "a": "EMP24",
     "b": "ERP1",
-    "iLIS_best": 0.444
+    "iLIS_best": 0.446
    },
    {
     "a": "EMP24",
@@ -33035,7 +33060,7 @@
    {
     "a": "ERP5",
     "b": "TMEDA",
-    "iLIS_best": 0.419
+    "iLIS_best": 0.43
    }
   ],
   "chain_genes": {
@@ -33061,9 +33086,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 2,
   "has_PAE": true,
-  "iLIS": 0.4953,
+  "iLIS": 0.4996,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -33075,41 +33100,41 @@
   "ptm": 0.68,
   "flcc_223": 1.0,
   "target_sub": "ERP2",
-  "iLIS_best": 0.4953,
-  "iLIS_avg": 0.4953,
+  "iLIS_best": 0.4996,
+  "iLIS_avg": 0.4966,
   "ipTM_best": 0.68,
-  "ipTM_avg": 0.68,
+  "ipTM_avg": 0.67,
   "conn_total": 6,
   "connections": [
    {
     "a": "EMP24",
     "b": "ERP2",
-    "iLIS_best": 0.533
+    "iLIS_best": 0.542
    },
    {
     "a": "EMP24",
     "b": "ERP5",
-    "iLIS_best": 0.552
+    "iLIS_best": 0.558
    },
    {
     "a": "EMP24",
     "b": "TMEDA",
-    "iLIS_best": 0.465
+    "iLIS_best": 0.471
    },
    {
     "a": "ERP2",
     "b": "ERP5",
-    "iLIS_best": 0.466
+    "iLIS_best": 0.468
    },
    {
     "a": "ERP2",
     "b": "TMEDA",
-    "iLIS_best": 0.515
+    "iLIS_best": 0.52
    },
    {
     "a": "ERP5",
     "b": "TMEDA",
-    "iLIS_best": 0.44
+    "iLIS_best": 0.471
    }
   ],
   "chain_genes": {
@@ -33150,9 +33175,9 @@
   "flcc_223": 1.0,
   "target_sub": "ERP3",
   "iLIS_best": 0.533,
-  "iLIS_avg": 0.533,
-  "ipTM_best": 0.58,
-  "ipTM_avg": 0.58,
+  "iLIS_avg": 0.5195,
+  "ipTM_best": 0.64,
+  "ipTM_avg": 0.634,
   "conn_total": 6,
   "connections": [
    {
@@ -33173,7 +33198,7 @@
    {
     "a": "ERP3",
     "b": "ERP5",
-    "iLIS_best": 0.478
+    "iLIS_best": 0.48
    },
    {
     "a": "ERP3",
@@ -33209,9 +33234,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 2,
   "has_PAE": true,
-  "iLIS": 0.48,
+  "iLIS": 0.493,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -33223,10 +33248,10 @@
   "ptm": 0.69,
   "flcc_223": 1.0,
   "target_sub": "ERP4",
-  "iLIS_best": 0.48,
-  "iLIS_avg": 0.48,
-  "ipTM_best": 0.69,
-  "ipTM_avg": 0.69,
+  "iLIS_best": 0.493,
+  "iLIS_avg": 0.4827,
+  "ipTM_best": 0.68,
+  "ipTM_avg": 0.67,
   "conn_total": 6,
   "connections": [
    {
@@ -33237,27 +33262,27 @@
    {
     "a": "EMP24",
     "b": "ERP5",
-    "iLIS_best": 0.536
+    "iLIS_best": 0.548
    },
    {
     "a": "EMP24",
     "b": "TMEDA",
-    "iLIS_best": 0.46
+    "iLIS_best": 0.463
    },
    {
     "a": "ERP4",
     "b": "ERP5",
-    "iLIS_best": 0.416
+    "iLIS_best": 0.429
    },
    {
     "a": "ERP4",
     "b": "TMEDA",
-    "iLIS_best": 0.51
+    "iLIS_best": 0.512
    },
    {
     "a": "ERP5",
     "b": "TMEDA",
-    "iLIS_best": 0.426
+    "iLIS_best": 0.495
    }
   ],
   "chain_genes": {
@@ -33297,36 +33322,41 @@
   "ptm": 0.43,
   "flcc_223": 1.0,
   "target_sub": "RRT6",
-  "iLIS_best": 0.3638,
-  "iLIS_avg": 0.3638,
-  "ipTM_best": 0.38,
-  "ipTM_avg": 0.38,
-  "conn_total": 5,
+  "iLIS_best": 0.3395,
+  "iLIS_avg": 0.3287,
+  "ipTM_best": 0.49,
+  "ipTM_avg": 0.486,
+  "conn_total": 6,
   "connections": [
    {
     "a": "EMP24",
     "b": "ERP5",
-    "iLIS_best": 0.38
+    "iLIS_best": 0.399
    },
    {
     "a": "EMP24",
     "b": "RRT6",
-    "iLIS_best": 0.305
+    "iLIS_best": 0.308
    },
    {
     "a": "EMP24",
     "b": "TMEDA",
-    "iLIS_best": 0.449
+    "iLIS_best": 0.464
    },
    {
     "a": "ERP5",
     "b": "RRT6",
-    "iLIS_best": 0.368
+    "iLIS_best": 0.37
+   },
+   {
+    "a": "ERP5",
+    "b": "TMEDA",
+    "iLIS_best": 0.216
    },
    {
     "a": "RRT6",
     "b": "TMEDA",
-    "iLIS_best": 0.317
+    "iLIS_best": 0.321
    }
   ],
   "chain_genes": {
@@ -33626,9 +33656,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 2,
   "has_PAE": true,
-  "iLIS": 0.5064,
+  "iLIS": 0.5067,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -33640,10 +33670,10 @@
   "ptm": 0.61,
   "flcc_223": 1.0,
   "target_sub": "ERP1",
-  "iLIS_best": 0.5064,
-  "iLIS_avg": 0.5064,
-  "ipTM_best": 0.58,
-  "ipTM_avg": 0.58,
+  "iLIS_best": 0.5067,
+  "iLIS_avg": 0.5019,
+  "ipTM_best": 0.61,
+  "ipTM_avg": 0.602,
   "conn_total": 6,
   "connections": [
    {
@@ -33654,17 +33684,17 @@
    {
     "a": "ERP1",
     "b": "ERP5",
-    "iLIS_best": 0.545
+    "iLIS_best": 0.548
    },
    {
     "a": "ERP1",
     "b": "RRT6",
-    "iLIS_best": 0.476
+    "iLIS_best": 0.544
    },
    {
     "a": "ERP3",
     "b": "ERP5",
-    "iLIS_best": 0.453
+    "iLIS_best": 0.459
    },
    {
     "a": "ERP3",
@@ -33715,15 +33745,15 @@
   "flcc_223": 1.0,
   "target_sub": "ERP2",
   "iLIS_best": 0.4486,
-  "iLIS_avg": 0.4486,
-  "ipTM_best": 0.43,
-  "ipTM_avg": 0.43,
+  "iLIS_avg": 0.4428,
+  "ipTM_best": 0.51,
+  "ipTM_avg": 0.502,
   "conn_total": 6,
   "connections": [
    {
     "a": "ERP2",
     "b": "ERP3",
-    "iLIS_best": 0.583
+    "iLIS_best": 0.588
    },
    {
     "a": "ERP2",
@@ -33738,7 +33768,7 @@
    {
     "a": "ERP3",
     "b": "ERP5",
-    "iLIS_best": 0.417
+    "iLIS_best": 0.419
    },
    {
     "a": "ERP3",
@@ -33942,15 +33972,15 @@
   "flcc_223": 1.0,
   "target_sub": "ERV25",
   "iLIS_best": 0.4958,
-  "iLIS_avg": 0.4958,
-  "ipTM_best": 0.44,
-  "ipTM_avg": 0.44,
+  "iLIS_avg": 0.4917,
+  "ipTM_best": 0.52,
+  "ipTM_avg": 0.518,
   "conn_total": 6,
   "connections": [
    {
     "a": "ERP3",
     "b": "ERP5",
-    "iLIS_best": 0.528
+    "iLIS_best": 0.533
    },
    {
     "a": "ERP3",
@@ -33965,12 +33995,12 @@
    {
     "a": "ERP5",
     "b": "RRT6",
-    "iLIS_best": 0.454
+    "iLIS_best": 0.461
    },
    {
     "a": "ERP5",
     "b": "TMEDA",
-    "iLIS_best": 0.532
+    "iLIS_best": 0.533
    },
    {
     "a": "RRT6",
@@ -34192,9 +34222,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 4,
   "has_PAE": true,
-  "iLIS": 0.453,
+  "iLIS": 0.4643,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -34206,41 +34236,41 @@
   "ptm": 0.52,
   "flcc_223": 1.0,
   "target_sub": "FAF1",
-  "iLIS_best": 0.453,
-  "iLIS_avg": 0.453,
-  "ipTM_best": 0.64,
-  "ipTM_avg": 0.64,
+  "iLIS_best": 0.4643,
+  "iLIS_avg": 0.4537,
+  "ipTM_best": 0.82,
+  "ipTM_avg": 0.812,
   "conn_total": 6,
   "connections": [
    {
     "a": "FAF1",
     "b": "IMP3",
-    "iLIS_best": 0.409
+    "iLIS_best": 0.427
    },
    {
     "a": "FAF1",
     "b": "IMP4",
-    "iLIS_best": 0.408
+    "iLIS_best": 0.418
    },
    {
     "a": "FAF1",
     "b": "MPP10",
-    "iLIS_best": 0.359
+    "iLIS_best": 0.388
    },
    {
     "a": "IMP3",
     "b": "IMP4",
-    "iLIS_best": 0.487
+    "iLIS_best": 0.506
    },
    {
     "a": "IMP3",
     "b": "MPP10",
-    "iLIS_best": 0.589
+    "iLIS_best": 0.594
    },
    {
     "a": "IMP4",
     "b": "MPP10",
-    "iLIS_best": 0.466
+    "iLIS_best": 0.467
    }
   ],
   "chain_genes": {
@@ -35037,9 +35067,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 2,
   "has_PAE": true,
-  "iLIS": 0.4035,
+  "iLIS": 0.4091,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -35051,26 +35081,26 @@
   "ptm": 0.46,
   "flcc_223": 1.0,
   "target_sub": "HAS1",
-  "iLIS_best": 0.4035,
-  "iLIS_avg": 0.4035,
-  "ipTM_best": 0.38,
-  "ipTM_avg": 0.38,
+  "iLIS_best": 0.2046,
+  "iLIS_avg": 0.2025,
+  "ipTM_best": 0.88,
+  "ipTM_avg": 0.88,
   "conn_total": 3,
   "connections": [
    {
     "a": "FKBP4",
     "b": "NOP2",
-    "iLIS_best": 0.385
+    "iLIS_best": 0.411
    },
    {
     "a": "HAS1",
     "b": "NOP2",
-    "iLIS_best": 0.299
+    "iLIS_best": 0.304
    },
    {
     "a": "NIP7",
     "b": "NOP2",
-    "iLIS_best": 0.527
+    "iLIS_best": 0.529
    }
   ],
   "chain_genes": {
@@ -35626,9 +35656,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 2,
   "has_PAE": true,
-  "iLIS": 0.4419,
+  "iLIS": 0.446,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -35640,11 +35670,11 @@
   "ptm": 0.5,
   "flcc_223": 1.0,
   "target_sub": "NOP8",
-  "iLIS_best": 0.4419,
-  "iLIS_avg": 0.4419,
-  "ipTM_best": 0.43,
-  "ipTM_avg": 0.43,
-  "conn_total": 3,
+  "iLIS_best": 0.2412,
+  "iLIS_avg": 0.2371,
+  "ipTM_best": 0.9,
+  "ipTM_avg": 0.896,
+  "conn_total": 4,
   "connections": [
    {
     "a": "FKBP4",
@@ -35654,12 +35684,17 @@
    {
     "a": "NIP7",
     "b": "NOP2",
-    "iLIS_best": 0.55
+    "iLIS_best": 0.557
    },
    {
     "a": "NIP7",
     "b": "NOP8",
-    "iLIS_best": 0.405
+    "iLIS_best": 0.422
+   },
+   {
+    "a": "NOP2",
+    "b": "NOP8",
+    "iLIS_best": 0.113
    }
   ],
   "chain_genes": {
@@ -35923,9 +35958,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.2403,
+  "iLIS": 0.2657,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -35937,26 +35972,26 @@
   "ptm": 0.37,
   "flcc_223": 0.5,
   "target_sub": "STE11",
-  "iLIS_best": 0.2403,
-  "iLIS_avg": 0.2403,
-  "ipTM_best": 0.31,
-  "ipTM_avg": 0.31,
+  "iLIS_best": 0.125,
+  "iLIS_avg": 0.1069,
+  "ipTM_best": 0.66,
+  "ipTM_avg": 0.654,
   "conn_total": 3,
   "connections": [
    {
     "a": "FUS3",
     "b": "MSG5",
-    "iLIS_best": 0.299
+    "iLIS_best": 0.308
    },
    {
     "a": "FUS3",
     "b": "STE7",
-    "iLIS_best": 0.19
+    "iLIS_best": 0.199
    },
    {
     "a": "STE11",
     "b": "STE7",
-    "iLIS_best": 0.232
+    "iLIS_best": 0.243
    }
   ],
   "chain_genes": {
@@ -36453,9 +36488,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 2,
   "has_PAE": true,
-  "iLIS": 0.4105,
+  "iLIS": 0.4119,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -36467,21 +36502,21 @@
   "ptm": 0.66,
   "flcc_223": 1.0,
   "target_sub": "STE3",
-  "iLIS_best": 0.4105,
-  "iLIS_avg": 0.4105,
-  "ipTM_best": 0.61,
-  "ipTM_avg": 0.61,
+  "iLIS_best": 0.2746,
+  "iLIS_avg": 0.2721,
+  "ipTM_best": 0.71,
+  "ipTM_avg": 0.702,
   "conn_total": 4,
   "connections": [
    {
     "a": "GBB",
     "b": "GBG",
-    "iLIS_best": 0.523
+    "iLIS_best": 0.526
    },
    {
     "a": "GBB",
     "b": "GPA1",
-    "iLIS_best": 0.443
+    "iLIS_best": 0.445
    },
    {
     "a": "GBG",
@@ -36491,7 +36526,7 @@
    {
     "a": "GPA1",
     "b": "STE3",
-    "iLIS_best": 0.376
+    "iLIS_best": 0.38
    }
   ],
   "chain_genes": {
@@ -36662,9 +36697,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 2,
   "has_PAE": true,
-  "iLIS": 0.4389,
+  "iLIS": 0.4416,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -36676,26 +36711,26 @@
   "ptm": 0.59,
   "flcc_223": 1.0,
   "target_sub": "HAT2",
-  "iLIS_best": 0.4389,
-  "iLIS_avg": 0.4389,
-  "ipTM_best": 0.53,
-  "ipTM_avg": 0.53,
+  "iLIS_best": 0.2208,
+  "iLIS_avg": 0.2197,
+  "ipTM_best": 0.77,
+  "ipTM_avg": 0.768,
   "conn_total": 3,
   "connections": [
    {
     "a": "HAT2",
     "b": "ORC2",
-    "iLIS_best": 0.351
+    "iLIS_best": 0.354
    },
    {
     "a": "ORC2",
     "b": "ORC5",
-    "iLIS_best": 0.468
+    "iLIS_best": 0.474
    },
    {
     "a": "ORC4",
     "b": "ORC5",
-    "iLIS_best": 0.498
+    "iLIS_best": 0.5
    }
   ],
   "chain_genes": {
@@ -37209,9 +37244,9 @@
   ],
   "n": 7,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 4,
   "has_PAE": true,
-  "iLIS": 0.4882,
+  "iLIS": 0.4922,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 7
@@ -37223,21 +37258,21 @@
   "ptm": 0.76,
   "flcc_223": 1.0,
   "target_sub": "EHD3",
-  "iLIS_best": 0.4882,
-  "iLIS_avg": 0.4882,
-  "ipTM_best": 0.77,
-  "ipTM_avg": 0.77,
+  "iLIS_best": 0.3281,
+  "iLIS_avg": 0.3253,
+  "ipTM_best": 0.81,
+  "ipTM_avg": 0.806,
   "conn_total": 14,
   "connections": [
    {
     "a": "HIBCH",
     "b": "RT04",
-    "iLIS_best": 0.475
+    "iLIS_best": 0.482
    },
    {
     "a": "HIBCH",
     "b": "RT25",
-    "iLIS_best": 0.391
+    "iLIS_best": 0.394
    },
    {
     "a": "HIBCH",
@@ -37247,22 +37282,22 @@
    {
     "a": "RSM18",
     "b": "RT25",
-    "iLIS_best": 0.482
+    "iLIS_best": 0.49
    },
    {
     "a": "RSM18",
     "b": "RT51",
-    "iLIS_best": 0.488
+    "iLIS_best": 0.494
    },
    {
     "a": "RT01",
     "b": "RT25",
-    "iLIS_best": 0.552
+    "iLIS_best": 0.556
    },
    {
     "a": "RT01",
     "b": "RT26",
-    "iLIS_best": 0.558
+    "iLIS_best": 0.562
    },
    {
     "a": "RT01",
@@ -37272,32 +37307,32 @@
    {
     "a": "RT04",
     "b": "RT25",
-    "iLIS_best": 0.536
+    "iLIS_best": 0.54
    },
    {
     "a": "RT04",
     "b": "RT26",
-    "iLIS_best": 0.466
+    "iLIS_best": 0.476
    },
    {
     "a": "RT04",
     "b": "RT51",
-    "iLIS_best": 0.5
+    "iLIS_best": 0.508
    },
    {
     "a": "RT25",
     "b": "RT26",
-    "iLIS_best": 0.548
+    "iLIS_best": 0.555
    },
    {
     "a": "RT25",
     "b": "RT51",
-    "iLIS_best": 0.568
+    "iLIS_best": 0.578
    },
    {
     "a": "RT26",
     "b": "RT51",
-    "iLIS_best": 0.495
+    "iLIS_best": 0.502
    }
   ],
   "chain_genes": {
@@ -38087,9 +38122,9 @@
   ],
   "n": 7,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.3527,
+  "iLIS": 0.3539,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 7
@@ -38101,16 +38136,16 @@
   "ptm": 0.49,
   "flcc_223": 1.0,
   "target_sub": "TIF6",
-  "iLIS_best": 0.3527,
-  "iLIS_avg": 0.3527,
-  "ipTM_best": 0.45,
-  "ipTM_avg": 0.45,
+  "iLIS_best": 0.1517,
+  "iLIS_avg": 0.1508,
+  "ipTM_best": 0.73,
+  "ipTM_avg": 0.722,
   "conn_total": 9,
   "connections": [
    {
     "a": "IF6",
     "b": "NOG1",
-    "iLIS_best": 0.387
+    "iLIS_best": 0.394
    },
    {
     "a": "IPI1",
@@ -38120,7 +38155,7 @@
    {
     "a": "IPI1",
     "b": "NOG2",
-    "iLIS_best": 0.401
+    "iLIS_best": 0.404
    },
    {
     "a": "IPI1",
@@ -38130,12 +38165,12 @@
    {
     "a": "IPI1",
     "b": "SDA1",
-    "iLIS_best": 0.385
+    "iLIS_best": 0.399
    },
    {
     "a": "IPI3",
     "b": "SDA1",
-    "iLIS_best": 0.205
+    "iLIS_best": 0.211
    },
    {
     "a": "NOG1",
@@ -38145,7 +38180,7 @@
    {
     "a": "NOG1",
     "b": "NSA2",
-    "iLIS_best": 0.317
+    "iLIS_best": 0.328
    },
    {
     "a": "NOG2",
@@ -38738,9 +38773,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.3245,
+  "iLIS": 0.3276,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -38752,10 +38787,10 @@
   "ptm": 0.6,
   "flcc_223": 1.0,
   "target_sub": "MRPL8",
-  "iLIS_best": 0.3245,
-  "iLIS_avg": 0.3245,
-  "ipTM_best": 0.53,
-  "ipTM_avg": 0.53,
+  "iLIS_best": 0.273,
+  "iLIS_avg": 0.2714,
+  "ipTM_best": 0.63,
+  "ipTM_avg": 0.622,
   "conn_total": 5,
   "connections": [
    {
@@ -38766,22 +38801,22 @@
    {
     "a": "IMG1",
     "b": "RM09",
-    "iLIS_best": 0.372
+    "iLIS_best": 0.377
    },
    {
     "a": "IMG1",
     "b": "RM38",
-    "iLIS_best": 0.415
+    "iLIS_best": 0.424
    },
    {
     "a": "RM08",
     "b": "RM09",
-    "iLIS_best": 0.226
+    "iLIS_best": 0.238
    },
    {
     "a": "RM09",
     "b": "RM38",
-    "iLIS_best": 0.333
+    "iLIS_best": 0.339
    }
   ],
   "chain_genes": {
@@ -39333,10 +39368,10 @@
   "ptm": 0.6,
   "flcc_223": 1.0,
   "target_sub": "MRPL15",
-  "iLIS_best": 0.3936,
-  "iLIS_avg": 0.3936,
-  "ipTM_best": 0.57,
-  "ipTM_avg": 0.57,
+  "iLIS_best": 0.1874,
+  "iLIS_avg": 0.1867,
+  "ipTM_best": 0.74,
+  "ipTM_avg": 0.74,
   "conn_total": 10,
   "connections": [
    {
@@ -39347,7 +39382,7 @@
    {
     "a": "IMG2",
     "b": "RM10",
-    "iLIS_best": 0.279
+    "iLIS_best": 0.288
    },
    {
     "a": "IMG2",
@@ -39357,17 +39392,17 @@
    {
     "a": "RL4P",
     "b": "RM10",
-    "iLIS_best": 0.358
+    "iLIS_best": 0.373
    },
    {
     "a": "RL4P",
     "b": "RM13",
-    "iLIS_best": 0.493
+    "iLIS_best": 0.495
    },
    {
     "a": "RM03",
     "b": "RM13",
-    "iLIS_best": 0.398
+    "iLIS_best": 0.405
    },
    {
     "a": "RM03",
@@ -39377,12 +39412,12 @@
    {
     "a": "RM03",
     "b": "RM51",
-    "iLIS_best": 0.469
+    "iLIS_best": 0.47
    },
    {
     "a": "RM10",
     "b": "RM13",
-    "iLIS_best": 0.208
+    "iLIS_best": 0.214
    },
    {
     "a": "RM13",
@@ -39683,9 +39718,9 @@
   ],
   "n": 7,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 4,
   "has_PAE": true,
-  "iLIS": 0.4005,
+  "iLIS": 0.4017,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 7
@@ -39697,10 +39732,10 @@
   "ptm": 0.58,
   "flcc_223": 1.0,
   "target_sub": "MRPL23",
-  "iLIS_best": 0.4005,
-  "iLIS_avg": 0.4005,
-  "ipTM_best": 0.55,
-  "ipTM_avg": 0.55,
+  "iLIS_best": 0.2104,
+  "iLIS_avg": 0.2096,
+  "ipTM_best": 0.79,
+  "ipTM_avg": 0.784,
   "conn_total": 11,
   "connections": [
    {
@@ -39711,7 +39746,7 @@
    {
     "a": "IMG2",
     "b": "RM10",
-    "iLIS_best": 0.276
+    "iLIS_best": 0.295
    },
    {
     "a": "IMG2",
@@ -39721,37 +39756,37 @@
    {
     "a": "RL4P",
     "b": "RM10",
-    "iLIS_best": 0.374
+    "iLIS_best": 0.38
    },
    {
     "a": "RL4P",
     "b": "RM13",
-    "iLIS_best": 0.5
+    "iLIS_best": 0.503
    },
    {
     "a": "RM03",
     "b": "RM13",
-    "iLIS_best": 0.407
+    "iLIS_best": 0.409
    },
    {
     "a": "RM03",
     "b": "RM23",
-    "iLIS_best": 0.436
+    "iLIS_best": 0.439
    },
    {
     "a": "RM03",
     "b": "RM51",
-    "iLIS_best": 0.499
+    "iLIS_best": 0.508
    },
    {
     "a": "RM10",
     "b": "RM13",
-    "iLIS_best": 0.204
+    "iLIS_best": 0.21
    },
    {
     "a": "RM13",
     "b": "RM51",
-    "iLIS_best": 0.448
+    "iLIS_best": 0.456
    },
    {
     "a": "RM23",
@@ -40052,9 +40087,9 @@
   ],
   "n": 7,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.3757,
+  "iLIS": 0.401,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 7
@@ -40066,10 +40101,10 @@
   "ptm": 0.58,
   "flcc_223": 1.0,
   "target_sub": "MRPL40",
-  "iLIS_best": 0.3757,
-  "iLIS_avg": 0.3757,
-  "ipTM_best": 0.54,
-  "ipTM_avg": 0.54,
+  "iLIS_best": 0.1968,
+  "iLIS_avg": 0.1918,
+  "ipTM_best": 0.75,
+  "ipTM_avg": 0.746,
   "conn_total": 11,
   "connections": [
    {
@@ -40080,37 +40115,37 @@
    {
     "a": "IMG2",
     "b": "RM10",
-    "iLIS_best": 0.258
+    "iLIS_best": 0.311
    },
    {
     "a": "IMG2",
     "b": "RM13",
-    "iLIS_best": 0.42
+    "iLIS_best": 0.421
    },
    {
     "a": "RL4P",
     "b": "RM10",
-    "iLIS_best": 0.39
+    "iLIS_best": 0.394
    },
    {
     "a": "RL4P",
     "b": "RM13",
-    "iLIS_best": 0.515
+    "iLIS_best": 0.516
    },
    {
     "a": "RM03",
     "b": "RM13",
-    "iLIS_best": 0.423
+    "iLIS_best": 0.427
    },
    {
     "a": "RM03",
     "b": "RM51",
-    "iLIS_best": 0.477
+    "iLIS_best": 0.484
    },
    {
     "a": "RM10",
     "b": "RM13",
-    "iLIS_best": 0.226
+    "iLIS_best": 0.233
    },
    {
     "a": "RM10",
@@ -40120,12 +40155,12 @@
    {
     "a": "RM13",
     "b": "RM40",
-    "iLIS_best": 0.346
+    "iLIS_best": 0.35
    },
    {
     "a": "RM13",
     "b": "RM51",
-    "iLIS_best": 0.458
+    "iLIS_best": 0.462
    }
   ],
   "chain_genes": {
@@ -40435,36 +40470,36 @@
   "ptm": 0.55,
   "flcc_223": 1.0,
   "target_sub": "MRP20",
-  "iLIS_best": 0.4014,
-  "iLIS_avg": 0.4014,
-  "ipTM_best": 0.51,
-  "ipTM_avg": 0.51,
+  "iLIS_best": 0.2102,
+  "iLIS_avg": 0.208,
+  "ipTM_best": 0.74,
+  "ipTM_avg": 0.736,
   "conn_total": 11,
   "connections": [
    {
     "a": "IMG2",
     "b": "RL4P",
-    "iLIS_best": 0.468
+    "iLIS_best": 0.469
    },
    {
     "a": "IMG2",
     "b": "RM10",
-    "iLIS_best": 0.287
+    "iLIS_best": 0.298
    },
    {
     "a": "IMG2",
     "b": "RM13",
-    "iLIS_best": 0.412
+    "iLIS_best": 0.415
    },
    {
     "a": "RL4P",
     "b": "RM10",
-    "iLIS_best": 0.386
+    "iLIS_best": 0.389
    },
    {
     "a": "RL4P",
     "b": "RM13",
-    "iLIS_best": 0.506
+    "iLIS_best": 0.51
    },
    {
     "a": "RM03",
@@ -40474,7 +40509,7 @@
    {
     "a": "RM03",
     "b": "RM41",
-    "iLIS_best": 0.311
+    "iLIS_best": 0.315
    },
    {
     "a": "RM03",
@@ -40489,7 +40524,7 @@
    {
     "a": "RM13",
     "b": "RM41",
-    "iLIS_best": 0.438
+    "iLIS_best": 0.441
    },
    {
     "a": "RM13",
@@ -41131,9 +41166,9 @@
   ],
   "n": 7,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 4,
   "has_PAE": true,
-  "iLIS": 0.4118,
+  "iLIS": 0.4123,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 7
@@ -41145,26 +41180,26 @@
   "ptm": 0.59,
   "flcc_223": 1.0,
   "target_sub": "MRPL49",
-  "iLIS_best": 0.4118,
-  "iLIS_avg": 0.4118,
-  "ipTM_best": 0.57,
-  "ipTM_avg": 0.57,
-  "conn_total": 11,
+  "iLIS_best": 0.2205,
+  "iLIS_avg": 0.2162,
+  "ipTM_best": 0.79,
+  "ipTM_avg": 0.782,
+  "conn_total": 12,
   "connections": [
    {
     "a": "IMG2",
     "b": "RL4P",
-    "iLIS_best": 0.48
+    "iLIS_best": 0.483
    },
    {
     "a": "IMG2",
     "b": "RM10",
-    "iLIS_best": 0.21
+    "iLIS_best": 0.218
    },
    {
     "a": "IMG2",
     "b": "RM13",
-    "iLIS_best": 0.418
+    "iLIS_best": 0.424
    },
    {
     "a": "RL4P",
@@ -41174,27 +41209,32 @@
    {
     "a": "RL4P",
     "b": "RM13",
-    "iLIS_best": 0.505
+    "iLIS_best": 0.509
    },
    {
     "a": "RM03",
     "b": "RM13",
-    "iLIS_best": 0.404
+    "iLIS_best": 0.419
    },
    {
     "a": "RM03",
     "b": "RM51",
-    "iLIS_best": 0.497
+    "iLIS_best": 0.502
    },
    {
     "a": "RM03",
     "b": "RN49",
-    "iLIS_best": 0.437
+    "iLIS_best": 0.439
    },
    {
     "a": "RM10",
     "b": "RM13",
-    "iLIS_best": 0.213
+    "iLIS_best": 0.219
+   },
+   {
+    "a": "RM10",
+    "b": "RM51",
+    "iLIS_best": 0.109
    },
    {
     "a": "RM13",
@@ -41204,7 +41244,7 @@
    {
     "a": "RM51",
     "b": "RN49",
-    "iLIS_best": 0.532
+    "iLIS_best": 0.538
    }
   ],
   "chain_genes": {
@@ -41906,9 +41946,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 4,
   "has_PAE": true,
-  "iLIS": 0.4455,
+  "iLIS": 0.453,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -41920,16 +41960,16 @@
   "ptm": 0.45,
   "flcc_223": 1.0,
   "target_sub": "NOP14",
-  "iLIS_best": 0.4455,
-  "iLIS_avg": 0.4455,
-  "ipTM_best": 0.48,
-  "ipTM_avg": 0.48,
+  "iLIS_best": 0.3775,
+  "iLIS_avg": 0.3741,
+  "ipTM_best": 0.79,
+  "ipTM_avg": 0.784,
   "conn_total": 5,
   "connections": [
    {
     "a": "IMP3",
     "b": "IMP4",
-    "iLIS_best": 0.316
+    "iLIS_best": 0.334
    },
    {
     "a": "IMP3",
@@ -41939,17 +41979,17 @@
    {
     "a": "IMP4",
     "b": "MPP10",
-    "iLIS_best": 0.491
+    "iLIS_best": 0.498
    },
    {
     "a": "IMP4",
     "b": "NOP14",
-    "iLIS_best": 0.423
+    "iLIS_best": 0.437
    },
    {
     "a": "MPP10",
     "b": "NOP14",
-    "iLIS_best": 0.468
+    "iLIS_best": 0.479
    }
   ],
   "chain_genes": {
@@ -42480,9 +42520,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.4003,
+  "iLIS": 0.4092,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -42494,31 +42534,31 @@
   "ptm": 0.51,
   "flcc_223": 1.0,
   "target_sub": "UTP7",
-  "iLIS_best": 0.4003,
-  "iLIS_avg": 0.4003,
-  "ipTM_best": 0.59,
-  "ipTM_avg": 0.59,
+  "iLIS_best": 0.2728,
+  "iLIS_avg": 0.2699,
+  "ipTM_best": 0.78,
+  "ipTM_avg": 0.78,
   "conn_total": 4,
   "connections": [
    {
     "a": "IMP3",
     "b": "IMP4",
-    "iLIS_best": 0.334
+    "iLIS_best": 0.337
    },
    {
     "a": "IMP3",
     "b": "MPP10",
-    "iLIS_best": 0.552
+    "iLIS_best": 0.562
    },
    {
     "a": "IMP3",
     "b": "UTP7",
-    "iLIS_best": 0.329
+    "iLIS_best": 0.343
    },
    {
     "a": "IMP4",
     "b": "MPP10",
-    "iLIS_best": 0.386
+    "iLIS_best": 0.4
    }
   ],
   "chain_genes": {
@@ -43643,9 +43683,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 4,
   "has_PAE": true,
-  "iLIS": 0.311,
+  "iLIS": 0.3394,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -43657,12 +43697,17 @@
   "ptm": 0.4,
   "flcc_223": 0.5,
   "target_sub": "PEX34",
-  "iLIS_best": 0.311,
-  "iLIS_avg": 0.311,
-  "ipTM_best": 0.41,
-  "ipTM_avg": 0.41,
-  "conn_total": 3,
+  "iLIS_best": 0.201,
+  "iLIS_avg": 0.1577,
+  "ipTM_best": 0.61,
+  "ipTM_avg": 0.572,
+  "conn_total": 4,
   "connections": [
+   {
+    "a": "INP1",
+    "b": "PEX19",
+    "iLIS_best": 0.109
+   },
    {
     "a": "INP1",
     "b": "PEX3",
@@ -43671,12 +43716,12 @@
    {
     "a": "PEX19",
     "b": "PEX3",
-    "iLIS_best": 0.105
+    "iLIS_best": 0.274
    },
    {
     "a": "PEX19",
     "b": "PEX34",
-    "iLIS_best": 0.458
+    "iLIS_best": 0.474
    }
   ],
   "chain_genes": {
@@ -44253,9 +44298,9 @@
   ],
   "n": 6,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 2,
   "has_PAE": true,
-  "iLIS": 0.362,
+  "iLIS": 0.3689,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 6
@@ -44267,10 +44312,10 @@
   "ptm": 0.49,
   "flcc_223": 1.0,
   "target_sub": "SNP1",
-  "iLIS_best": 0.362,
-  "iLIS_avg": 0.362,
-  "ipTM_best": 0.47,
-  "ipTM_avg": 0.47,
+  "iLIS_best": 0.1722,
+  "iLIS_avg": 0.1703,
+  "ipTM_best": 0.72,
+  "ipTM_avg": 0.714,
   "conn_total": 7,
   "connections": [
    {
@@ -44281,32 +44326,32 @@
    {
     "a": "PRP42",
     "b": "RU1C",
-    "iLIS_best": 0.496
+    "iLIS_best": 0.506
    },
    {
     "a": "PRP42",
     "b": "SNU56",
-    "iLIS_best": 0.472
+    "iLIS_best": 0.473
    },
    {
     "a": "PRP42",
     "b": "SNU71",
-    "iLIS_best": 0.448
+    "iLIS_best": 0.456
    },
    {
     "a": "RU17",
     "b": "RU1C",
-    "iLIS_best": 0.256
+    "iLIS_best": 0.276
    },
    {
     "a": "RU1C",
     "b": "SNU56",
-    "iLIS_best": 0.266
+    "iLIS_best": 0.273
    },
    {
     "a": "SNU56",
     "b": "SNU71",
-    "iLIS_best": 0.307
+    "iLIS_best": 0.345
    }
   ],
   "chain_genes": {
@@ -45428,9 +45473,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.3794,
+  "iLIS": 0.3902,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -45442,36 +45487,36 @@
   "ptm": 0.52,
   "flcc_223": 1.0,
   "target_sub": "RRP1",
-  "iLIS_best": 0.3794,
-  "iLIS_avg": 0.3794,
-  "ipTM_best": 0.48,
-  "ipTM_avg": 0.48,
+  "iLIS_best": 0.1951,
+  "iLIS_avg": 0.191,
+  "ipTM_best": 0.69,
+  "ipTM_avg": 0.684,
   "conn_total": 5,
   "connections": [
    {
     "a": "MAK16",
     "b": "NOC2",
-    "iLIS_best": 0.369
+    "iLIS_best": 0.378
    },
    {
     "a": "MAK16",
     "b": "NSA1",
-    "iLIS_best": 0.32
+    "iLIS_best": 0.335
    },
    {
     "a": "MAK16",
     "b": "RPF1",
-    "iLIS_best": 0.433
+    "iLIS_best": 0.442
    },
    {
     "a": "MAK16",
     "b": "RRP1",
-    "iLIS_best": 0.378
+    "iLIS_best": 0.399
    },
    {
     "a": "NSA1",
     "b": "RPF1",
-    "iLIS_best": 0.397
+    "iLIS_best": 0.407
    }
   ],
   "chain_genes": {
@@ -45863,9 +45908,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.4908,
+  "iLIS": 0.4977,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -45877,31 +45922,31 @@
   "ptm": 0.54,
   "flcc_223": 1.0,
   "target_sub": "SRB7",
-  "iLIS_best": 0.4908,
-  "iLIS_avg": 0.4908,
-  "ipTM_best": 0.56,
-  "ipTM_avg": 0.56,
+  "iLIS_best": 0.4148,
+  "iLIS_avg": 0.4121,
+  "ipTM_best": 0.64,
+  "ipTM_avg": 0.638,
   "conn_total": 5,
   "connections": [
    {
     "a": "MED1",
     "b": "MED4",
-    "iLIS_best": 0.504
+    "iLIS_best": 0.505
    },
    {
     "a": "MED1",
     "b": "MED9",
-    "iLIS_best": 0.478
+    "iLIS_best": 0.487
    },
    {
     "a": "MED21",
     "b": "MED4",
-    "iLIS_best": 0.457
+    "iLIS_best": 0.479
    },
    {
     "a": "MED21",
     "b": "MED9",
-    "iLIS_best": 0.409
+    "iLIS_best": 0.417
    },
    {
     "a": "MED4",
@@ -46415,9 +46460,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.5093,
+  "iLIS": 0.5209,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -46429,26 +46474,26 @@
   "ptm": 0.61,
   "flcc_223": 1.0,
   "target_sub": "ROX3",
-  "iLIS_best": 0.5093,
-  "iLIS_avg": 0.5093,
-  "ipTM_best": 0.62,
-  "ipTM_avg": 0.62,
+  "iLIS_best": 0.5209,
+  "iLIS_avg": 0.5143,
+  "ipTM_best": 0.74,
+  "ipTM_avg": 0.74,
   "conn_total": 6,
   "connections": [
    {
     "a": "MED10",
     "b": "MED19",
-    "iLIS_best": 0.488
+    "iLIS_best": 0.498
    },
    {
     "a": "MED10",
     "b": "MED21",
-    "iLIS_best": 0.575
+    "iLIS_best": 0.603
    },
    {
     "a": "MED10",
     "b": "MED7",
-    "iLIS_best": 0.603
+    "iLIS_best": 0.632
    },
    {
     "a": "MED19",
@@ -46458,12 +46503,12 @@
    {
     "a": "MED19",
     "b": "MED7",
-    "iLIS_best": 0.459
+    "iLIS_best": 0.463
    },
    {
     "a": "MED21",
     "b": "MED7",
-    "iLIS_best": 0.601
+    "iLIS_best": 0.611
    }
   ],
   "chain_genes": {
@@ -46768,16 +46813,16 @@
   "ptm": 0.54,
   "flcc_223": 1.0,
   "target_sub": "MED4",
-  "iLIS_best": 0.4768,
-  "iLIS_avg": 0.4768,
-  "ipTM_best": 0.5,
-  "ipTM_avg": 0.5,
+  "iLIS_best": 0.3973,
+  "iLIS_avg": 0.3911,
+  "ipTM_best": 0.71,
+  "ipTM_avg": 0.704,
   "conn_total": 5,
   "connections": [
    {
     "a": "MED10",
     "b": "MED21",
-    "iLIS_best": 0.526
+    "iLIS_best": 0.53
    },
    {
     "a": "MED10",
@@ -47894,9 +47939,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.4127,
+  "iLIS": 0.4626,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -47908,26 +47953,26 @@
   "ptm": 0.56,
   "flcc_223": 1.0,
   "target_sub": "TIM21",
-  "iLIS_best": 0.4127,
-  "iLIS_avg": 0.4127,
-  "ipTM_best": 0.57,
-  "ipTM_avg": 0.57,
+  "iLIS_best": 0.3374,
+  "iLIS_avg": 0.3329,
+  "ipTM_best": 0.73,
+  "ipTM_avg": 0.726,
   "conn_total": 8,
   "connections": [
    {
     "a": "MGR2",
     "b": "TIM17",
-    "iLIS_best": 0.634
+    "iLIS_best": 0.643
    },
    {
     "a": "MGR2",
     "b": "TIM21",
-    "iLIS_best": 0.618
+    "iLIS_best": 0.619
    },
    {
     "a": "MGR2",
     "b": "TIM23",
-    "iLIS_best": 0.372
+    "iLIS_best": 0.462
    },
    {
     "a": "TIM17",
@@ -47937,7 +47982,7 @@
    {
     "a": "TIM17",
     "b": "TIM23",
-    "iLIS_best": 0.557
+    "iLIS_best": 0.574
    },
    {
     "a": "TIM17",
@@ -47952,7 +47997,7 @@
    {
     "a": "TIM23",
     "b": "TIM50",
-    "iLIS_best": 0.222
+    "iLIS_best": 0.237
    }
   ],
   "chain_genes": {
@@ -48258,9 +48303,9 @@
   ],
   "n": 7,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 4,
   "has_PAE": true,
-  "iLIS": 0.4535,
+  "iLIS": 0.4551,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 7
@@ -48272,10 +48317,10 @@
   "ptm": 0.68,
   "flcc_223": 1.0,
   "target_sub": "MRPL3",
-  "iLIS_best": 0.4535,
-  "iLIS_avg": 0.4535,
-  "ipTM_best": 0.65,
-  "ipTM_avg": 0.65,
+  "iLIS_best": 0.26,
+  "iLIS_avg": 0.2582,
+  "ipTM_best": 0.69,
+  "ipTM_avg": 0.69,
   "conn_total": 12,
   "connections": [
    {
@@ -48291,22 +48336,22 @@
    {
     "a": "RM03",
     "b": "RM22",
-    "iLIS_best": 0.313
+    "iLIS_best": 0.32
    },
    {
     "a": "RM03",
     "b": "RM41",
-    "iLIS_best": 0.401
+    "iLIS_best": 0.409
    },
    {
     "a": "RM04",
     "b": "RM27",
-    "iLIS_best": 0.552
+    "iLIS_best": 0.555
    },
    {
     "a": "RM04",
     "b": "RM40",
-    "iLIS_best": 0.485
+    "iLIS_best": 0.489
    },
    {
     "a": "RM04",
@@ -48321,12 +48366,12 @@
    {
     "a": "RM22",
     "b": "RM41",
-    "iLIS_best": 0.486
+    "iLIS_best": 0.491
    },
    {
     "a": "RM27",
     "b": "RM40",
-    "iLIS_best": 0.454
+    "iLIS_best": 0.458
    },
    {
     "a": "RM27",
@@ -48632,9 +48677,9 @@
   ],
   "n": 7,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.4516,
+  "iLIS": 0.4547,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 7
@@ -48646,8 +48691,8 @@
   "ptm": 0.7,
   "flcc_223": 1.0,
   "target_sub": "MRPL8",
-  "iLIS_best": 0.4516,
-  "iLIS_avg": 0.4516,
+  "iLIS_best": 0.2382,
+  "iLIS_avg": 0.2371,
   "ipTM_best": 0.68,
   "ipTM_avg": 0.68,
   "conn_total": 11,
@@ -48655,7 +48700,7 @@
    {
     "a": "MHR1",
     "b": "RM04",
-    "iLIS_best": 0.456
+    "iLIS_best": 0.459
    },
    {
     "a": "MHR1",
@@ -48670,42 +48715,42 @@
    {
     "a": "RM04",
     "b": "RM40",
-    "iLIS_best": 0.476
+    "iLIS_best": 0.482
    },
    {
     "a": "RM04",
     "b": "RM41",
-    "iLIS_best": 0.534
+    "iLIS_best": 0.535
    },
    {
     "a": "RM08",
     "b": "RM22",
-    "iLIS_best": 0.379
+    "iLIS_best": 0.392
    },
    {
     "a": "RM22",
     "b": "RM40",
-    "iLIS_best": 0.349
+    "iLIS_best": 0.361
    },
    {
     "a": "RM22",
     "b": "RM41",
+    "iLIS_best": 0.462
+   },
+   {
+    "a": "RM27",
+    "b": "RM40",
     "iLIS_best": 0.452
    },
    {
     "a": "RM27",
-    "b": "RM40",
-    "iLIS_best": 0.449
-   },
-   {
-    "a": "RM27",
     "b": "RM41",
-    "iLIS_best": 0.464
+    "iLIS_best": 0.474
    },
    {
     "a": "RM40",
     "b": "RM41",
-    "iLIS_best": 0.403
+    "iLIS_best": 0.409
    }
   ],
   "chain_genes": {
@@ -49015,10 +49060,10 @@
   "ptm": 0.7,
   "flcc_223": 1.0,
   "target_sub": "MRPL25",
-  "iLIS_best": 0.4712,
-  "iLIS_avg": 0.4712,
-  "ipTM_best": 0.68,
-  "ipTM_avg": 0.68,
+  "iLIS_best": 0.2468,
+  "iLIS_avg": 0.245,
+  "ipTM_best": 0.71,
+  "ipTM_avg": 0.694,
   "conn_total": 11,
   "connections": [
    {
@@ -49069,12 +49114,12 @@
    {
     "a": "RM27",
     "b": "RM41",
-    "iLIS_best": 0.488
+    "iLIS_best": 0.495
    },
    {
     "a": "RM40",
     "b": "RM41",
-    "iLIS_best": 0.415
+    "iLIS_best": 0.417
    }
   ],
   "chain_genes": {
@@ -49733,10 +49778,10 @@
   "ptm": 0.61,
   "flcc_223": 1.0,
   "target_sub": "MRP2",
-  "iLIS_best": 0.4259,
-  "iLIS_avg": 0.4259,
-  "ipTM_best": 0.61,
-  "ipTM_avg": 0.61,
+  "iLIS_best": 0.213,
+  "iLIS_avg": 0.2094,
+  "ipTM_best": 0.69,
+  "ipTM_avg": 0.686,
   "conn_total": 5,
   "connections": [
    {
@@ -50773,9 +50818,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 4,
   "has_PAE": true,
-  "iLIS": 0.5298,
+  "iLIS": 0.5501,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -50787,10 +50832,10 @@
   "ptm": 0.51,
   "flcc_223": 1.0,
   "target_sub": "NCB2",
-  "iLIS_best": 0.5298,
-  "iLIS_avg": 0.5298,
-  "ipTM_best": 0.61,
-  "ipTM_avg": 0.61,
+  "iLIS_best": 0.4401,
+  "iLIS_avg": 0.4294,
+  "ipTM_best": 0.86,
+  "ipTM_avg": 0.86,
   "conn_total": 8,
   "connections": [
    {
@@ -50806,27 +50851,27 @@
    {
     "a": "T2AG",
     "b": "TAF4",
-    "iLIS_best": 0.637
+    "iLIS_best": 0.653
    },
    {
     "a": "T2AG",
     "b": "TBP",
-    "iLIS_best": 0.649
+    "iLIS_best": 0.657
    },
    {
     "a": "T2AG",
     "b": "TOA1",
-    "iLIS_best": 0.734
+    "iLIS_best": 0.74
    },
    {
     "a": "TAF4",
     "b": "TBP",
-    "iLIS_best": 0.291
+    "iLIS_best": 0.305
    },
    {
     "a": "TAF4",
     "b": "TOA1",
-    "iLIS_best": 0.402
+    "iLIS_best": 0.587
    },
    {
     "a": "TBP",
@@ -51872,9 +51917,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.3647,
+  "iLIS": 0.3704,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -51886,26 +51931,26 @@
   "ptm": 0.4,
   "flcc_223": 1.0,
   "target_sub": "UBX2",
-  "iLIS_best": 0.3647,
-  "iLIS_avg": 0.3647,
-  "ipTM_best": 0.36,
-  "ipTM_avg": 0.36,
+  "iLIS_best": 0.1915,
+  "iLIS_avg": 0.1838,
+  "ipTM_best": 0.57,
+  "ipTM_avg": 0.568,
   "conn_total": 3,
   "connections": [
    {
     "a": "NPL4",
     "b": "UFD1",
-    "iLIS_best": 0.343
+    "iLIS_best": 0.363
    },
    {
     "a": "UBX2",
     "b": "UFD1",
-    "iLIS_best": 0.387
+    "iLIS_best": 0.39
    },
    {
     "a": "UBX5",
     "b": "UFD1",
-    "iLIS_best": 0.364
+    "iLIS_best": 0.368
    }
   ],
   "chain_genes": {
@@ -52532,9 +52577,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 4,
   "has_PAE": true,
-  "iLIS": 0.3348,
+  "iLIS": 0.3905,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -52546,41 +52591,41 @@
   "ptm": 0.38,
   "flcc_223": 1.0,
   "target_sub": "NYV1",
-  "iLIS_best": 0.3348,
-  "iLIS_avg": 0.3348,
-  "ipTM_best": 0.39,
-  "ipTM_avg": 0.39,
+  "iLIS_best": 0.3905,
+  "iLIS_avg": 0.3593,
+  "ipTM_best": 0.45,
+  "ipTM_avg": 0.426,
   "conn_total": 6,
   "connections": [
    {
     "a": "NYV1",
     "b": "TLG2",
-    "iLIS_best": 0.319
+    "iLIS_best": 0.354
    },
    {
     "a": "NYV1",
     "b": "VAM3",
-    "iLIS_best": 0.264
+    "iLIS_best": 0.35
    },
    {
     "a": "NYV1",
     "b": "VTI1",
-    "iLIS_best": 0.441
+    "iLIS_best": 0.515
    },
    {
     "a": "TLG2",
     "b": "VAM3",
-    "iLIS_best": 0.383
+    "iLIS_best": 0.422
    },
    {
     "a": "TLG2",
     "b": "VTI1",
-    "iLIS_best": 0.332
+    "iLIS_best": 0.354
    },
    {
     "a": "VAM3",
     "b": "VTI1",
-    "iLIS_best": 0.271
+    "iLIS_best": 0.362
    }
   ],
   "chain_genes": {
@@ -52606,9 +52651,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 2,
   "has_PAE": true,
-  "iLIS": 0.3209,
+  "iLIS": 0.3648,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -52620,26 +52665,26 @@
   "ptm": 0.57,
   "flcc_223": 1.0,
   "target_sub": "NYV1",
-  "iLIS_best": 0.3209,
-  "iLIS_avg": 0.3209,
-  "ipTM_best": 0.48,
-  "ipTM_avg": 0.48,
+  "iLIS_best": 0.2708,
+  "iLIS_avg": 0.2519,
+  "ipTM_best": 0.6,
+  "ipTM_avg": 0.596,
   "conn_total": 5,
   "connections": [
    {
     "a": "NYV1",
     "b": "VAM3",
-    "iLIS_best": 0.354
+    "iLIS_best": 0.358
    },
    {
     "a": "NYV1",
     "b": "VPS16",
-    "iLIS_best": 0.311
+    "iLIS_best": 0.322
    },
    {
     "a": "NYV1",
     "b": "VTI1",
-    "iLIS_best": 0.368
+    "iLIS_best": 0.378
    },
    {
     "a": "VAM3",
@@ -52649,7 +52694,7 @@
    {
     "a": "VAM3",
     "b": "VTI1",
-    "iLIS_best": 0.398
+    "iLIS_best": 0.41
    }
   ],
   "chain_genes": {
@@ -52691,16 +52736,16 @@
   "ptm": 0.69,
   "flcc_223": 1.0,
   "target_sub": "",
-  "iLIS_best": 0.4547,
-  "iLIS_avg": 0.4547,
-  "ipTM_best": 0.68,
-  "ipTM_avg": 0.68,
+  "iLIS_best": 0.3638,
+  "iLIS_avg": 0.3624,
+  "ipTM_best": 0.83,
+  "ipTM_avg": 0.822,
   "conn_total": 12,
   "connections": [
    {
     "a": "ORC1",
     "b": "ORC2",
-    "iLIS_best": 0.236
+    "iLIS_best": 0.248
    },
    {
     "a": "ORC1",
@@ -52720,12 +52765,12 @@
    {
     "a": "ORC2",
     "b": "ORC4",
-    "iLIS_best": 0.267
+    "iLIS_best": 0.272
    },
    {
     "a": "ORC2",
     "b": "ORC5",
-    "iLIS_best": 0.499
+    "iLIS_best": 0.513
    },
    {
     "a": "ORC2",
@@ -52735,17 +52780,17 @@
    {
     "a": "ORC3",
     "b": "ORC4",
-    "iLIS_best": 0.419
+    "iLIS_best": 0.424
    },
    {
     "a": "ORC3",
     "b": "ORC5",
-    "iLIS_best": 0.509
+    "iLIS_best": 0.515
    },
    {
     "a": "ORC3",
     "b": "ORC6",
-    "iLIS_best": 0.502
+    "iLIS_best": 0.503
    },
    {
     "a": "ORC4",
@@ -54129,9 +54174,9 @@
   "flcc_223": 1.0,
   "target_sub": "PEP12",
   "iLIS_best": 0.2512,
-  "iLIS_avg": 0.2512,
-  "ipTM_best": 0.34,
-  "ipTM_avg": 0.34,
+  "iLIS_avg": 0.1685,
+  "ipTM_best": 0.32,
+  "ipTM_avg": 0.31,
   "conn_total": 6,
   "connections": [
    {
@@ -54189,9 +54234,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.1717,
+  "iLIS": 0.3767,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -54203,26 +54248,26 @@
   "ptm": 0.42,
   "flcc_223": 0.4,
   "target_sub": "PEX39",
-  "iLIS_best": 0.1717,
-  "iLIS_avg": 0.1717,
-  "ipTM_best": 0.37,
-  "ipTM_avg": 0.37,
+  "iLIS_best": 0.1212,
+  "iLIS_avg": 0.09,
+  "ipTM_best": 0.64,
+  "ipTM_avg": 0.614,
   "conn_total": 6,
   "connections": [
    {
     "a": "PEX13",
     "b": "PEX18",
-    "iLIS_best": 0.135
+    "iLIS_best": 0.211
    },
    {
     "a": "PEX13",
     "b": "PEX39",
-    "iLIS_best": 0.108
+    "iLIS_best": 0.12
    },
    {
     "a": "PEX13",
     "b": "PEX7",
-    "iLIS_best": 0.204
+    "iLIS_best": 0.326
    },
    {
     "a": "PEX18",
@@ -54232,12 +54277,12 @@
    {
     "a": "PEX21",
     "b": "PEX7",
-    "iLIS_best": 0.144
+    "iLIS_best": 0.159
    },
    {
     "a": "PEX39",
     "b": "PEX7",
-    "iLIS_best": 0.298
+    "iLIS_best": 0.398
    }
   ],
   "chain_genes": {
@@ -55122,9 +55167,9 @@
   "flcc_223": 1.0,
   "target_sub": "PRE9",
   "iLIS_best": 0.4603,
-  "iLIS_avg": 0.4603,
-  "ipTM_best": 0.76,
-  "ipTM_avg": 0.76,
+  "iLIS_avg": 0.4523,
+  "ipTM_best": 0.77,
+  "ipTM_avg": 0.762,
   "conn_total": 6,
   "connections": [
    {
@@ -55150,7 +55195,7 @@
    {
     "a": "PSA3",
     "b": "UMP1",
-    "iLIS_best": 0.402
+    "iLIS_best": 0.417
    },
    {
     "a": "PSB2",
@@ -55743,15 +55788,15 @@
   "flcc_223": 1.0,
   "target_sub": "PRE3",
   "iLIS_best": 0.4662,
-  "iLIS_avg": 0.4662,
-  "ipTM_best": 0.75,
-  "ipTM_avg": 0.75,
+  "iLIS_avg": 0.4617,
+  "ipTM_best": 0.76,
+  "ipTM_avg": 0.752,
   "conn_total": 6,
   "connections": [
    {
     "a": "PSA1",
     "b": "PSB1",
-    "iLIS_best": 0.51
+    "iLIS_best": 0.511
    },
    {
     "a": "PSA1",
@@ -55766,7 +55811,7 @@
    {
     "a": "PSB1",
     "b": "PSB2",
-    "iLIS_best": 0.45
+    "iLIS_best": 0.453
    },
    {
     "a": "PSB1",
@@ -57227,9 +57272,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 2,
   "has_PAE": true,
-  "iLIS": 0.341,
+  "iLIS": 0.3455,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -57241,16 +57286,16 @@
   "ptm": 0.62,
   "flcc_223": 1.0,
   "target_sub": "RPL4A",
-  "iLIS_best": 0.341,
-  "iLIS_avg": 0.341,
-  "ipTM_best": 0.58,
-  "ipTM_avg": 0.58,
+  "iLIS_best": 0.3455,
+  "iLIS_avg": 0.3386,
+  "ipTM_best": 0.7,
+  "ipTM_avg": 0.698,
   "conn_total": 6,
   "connections": [
    {
     "a": "RL20A",
     "b": "RL21A",
-    "iLIS_best": 0.374
+    "iLIS_best": 0.375
    },
    {
     "a": "RL20A",
@@ -57260,7 +57305,7 @@
    {
     "a": "RL20A",
     "b": "RL7A",
-    "iLIS_best": 0.494
+    "iLIS_best": 0.5
    },
    {
     "a": "RL21A",
@@ -57270,12 +57315,12 @@
    {
     "a": "RL21A",
     "b": "RL7A",
-    "iLIS_best": 0.352
+    "iLIS_best": 0.356
    },
    {
     "a": "RL4A",
     "b": "RL7A",
-    "iLIS_best": 0.38
+    "iLIS_best": 0.402
    }
   ],
   "chain_genes": {
@@ -59288,16 +59333,16 @@
   "ptm": 0.43,
   "flcc_223": 1.0,
   "target_sub": "MRP35",
-  "iLIS_best": 0.2951,
-  "iLIS_avg": 0.2951,
-  "ipTM_best": 0.33,
-  "ipTM_avg": 0.33,
+  "iLIS_best": 0.1967,
+  "iLIS_avg": 0.194,
+  "ipTM_best": 0.73,
+  "ipTM_avg": 0.73,
   "conn_total": 4,
   "connections": [
    {
     "a": "RM01",
     "b": "RM10",
-    "iLIS_best": 0.222
+    "iLIS_best": 0.226
    },
    {
     "a": "RM01",
@@ -59307,12 +59352,12 @@
    {
     "a": "RM10",
     "b": "RM49",
-    "iLIS_best": 0.227
+    "iLIS_best": 0.235
    },
    {
     "a": "RM10",
     "b": "RN35",
-    "iLIS_best": 0.297
+    "iLIS_best": 0.303
    }
   ],
   "chain_genes": {
@@ -60164,10 +60209,10 @@
   "ptm": 0.58,
   "flcc_223": 1.0,
   "target_sub": "MRPL40",
-  "iLIS_best": 0.4109,
-  "iLIS_avg": 0.4109,
-  "ipTM_best": 0.51,
-  "ipTM_avg": 0.51,
+  "iLIS_best": 0.2054,
+  "iLIS_avg": 0.2005,
+  "ipTM_best": 0.73,
+  "ipTM_avg": 0.726,
   "conn_total": 5,
   "connections": [
    {
@@ -60183,7 +60228,7 @@
    {
     "a": "RM03",
     "b": "RM20",
-    "iLIS_best": 0.445
+    "iLIS_best": 0.448
    },
    {
     "a": "RM13",
@@ -60465,9 +60510,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.4097,
+  "iLIS": 0.4121,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -60479,10 +60524,10 @@
   "ptm": 0.7,
   "flcc_223": 1.0,
   "target_sub": "MRPL51",
-  "iLIS_best": 0.4097,
-  "iLIS_avg": 0.4097,
-  "ipTM_best": 0.68,
-  "ipTM_avg": 0.68,
+  "iLIS_best": 0.2885,
+  "iLIS_avg": 0.2861,
+  "ipTM_best": 0.8,
+  "ipTM_avg": 0.798,
   "conn_total": 7,
   "connections": [
    {
@@ -60493,7 +60538,7 @@
    {
     "a": "RM03",
     "b": "RM15",
-    "iLIS_best": 0.495
+    "iLIS_best": 0.5
    },
    {
     "a": "RM03",
@@ -60503,22 +60548,22 @@
    {
     "a": "RM03",
     "b": "RM51",
-    "iLIS_best": 0.507
+    "iLIS_best": 0.514
    },
    {
     "a": "RM13",
     "b": "RM51",
-    "iLIS_best": 0.441
+    "iLIS_best": 0.444
    },
    {
     "a": "RM15",
     "b": "RM20",
-    "iLIS_best": 0.281
+    "iLIS_best": 0.286
    },
    {
     "a": "RM20",
     "b": "RM51",
-    "iLIS_best": 0.245
+    "iLIS_best": 0.258
    }
   ],
   "chain_genes": {
@@ -60790,9 +60835,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.4126,
+  "iLIS": 0.4152,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -60804,10 +60849,10 @@
   "ptm": 0.67,
   "flcc_223": 1.0,
   "target_sub": "MRPL49",
-  "iLIS_best": 0.4126,
-  "iLIS_avg": 0.4126,
-  "ipTM_best": 0.63,
-  "ipTM_avg": 0.63,
+  "iLIS_best": 0.2491,
+  "iLIS_avg": 0.2465,
+  "ipTM_best": 0.73,
+  "ipTM_avg": 0.724,
   "conn_total": 6,
   "connections": [
    {
@@ -60818,17 +60863,17 @@
    {
     "a": "RM03",
     "b": "RM15",
-    "iLIS_best": 0.485
+    "iLIS_best": 0.49
    },
    {
     "a": "RM03",
     "b": "RM20",
-    "iLIS_best": 0.456
+    "iLIS_best": 0.461
    },
    {
     "a": "RM03",
     "b": "RN49",
-    "iLIS_best": 0.484
+    "iLIS_best": 0.487
    },
    {
     "a": "RM15",
@@ -60838,7 +60883,7 @@
    {
     "a": "RM20",
     "b": "RN49",
-    "iLIS_best": 0.438
+    "iLIS_best": 0.442
    }
   ],
   "chain_genes": {
@@ -61109,9 +61154,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.4253,
+  "iLIS": 0.4297,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -61123,10 +61168,10 @@
   "ptm": 0.7,
   "flcc_223": 1.0,
   "target_sub": "MRPL15",
-  "iLIS_best": 0.4253,
-  "iLIS_avg": 0.4253,
-  "ipTM_best": 0.7,
-  "ipTM_avg": 0.7,
+  "iLIS_best": 0.2865,
+  "iLIS_avg": 0.2798,
+  "ipTM_best": 0.75,
+  "ipTM_avg": 0.742,
   "conn_total": 4,
   "connections": [
    {
@@ -61137,17 +61182,17 @@
    {
     "a": "RM03",
     "b": "RM51",
-    "iLIS_best": 0.442
+    "iLIS_best": 0.449
    },
    {
     "a": "RM03",
     "b": "RN49",
-    "iLIS_best": 0.392
+    "iLIS_best": 0.396
    },
    {
     "a": "RM51",
     "b": "RN49",
-    "iLIS_best": 0.439
+    "iLIS_best": 0.454
    }
   ],
   "chain_genes": {
@@ -61684,9 +61729,9 @@
   ],
   "n": 6,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 4,
   "has_PAE": true,
-  "iLIS": 0.3801,
+  "iLIS": 0.3897,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 6
@@ -61698,16 +61743,16 @@
   "ptm": 0.54,
   "flcc_223": 1.0,
   "target_sub": "MRPL13",
-  "iLIS_best": 0.3801,
-  "iLIS_avg": 0.3801,
-  "ipTM_best": 0.49,
-  "ipTM_avg": 0.49,
+  "iLIS_best": 0.1559,
+  "iLIS_avg": 0.1511,
+  "ipTM_best": 0.74,
+  "ipTM_avg": 0.734,
   "conn_total": 6,
   "connections": [
    {
     "a": "RM13",
     "b": "RM51",
-    "iLIS_best": 0.342
+    "iLIS_best": 0.368
    },
    {
     "a": "RM16",
@@ -61717,22 +61762,22 @@
    {
     "a": "RM31",
     "b": "RM33",
-    "iLIS_best": 0.59
+    "iLIS_best": 0.598
    },
    {
     "a": "RM33",
     "b": "RM51",
-    "iLIS_best": 0.151
+    "iLIS_best": 0.158
    },
    {
     "a": "RM33",
     "b": "RN49",
-    "iLIS_best": 0.351
+    "iLIS_best": 0.359
    },
    {
     "a": "RM51",
     "b": "RN49",
-    "iLIS_best": 0.425
+    "iLIS_best": 0.457
    }
   ],
   "chain_genes": {
@@ -62338,10 +62383,10 @@
   "ptm": 0.5,
   "flcc_223": 1.0,
   "target_sub": "MRPL27",
-  "iLIS_best": 0.4248,
-  "iLIS_avg": 0.4248,
-  "ipTM_best": 0.44,
-  "ipTM_avg": 0.44,
+  "iLIS_best": 0.1699,
+  "iLIS_avg": 0.1675,
+  "ipTM_best": 0.48,
+  "ipTM_avg": 0.474,
   "conn_total": 4,
   "connections": [
    {
@@ -62362,7 +62407,7 @@
    {
     "a": "RM27",
     "b": "RM40",
-    "iLIS_best": 0.385
+    "iLIS_best": 0.389
    }
   ],
   "chain_genes": {
@@ -62634,9 +62679,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.4207,
+  "iLIS": 0.424,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -62648,31 +62693,31 @@
   "ptm": 0.52,
   "flcc_223": 1.0,
   "target_sub": "MRP20",
-  "iLIS_best": 0.4207,
-  "iLIS_avg": 0.4207,
-  "ipTM_best": 0.45,
-  "ipTM_avg": 0.45,
+  "iLIS_best": 0.1696,
+  "iLIS_avg": 0.1684,
+  "ipTM_best": 0.51,
+  "ipTM_avg": 0.506,
   "conn_total": 4,
   "connections": [
    {
     "a": "RM24",
     "b": "RM40",
-    "iLIS_best": 0.464
+    "iLIS_best": 0.466
    },
    {
     "a": "RM24",
     "b": "RM50",
-    "iLIS_best": 0.491
+    "iLIS_best": 0.496
    },
    {
     "a": "RM25",
     "b": "RM40",
-    "iLIS_best": 0.387
+    "iLIS_best": 0.407
    },
    {
     "a": "RM40",
     "b": "RM41",
-    "iLIS_best": 0.341
+    "iLIS_best": 0.344
    }
   ],
   "chain_genes": {
@@ -63233,9 +63278,9 @@
   ],
   "n": 7,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.4908,
+  "iLIS": 0.4961,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 7
@@ -63247,96 +63292,96 @@
   "ptm": 0.68,
   "flcc_223": 1.0,
   "target_sub": "MRPS5",
-  "iLIS_best": 0.4908,
-  "iLIS_avg": 0.4908,
-  "ipTM_best": 0.69,
-  "ipTM_avg": 0.69,
+  "iLIS_best": 0.4016,
+  "iLIS_avg": 0.3993,
+  "ipTM_best": 0.84,
+  "ipTM_avg": 0.834,
   "conn_total": 17,
   "connections": [
    {
     "a": "RMAR",
     "b": "RSM28",
-    "iLIS_best": 0.474
+    "iLIS_best": 0.479
    },
    {
     "a": "RMAR",
     "b": "RT02",
-    "iLIS_best": 0.563
+    "iLIS_best": 0.565
    },
    {
     "a": "RMAR",
     "b": "RT05",
-    "iLIS_best": 0.404
+    "iLIS_best": 0.416
    },
    {
     "a": "RMAR",
     "b": "RT10",
-    "iLIS_best": 0.532
+    "iLIS_best": 0.539
    },
    {
     "a": "RMAR",
     "b": "RT24",
-    "iLIS_best": 0.468
-   },
-   {
-    "a": "RMAR",
-    "b": "RT27",
-    "iLIS_best": 0.534
-   },
-   {
-    "a": "RSM28",
-    "b": "RT02",
-    "iLIS_best": 0.492
-   },
-   {
-    "a": "RSM28",
-    "b": "RT05",
-    "iLIS_best": 0.348
-   },
-   {
-    "a": "RSM28",
-    "b": "RT10",
-    "iLIS_best": 0.475
-   },
-   {
-    "a": "RSM28",
-    "b": "RT24",
-    "iLIS_best": 0.513
-   },
-   {
-    "a": "RSM28",
-    "b": "RT27",
     "iLIS_best": 0.478
    },
    {
+    "a": "RMAR",
+    "b": "RT27",
+    "iLIS_best": 0.537
+   },
+   {
+    "a": "RSM28",
+    "b": "RT02",
+    "iLIS_best": 0.501
+   },
+   {
+    "a": "RSM28",
+    "b": "RT05",
+    "iLIS_best": 0.357
+   },
+   {
+    "a": "RSM28",
+    "b": "RT10",
+    "iLIS_best": 0.478
+   },
+   {
+    "a": "RSM28",
+    "b": "RT24",
+    "iLIS_best": 0.515
+   },
+   {
+    "a": "RSM28",
+    "b": "RT27",
+    "iLIS_best": 0.483
+   },
+   {
     "a": "RT02",
     "b": "RT10",
-    "iLIS_best": 0.545
+    "iLIS_best": 0.55
    },
    {
     "a": "RT02",
     "b": "RT27",
-    "iLIS_best": 0.556
+    "iLIS_best": 0.56
    },
    {
     "a": "RT05",
     "b": "RT10",
-    "iLIS_best": 0.466
+    "iLIS_best": 0.481
    },
    {
     "a": "RT05",
     "b": "RT24",
-    "iLIS_best": 0.455
+    "iLIS_best": 0.469
    },
    {
     "a": "RT10",
     "b": "RT24",
-    "iLIS_best": 0.572
+    "iLIS_best": 0.574
    },
    {
     "a": "RT24",
     "b": "RT27",
-    "iLIS_best": 0.468
+    "iLIS_best": 0.471
    }
   ],
   "chain_genes": {
@@ -63720,9 +63765,9 @@
   ],
   "n": 7,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 2,
   "has_PAE": true,
-  "iLIS": 0.4851,
+  "iLIS": 0.4877,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 7
@@ -63734,36 +63779,36 @@
   "ptm": 0.68,
   "flcc_223": 1.0,
   "target_sub": "MRPS16",
-  "iLIS_best": 0.4851,
-  "iLIS_avg": 0.4851,
-  "ipTM_best": 0.7,
-  "ipTM_avg": 0.7,
+  "iLIS_best": 0.3251,
+  "iLIS_avg": 0.3228,
+  "ipTM_best": 0.83,
+  "ipTM_avg": 0.83,
   "conn_total": 14,
   "connections": [
    {
     "a": "RMAR",
     "b": "RSM28",
-    "iLIS_best": 0.451
+    "iLIS_best": 0.462
    },
    {
     "a": "RMAR",
     "b": "RT02",
-    "iLIS_best": 0.528
+    "iLIS_best": 0.538
    },
    {
     "a": "RMAR",
     "b": "RT10",
-    "iLIS_best": 0.547
+    "iLIS_best": 0.549
    },
    {
     "a": "RMAR",
     "b": "RT24",
-    "iLIS_best": 0.449
+    "iLIS_best": 0.451
    },
    {
     "a": "RMAR",
     "b": "RT27",
-    "iLIS_best": 0.512
+    "iLIS_best": 0.519
    },
    {
     "a": "RSM28",
@@ -63773,7 +63818,7 @@
    {
     "a": "RSM28",
     "b": "RT10",
-    "iLIS_best": 0.459
+    "iLIS_best": 0.464
    },
    {
     "a": "RSM28",
@@ -63788,17 +63833,17 @@
    {
     "a": "RT02",
     "b": "RT10",
-    "iLIS_best": 0.544
+    "iLIS_best": 0.546
    },
    {
     "a": "RT02",
     "b": "RT27",
-    "iLIS_best": 0.55
+    "iLIS_best": 0.552
    },
    {
     "a": "RT10",
     "b": "RT24",
-    "iLIS_best": 0.551
+    "iLIS_best": 0.552
    },
    {
     "a": "RT16",
@@ -64943,10 +64988,10 @@
   "ptm": 0.69,
   "flcc_223": 1.0,
   "target_sub": "RPN3",
-  "iLIS_best": 0.4777,
-  "iLIS_avg": 0.4777,
-  "ipTM_best": 0.68,
-  "ipTM_avg": 0.68,
+  "iLIS_best": 0.3185,
+  "iLIS_avg": 0.3169,
+  "ipTM_best": 0.77,
+  "ipTM_avg": 0.762,
   "conn_total": 10,
   "connections": [
    {
@@ -64982,17 +65027,17 @@
    {
     "a": "RPN3",
     "b": "RPN8",
-    "iLIS_best": 0.513
+    "iLIS_best": 0.516
    },
    {
     "a": "RPN5",
     "b": "RPN8",
-    "iLIS_best": 0.479
+    "iLIS_best": 0.483
    },
    {
     "a": "RPN5",
     "b": "RPN9",
-    "iLIS_best": 0.482
+    "iLIS_best": 0.502
    },
    {
     "a": "RPN8",
@@ -65610,9 +65655,9 @@
   ],
   "n": 6,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.4702,
+  "iLIS": 0.4758,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 6
@@ -65624,71 +65669,71 @@
   "ptm": 0.73,
   "flcc_223": 1.0,
   "target_sub": "RPN6",
-  "iLIS_best": 0.4702,
-  "iLIS_avg": 0.4702,
-  "ipTM_best": 0.73,
-  "ipTM_avg": 0.73,
+  "iLIS_best": 0.3807,
+  "iLIS_avg": 0.3767,
+  "ipTM_best": 0.75,
+  "ipTM_avg": 0.748,
   "conn_total": 12,
   "connections": [
    {
     "a": "RPN10",
     "b": "RPN11",
-    "iLIS_best": 0.395
+    "iLIS_best": 0.403
    },
    {
     "a": "RPN10",
     "b": "RPN8",
-    "iLIS_best": 0.498
+    "iLIS_best": 0.509
    },
    {
     "a": "RPN10",
     "b": "RPN9",
-    "iLIS_best": 0.483
+    "iLIS_best": 0.488
    },
    {
     "a": "RPN11",
     "b": "RPN5",
-    "iLIS_best": 0.482
+    "iLIS_best": 0.487
    },
    {
     "a": "RPN11",
     "b": "RPN6",
-    "iLIS_best": 0.489
+    "iLIS_best": 0.49
    },
    {
     "a": "RPN11",
     "b": "RPN8",
-    "iLIS_best": 0.56
+    "iLIS_best": 0.561
    },
    {
     "a": "RPN11",
     "b": "RPN9",
-    "iLIS_best": 0.398
+    "iLIS_best": 0.402
    },
    {
     "a": "RPN5",
     "b": "RPN6",
-    "iLIS_best": 0.462
+    "iLIS_best": 0.471
    },
    {
     "a": "RPN5",
     "b": "RPN8",
-    "iLIS_best": 0.48
+    "iLIS_best": 0.487
    },
    {
     "a": "RPN5",
     "b": "RPN9",
-    "iLIS_best": 0.499
+    "iLIS_best": 0.518
    },
    {
     "a": "RPN6",
     "b": "RPN8",
-    "iLIS_best": 0.444
+    "iLIS_best": 0.449
    },
    {
     "a": "RPN8",
     "b": "RPN9",
-    "iLIS_best": 0.453
+    "iLIS_best": 0.464
    }
   ],
   "chain_genes": {
@@ -66788,9 +66833,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.4547,
+  "iLIS": 0.4593,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -66802,21 +66847,21 @@
   "ptm": 0.73,
   "flcc_223": 1.0,
   "target_sub": "RPN5",
-  "iLIS_best": 0.4547,
-  "iLIS_avg": 0.4547,
-  "ipTM_best": 0.68,
-  "ipTM_avg": 0.68,
+  "iLIS_best": 0.3062,
+  "iLIS_avg": 0.3011,
+  "ipTM_best": 0.74,
+  "ipTM_avg": 0.724,
   "conn_total": 4,
   "connections": [
    {
     "a": "RPN3",
     "b": "RPN7",
-    "iLIS_best": 0.459
+    "iLIS_best": 0.474
    },
    {
     "a": "RPN3",
     "b": "SEM1",
-    "iLIS_best": 0.477
+    "iLIS_best": 0.492
    },
    {
     "a": "RPN5",
@@ -66826,7 +66871,7 @@
    {
     "a": "RPN7",
     "b": "SEM1",
-    "iLIS_best": 0.526
+    "iLIS_best": 0.541
    }
   ],
   "chain_genes": {
@@ -67393,10 +67438,10 @@
   "ptm": 0.62,
   "flcc_223": 1.0,
   "target_sub": "RPN8",
-  "iLIS_best": 0.4567,
-  "iLIS_avg": 0.4567,
-  "ipTM_best": 0.54,
-  "ipTM_avg": 0.54,
+  "iLIS_best": 0.3806,
+  "iLIS_avg": 0.3772,
+  "ipTM_best": 0.69,
+  "ipTM_avg": 0.672,
   "conn_total": 5,
   "connections": [
    {
@@ -67407,7 +67452,7 @@
    {
     "a": "RPN3",
     "b": "RPN8",
-    "iLIS_best": 0.546
+    "iLIS_best": 0.555
    },
    {
     "a": "RPN3",
@@ -67417,12 +67462,12 @@
    {
     "a": "RPN7",
     "b": "RPN8",
-    "iLIS_best": 0.447
+    "iLIS_best": 0.451
    },
    {
     "a": "RPN7",
     "b": "SEM1",
-    "iLIS_best": 0.443
+    "iLIS_best": 0.445
    }
   ],
   "chain_genes": {
@@ -68376,10 +68421,10 @@
   "ptm": 0.71,
   "flcc_223": 1.0,
   "target_sub": "RPS14A",
-  "iLIS_best": 0.4061,
-  "iLIS_avg": 0.4061,
-  "ipTM_best": 0.66,
-  "ipTM_avg": 0.66,
+  "iLIS_best": 0.2031,
+  "iLIS_avg": 0.1776,
+  "ipTM_best": 0.82,
+  "ipTM_avg": 0.792,
   "conn_total": 5,
   "connections": [
    {
@@ -68400,12 +68445,12 @@
    {
     "a": "RS25A",
     "b": "RS5",
-    "iLIS_best": 0.455
+    "iLIS_best": 0.481
    },
    {
     "a": "RS28A",
     "b": "RS5",
-    "iLIS_best": 0.559
+    "iLIS_best": 0.563
    }
   ],
   "chain_genes": {
@@ -69071,9 +69116,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.4273,
+  "iLIS": 0.4767,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -69085,10 +69130,10 @@
   "ptm": 0.73,
   "flcc_223": 1.0,
   "target_sub": "RPS18A",
-  "iLIS_best": 0.4273,
-  "iLIS_avg": 0.4273,
-  "ipTM_best": 0.69,
-  "ipTM_avg": 0.69,
+  "iLIS_best": 0.1709,
+  "iLIS_avg": 0.1557,
+  "ipTM_best": 0.77,
+  "ipTM_avg": 0.76,
   "conn_total": 4,
   "connections": [
    {
@@ -69109,7 +69154,7 @@
    {
     "a": "RS28A",
     "b": "RS5",
-    "iLIS_best": 0.512
+    "iLIS_best": 0.53
    }
   ],
   "chain_genes": {
@@ -70266,9 +70311,9 @@
   ],
   "n": 7,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.4807,
+  "iLIS": 0.4842,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 7
@@ -70280,26 +70325,26 @@
   "ptm": 0.71,
   "flcc_223": 1.0,
   "target_sub": "MRPS5",
-  "iLIS_best": 0.4807,
-  "iLIS_avg": 0.4807,
-  "ipTM_best": 0.7,
-  "ipTM_avg": 0.7,
+  "iLIS_best": 0.2997,
+  "iLIS_avg": 0.2969,
+  "ipTM_best": 0.79,
+  "ipTM_avg": 0.79,
   "conn_total": 13,
   "connections": [
    {
     "a": "RSM18",
     "b": "RT25",
-    "iLIS_best": 0.479
+    "iLIS_best": 0.49
    },
    {
     "a": "RSM18",
     "b": "RT51",
-    "iLIS_best": 0.471
+    "iLIS_best": 0.481
    },
    {
     "a": "RT01",
     "b": "RT25",
-    "iLIS_best": 0.536
+    "iLIS_best": 0.539
    },
    {
     "a": "RT01",
@@ -70309,7 +70354,7 @@
    {
     "a": "RT01",
     "b": "RT51",
-    "iLIS_best": 0.416
+    "iLIS_best": 0.418
    },
    {
     "a": "RT04",
@@ -70319,12 +70364,12 @@
    {
     "a": "RT04",
     "b": "RT25",
-    "iLIS_best": 0.518
+    "iLIS_best": 0.52
    },
    {
     "a": "RT04",
     "b": "RT26",
-    "iLIS_best": 0.453
+    "iLIS_best": 0.466
    },
    {
     "a": "RT04",
@@ -70334,22 +70379,22 @@
    {
     "a": "RT05",
     "b": "RT25",
-    "iLIS_best": 0.405
+    "iLIS_best": 0.408
    },
    {
     "a": "RT25",
     "b": "RT26",
-    "iLIS_best": 0.536
+    "iLIS_best": 0.54
    },
    {
     "a": "RT25",
     "b": "RT51",
-    "iLIS_best": 0.554
+    "iLIS_best": 0.559
    },
    {
     "a": "RT26",
     "b": "RT51",
-    "iLIS_best": 0.48
+    "iLIS_best": 0.483
    }
   ],
   "chain_genes": {
@@ -71157,9 +71202,9 @@
   ],
   "n": 6,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.4059,
+  "iLIS": 0.4068,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 6
@@ -71171,21 +71216,21 @@
   "ptm": 0.61,
   "flcc_223": 1.0,
   "target_sub": "MRPS5",
-  "iLIS_best": 0.4059,
-  "iLIS_avg": 0.4059,
-  "ipTM_best": 0.6,
-  "ipTM_avg": 0.6,
+  "iLIS_best": 0.217,
+  "iLIS_avg": 0.2156,
+  "ipTM_best": 0.69,
+  "ipTM_avg": 0.69,
   "conn_total": 8,
   "connections": [
    {
     "a": "RT05",
     "b": "RT08",
-    "iLIS_best": 0.394
+    "iLIS_best": 0.404
    },
    {
     "a": "RT06",
     "b": "RT28",
-    "iLIS_best": 0.478
+    "iLIS_best": 0.48
    },
    {
     "a": "RT06",
@@ -71195,7 +71240,7 @@
    {
     "a": "RT08",
     "b": "RT17",
-    "iLIS_best": 0.321
+    "iLIS_best": 0.322
    },
    {
     "a": "RT08",
@@ -71205,17 +71250,17 @@
    {
     "a": "RT17",
     "b": "RT28",
-    "iLIS_best": 0.445
+    "iLIS_best": 0.447
    },
    {
     "a": "RT17",
     "b": "RTPT",
-    "iLIS_best": 0.383
+    "iLIS_best": 0.384
    },
    {
     "a": "RT28",
     "b": "RTPT",
-    "iLIS_best": 0.435
+    "iLIS_best": 0.446
    }
   ],
   "chain_genes": {
@@ -72355,9 +72400,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.3034,
+  "iLIS": 0.3231,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -72369,31 +72414,36 @@
   "ptm": 0.53,
   "flcc_223": 1.0,
   "target_sub": "SEC22",
-  "iLIS_best": 0.3034,
-  "iLIS_avg": 0.3034,
-  "ipTM_best": 0.51,
-  "ipTM_avg": 0.51,
-  "conn_total": 4,
+  "iLIS_best": 0.2693,
+  "iLIS_avg": 0.223,
+  "ipTM_best": 0.67,
+  "ipTM_avg": 0.666,
+  "conn_total": 5,
   "connections": [
    {
     "a": "SEC20",
+    "b": "SEC22",
+    "iLIS_best": 0.175
+   },
+   {
+    "a": "SEC20",
     "b": "TIP20",
-    "iLIS_best": 0.489
+    "iLIS_best": 0.496
    },
    {
     "a": "SEC20",
     "b": "UFE1",
-    "iLIS_best": 0.279
+    "iLIS_best": 0.404
    },
    {
     "a": "SEC22",
     "b": "UFE1",
-    "iLIS_best": 0.225
+    "iLIS_best": 0.317
    },
    {
     "a": "TIP20",
     "b": "UFE1",
-    "iLIS_best": 0.22
+    "iLIS_best": 0.241
    }
   ],
   "chain_genes": {
@@ -72480,9 +72530,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.3787,
+  "iLIS": 0.3797,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -72494,10 +72544,10 @@
   "ptm": 0.69,
   "flcc_223": 1.0,
   "target_sub": "SLY1",
-  "iLIS_best": 0.3787,
-  "iLIS_avg": 0.3787,
-  "ipTM_best": 0.69,
-  "ipTM_avg": 0.69,
+  "iLIS_best": 0.3164,
+  "iLIS_avg": 0.3105,
+  "ipTM_best": 0.75,
+  "ipTM_avg": 0.734,
   "conn_total": 5,
   "connections": [
    {
@@ -72508,7 +72558,7 @@
    {
     "a": "SEC20",
     "b": "UFE1",
-    "iLIS_best": 0.245
+    "iLIS_best": 0.255
    },
    {
     "a": "SLY1",
@@ -72523,7 +72573,7 @@
    {
     "a": "TIP20",
     "b": "UFE1",
-    "iLIS_best": 0.237
+    "iLIS_best": 0.253
    }
   ],
   "chain_genes": {
@@ -72721,9 +72771,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.3703,
+  "iLIS": 0.3828,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -72735,41 +72785,41 @@
   "ptm": 0.37,
   "flcc_223": 1.0,
   "target_sub": "SEC22",
-  "iLIS_best": 0.3703,
-  "iLIS_avg": 0.3703,
-  "ipTM_best": 0.4,
-  "ipTM_avg": 0.4,
+  "iLIS_best": 0.3828,
+  "iLIS_avg": 0.3702,
+  "ipTM_best": 0.38,
+  "ipTM_avg": 0.372,
   "conn_total": 6,
   "connections": [
    {
     "a": "SEC22",
     "b": "TLG2",
-    "iLIS_best": 0.365
+    "iLIS_best": 0.374
    },
    {
     "a": "SEC22",
     "b": "VAM3",
-    "iLIS_best": 0.307
+    "iLIS_best": 0.317
    },
    {
     "a": "SEC22",
     "b": "VTI1",
-    "iLIS_best": 0.446
+    "iLIS_best": 0.453
    },
    {
     "a": "TLG2",
     "b": "VAM3",
-    "iLIS_best": 0.424
+    "iLIS_best": 0.434
    },
    {
     "a": "TLG2",
     "b": "VTI1",
-    "iLIS_best": 0.372
+    "iLIS_best": 0.391
    },
    {
     "a": "VAM3",
     "b": "VTI1",
-    "iLIS_best": 0.307
+    "iLIS_best": 0.33
    }
   ],
   "chain_genes": {
@@ -72795,9 +72845,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.5279,
+  "iLIS": 0.5319,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -72809,36 +72859,36 @@
   "ptm": 0.51,
   "flcc_223": 1.0,
   "target_sub": "SEC22",
-  "iLIS_best": 0.5279,
-  "iLIS_avg": 0.5279,
-  "ipTM_best": 0.55,
-  "ipTM_avg": 0.55,
+  "iLIS_best": 0.5319,
+  "iLIS_avg": 0.5273,
+  "ipTM_best": 0.49,
+  "ipTM_avg": 0.482,
   "conn_total": 6,
   "connections": [
    {
     "a": "SEC22",
     "b": "VAM3",
-    "iLIS_best": 0.566
+    "iLIS_best": 0.569
    },
    {
     "a": "SEC22",
     "b": "VAM7",
-    "iLIS_best": 0.515
+    "iLIS_best": 0.517
    },
    {
     "a": "SEC22",
     "b": "VTI1",
-    "iLIS_best": 0.56
+    "iLIS_best": 0.561
    },
    {
     "a": "VAM3",
     "b": "VAM7",
-    "iLIS_best": 0.413
+    "iLIS_best": 0.428
    },
    {
     "a": "VAM3",
     "b": "VTI1",
-    "iLIS_best": 0.575
+    "iLIS_best": 0.586
    },
    {
     "a": "VAM7",
@@ -72883,16 +72933,16 @@
   "ptm": 0.61,
   "flcc_223": 1.0,
   "target_sub": "",
-  "iLIS_best": 0.3222,
-  "iLIS_avg": 0.3222,
-  "ipTM_best": 0.54,
-  "ipTM_avg": 0.54,
+  "iLIS_best": 0.1611,
+  "iLIS_avg": 0.1571,
+  "ipTM_best": 0.66,
+  "ipTM_avg": 0.654,
   "conn_total": 3,
   "connections": [
    {
     "a": "SEC65",
     "b": "SRP54",
-    "iLIS_best": 0.247
+    "iLIS_best": 0.252
    },
    {
     "a": "SRP54",
@@ -72989,9 +73039,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.1983,
+  "iLIS": 0.207,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -73003,21 +73053,21 @@
   "ptm": 0.5,
   "flcc_223": 0.5,
   "target_sub": "SEC9",
-  "iLIS_best": 0.1983,
-  "iLIS_avg": 0.1983,
-  "ipTM_best": 0.42,
-  "ipTM_avg": 0.42,
+  "iLIS_best": 0.1725,
+  "iLIS_avg": 0.1673,
+  "ipTM_best": 0.63,
+  "ipTM_avg": 0.628,
   "conn_total": 5,
   "connections": [
    {
     "a": "SEC9",
     "b": "SED5",
-    "iLIS_best": 0.132
+    "iLIS_best": 0.149
    },
    {
     "a": "SEC9",
     "b": "YKT6",
-    "iLIS_best": 0.226
+    "iLIS_best": 0.235
    },
    {
     "a": "SED5",
@@ -73027,12 +73077,12 @@
    {
     "a": "SED5",
     "b": "YKT6",
-    "iLIS_best": 0.138
+    "iLIS_best": 0.151
    },
    {
     "a": "SLY1",
     "b": "YKT6",
-    "iLIS_best": 0.123
+    "iLIS_best": 0.147
    }
   ],
   "chain_genes": {
@@ -73119,9 +73169,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 1,
   "has_PAE": true,
-  "iLIS": 0.2511,
+  "iLIS": 0.2649,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -73133,26 +73183,31 @@
   "ptm": 0.59,
   "flcc_223": 0.75,
   "target_sub": "UFE1",
-  "iLIS_best": 0.2511,
-  "iLIS_avg": 0.2511,
-  "ipTM_best": 0.51,
-  "ipTM_avg": 0.51,
-  "conn_total": 3,
+  "iLIS_best": 0.151,
+  "iLIS_avg": 0.1459,
+  "ipTM_best": 0.66,
+  "ipTM_avg": 0.646,
+  "conn_total": 4,
   "connections": [
    {
     "a": "SED5",
+    "b": "SLY1",
+    "iLIS_best": 0.108
+   },
+   {
+    "a": "SED5",
     "b": "UFE1",
-    "iLIS_best": 0.103
+    "iLIS_best": 0.135
    },
    {
     "a": "SLY1",
     "b": "UFE1",
-    "iLIS_best": 0.378
+    "iLIS_best": 0.39
    },
    {
     "a": "SLY1",
     "b": "YKT6",
-    "iLIS_best": 0.272
+    "iLIS_best": 0.285
    }
   ],
   "chain_genes": {
@@ -73716,9 +73771,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.1915,
+  "iLIS": 0.2162,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -73730,26 +73785,26 @@
   "ptm": 0.43,
   "flcc_223": 0.5,
   "target_sub": "SLY1",
-  "iLIS_best": 0.1915,
-  "iLIS_avg": 0.1915,
-  "ipTM_best": 0.38,
-  "ipTM_avg": 0.38,
+  "iLIS_best": 0.1183,
+  "iLIS_avg": 0.1053,
+  "ipTM_best": 0.52,
+  "ipTM_avg": 0.508,
   "conn_total": 3,
   "connections": [
    {
     "a": "SLY1",
     "b": "TLG2",
-    "iLIS_best": 0.306
+    "iLIS_best": 0.333
    },
    {
     "a": "TLG2",
     "b": "VTI1",
-    "iLIS_best": 0.151
+    "iLIS_best": 0.158
    },
    {
     "a": "VAM3",
     "b": "VTI1",
-    "iLIS_best": 0.118
+    "iLIS_best": 0.135
    }
   ],
   "chain_genes": {
@@ -73776,9 +73831,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.5131,
+  "iLIS": 0.5153,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -73790,10 +73845,10 @@
   "ptm": 0.52,
   "flcc_223": 1.0,
   "target_sub": "SPT3",
-  "iLIS_best": 0.5131,
-  "iLIS_avg": 0.5131,
-  "ipTM_best": 0.55,
-  "ipTM_avg": 0.55,
+  "iLIS_best": 0.3607,
+  "iLIS_avg": 0.3537,
+  "ipTM_best": 0.82,
+  "ipTM_avg": 0.82,
   "conn_total": 7,
   "connections": [
    {
@@ -73804,17 +73859,17 @@
    {
     "a": "T2AG",
     "b": "TAF4",
-    "iLIS_best": 0.55
+    "iLIS_best": 0.557
    },
    {
     "a": "T2AG",
     "b": "TBP",
-    "iLIS_best": 0.572
+    "iLIS_best": 0.576
    },
    {
     "a": "T2AG",
     "b": "TOA1",
-    "iLIS_best": 0.669
+    "iLIS_best": 0.671
    },
    {
     "a": "TAF4",
@@ -73824,12 +73879,12 @@
    {
     "a": "TAF4",
     "b": "TOA1",
-    "iLIS_best": 0.485
+    "iLIS_best": 0.508
    },
    {
     "a": "TBP",
     "b": "TOA1",
-    "iLIS_best": 0.393
+    "iLIS_best": 0.405
    }
   ],
   "chain_genes": {
@@ -74529,16 +74584,16 @@
   "ptm": 0.36,
   "flcc_223": 1.0,
   "target_sub": "SYN8",
-  "iLIS_best": 0.4166,
-  "iLIS_avg": 0.4166,
-  "ipTM_best": 0.36,
-  "ipTM_avg": 0.36,
+  "iLIS_best": 0.3612,
+  "iLIS_avg": 0.3503,
+  "ipTM_best": 0.38,
+  "ipTM_avg": 0.376,
   "conn_total": 5,
   "connections": [
    {
     "a": "STX8",
     "b": "VAM3",
-    "iLIS_best": 0.164
+    "iLIS_best": 0.193
    },
    {
     "a": "STX8",
@@ -74585,9 +74640,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.4042,
+  "iLIS": 0.4685,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -74599,16 +74654,16 @@
   "ptm": 0.38,
   "flcc_223": 1.0,
   "target_sub": "TAF1",
-  "iLIS_best": 0.4042,
-  "iLIS_avg": 0.4042,
-  "ipTM_best": 0.43,
-  "ipTM_avg": 0.43,
+  "iLIS_best": 0.3233,
+  "iLIS_avg": 0.3045,
+  "ipTM_best": 0.78,
+  "ipTM_avg": 0.78,
   "conn_total": 8,
   "connections": [
    {
     "a": "T2AG",
     "b": "TAF4",
-    "iLIS_best": 0.442
+    "iLIS_best": 0.477
    },
    {
     "a": "T2AG",
@@ -74618,7 +74673,7 @@
    {
     "a": "T2AG",
     "b": "TOA1",
-    "iLIS_best": 0.62
+    "iLIS_best": 0.623
    },
    {
     "a": "TAF1",
@@ -74633,17 +74688,17 @@
    {
     "a": "TAF4",
     "b": "TBP",
-    "iLIS_best": 0.399
+    "iLIS_best": 0.431
    },
    {
     "a": "TAF4",
     "b": "TOA1",
-    "iLIS_best": 0.416
+    "iLIS_best": 0.439
    },
    {
     "a": "TBP",
     "b": "TOA1",
-    "iLIS_best": 0.363
+    "iLIS_best": 0.364
    }
   ],
   "chain_genes": {
@@ -75224,9 +75279,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.4729,
+  "iLIS": 0.5011,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -75238,26 +75293,26 @@
   "ptm": 0.47,
   "flcc_223": 1.0,
   "target_sub": "TAF13",
-  "iLIS_best": 0.4729,
-  "iLIS_avg": 0.4729,
-  "ipTM_best": 0.53,
-  "ipTM_avg": 0.53,
+  "iLIS_best": 0.3508,
+  "iLIS_avg": 0.3389,
+  "ipTM_best": 0.84,
+  "ipTM_avg": 0.832,
   "conn_total": 7,
   "connections": [
    {
     "a": "T2AG",
     "b": "TAF4",
-    "iLIS_best": 0.586
+    "iLIS_best": 0.589
    },
    {
     "a": "T2AG",
     "b": "TBP",
-    "iLIS_best": 0.591
+    "iLIS_best": 0.599
    },
    {
     "a": "T2AG",
     "b": "TOA1",
-    "iLIS_best": 0.691
+    "iLIS_best": 0.693
    },
    {
     "a": "TAF13",
@@ -75267,17 +75322,17 @@
    {
     "a": "TAF4",
     "b": "TBP",
-    "iLIS_best": 0.255
+    "iLIS_best": 0.53
    },
    {
     "a": "TAF4",
     "b": "TOA1",
-    "iLIS_best": 0.504
+    "iLIS_best": 0.558
    },
    {
     "a": "TBP",
     "b": "TOA1",
-    "iLIS_best": 0.421
+    "iLIS_best": 0.423
    }
   ],
   "chain_genes": {
@@ -75858,9 +75913,9 @@
   ],
   "n": 5,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 2,
   "has_PAE": true,
-  "iLIS": 0.4703,
+  "iLIS": 0.4859,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 5
@@ -75872,26 +75927,26 @@
   "ptm": 0.47,
   "flcc_223": 1.0,
   "target_sub": "TAF9",
-  "iLIS_best": 0.4703,
-  "iLIS_avg": 0.4703,
-  "ipTM_best": 0.51,
-  "ipTM_avg": 0.51,
+  "iLIS_best": 0.3401,
+  "iLIS_avg": 0.3328,
+  "ipTM_best": 0.81,
+  "ipTM_avg": 0.804,
   "conn_total": 7,
   "connections": [
    {
     "a": "T2AG",
     "b": "TAF4",
-    "iLIS_best": 0.531
+    "iLIS_best": 0.536
    },
    {
     "a": "T2AG",
     "b": "TBP",
-    "iLIS_best": 0.549
+    "iLIS_best": 0.552
    },
    {
     "a": "T2AG",
     "b": "TOA1",
-    "iLIS_best": 0.653
+    "iLIS_best": 0.659
    },
    {
     "a": "TAF4",
@@ -75901,17 +75956,17 @@
    {
     "a": "TAF4",
     "b": "TBP",
-    "iLIS_best": 0.475
+    "iLIS_best": 0.481
    },
    {
     "a": "TAF4",
     "b": "TOA1",
-    "iLIS_best": 0.394
+    "iLIS_best": 0.464
    },
    {
     "a": "TBP",
     "b": "TOA1",
-    "iLIS_best": 0.383
+    "iLIS_best": 0.415
    }
   ],
   "chain_genes": {
@@ -76941,9 +76996,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.3347,
+  "iLIS": 0.35,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -76955,41 +77010,41 @@
   "ptm": 0.41,
   "flcc_223": 1.0,
   "target_sub": "TLG1",
-  "iLIS_best": 0.3347,
-  "iLIS_avg": 0.3347,
-  "ipTM_best": 0.42,
-  "ipTM_avg": 0.42,
+  "iLIS_best": 0.3499,
+  "iLIS_avg": 0.3386,
+  "ipTM_best": 0.4,
+  "ipTM_avg": 0.388,
   "conn_total": 6,
   "connections": [
    {
     "a": "TLG1",
     "b": "VAM3",
-    "iLIS_best": 0.156
+    "iLIS_best": 0.177
    },
    {
     "a": "TLG1",
     "b": "VAM7",
-    "iLIS_best": 0.156
+    "iLIS_best": 0.175
    },
    {
     "a": "TLG1",
     "b": "VTI1",
-    "iLIS_best": 0.239
+    "iLIS_best": 0.257
    },
    {
     "a": "VAM3",
     "b": "VAM7",
-    "iLIS_best": 0.472
+    "iLIS_best": 0.496
    },
    {
     "a": "VAM3",
     "b": "VTI1",
-    "iLIS_best": 0.495
+    "iLIS_best": 0.514
    },
    {
     "a": "VAM7",
     "b": "VTI1",
-    "iLIS_best": 0.49
+    "iLIS_best": 0.501
    }
   ],
   "chain_genes": {
@@ -77015,9 +77070,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 4,
   "has_PAE": true,
-  "iLIS": 0.2153,
+  "iLIS": 0.2673,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -77029,31 +77084,31 @@
   "ptm": 0.53,
   "flcc_223": 0.5,
   "target_sub": "VPS45",
-  "iLIS_best": 0.2153,
-  "iLIS_avg": 0.2153,
-  "ipTM_best": 0.5,
-  "ipTM_avg": 0.5,
+  "iLIS_best": 0.1474,
+  "iLIS_avg": 0.1385,
+  "ipTM_best": 0.66,
+  "ipTM_avg": 0.652,
   "conn_total": 4,
   "connections": [
    {
     "a": "TLG2",
     "b": "VAM3",
-    "iLIS_best": 0.13
+    "iLIS_best": 0.144
    },
    {
     "a": "TLG2",
     "b": "VPS45",
-    "iLIS_best": 0.394
+    "iLIS_best": 0.399
    },
    {
     "a": "TLG2",
     "b": "VTI1",
-    "iLIS_best": 0.172
+    "iLIS_best": 0.174
    },
    {
     "a": "VAM3",
     "b": "VTI1",
-    "iLIS_best": 0.165
+    "iLIS_best": 0.174
    }
   ],
   "chain_genes": {
@@ -77218,21 +77273,21 @@
   "ptm": 0.39,
   "flcc_223": 1.0,
   "target_sub": "YKT6",
-  "iLIS_best": 0.4282,
-  "iLIS_avg": 0.4282,
-  "ipTM_best": 0.43,
-  "ipTM_avg": 0.43,
+  "iLIS_best": 0.4283,
+  "iLIS_avg": 0.4226,
+  "ipTM_best": 0.45,
+  "ipTM_avg": 0.44,
   "conn_total": 6,
   "connections": [
    {
     "a": "TLG2",
     "b": "VAM3",
-    "iLIS_best": 0.475
+    "iLIS_best": 0.492
    },
    {
     "a": "TLG2",
     "b": "VTI1",
-    "iLIS_best": 0.419
+    "iLIS_best": 0.421
    },
    {
     "a": "TLG2",
@@ -77402,9 +77457,9 @@
   ],
   "n": 4,
   "verdict": "predicted",
-  "best_model": 0,
+  "best_model": 3,
   "has_PAE": true,
-  "iLIS": 0.5176,
+  "iLIS": 0.5192,
   "conn": {
    "struct_verdict": "SUCCESS",
    "n_chains": 4
@@ -77416,41 +77471,41 @@
   "ptm": 0.58,
   "flcc_223": 1.0,
   "target_sub": "YKT6",
-  "iLIS_best": 0.5176,
-  "iLIS_avg": 0.5176,
-  "ipTM_best": 0.64,
-  "ipTM_avg": 0.64,
+  "iLIS_best": 0.5192,
+  "iLIS_avg": 0.5166,
+  "ipTM_best": 0.63,
+  "ipTM_avg": 0.624,
   "conn_total": 6,
   "connections": [
    {
     "a": "VAM3",
     "b": "VAM7",
-    "iLIS_best": 0.464
+    "iLIS_best": 0.476
    },
    {
     "a": "VAM3",
     "b": "VTI1",
-    "iLIS_best": 0.598
+    "iLIS_best": 0.603
    },
    {
     "a": "VAM3",
     "b": "YKT6",
-    "iLIS_best": 0.524
+    "iLIS_best": 0.529
    },
    {
     "a": "VAM7",
     "b": "VTI1",
-    "iLIS_best": 0.513
+    "iLIS_best": 0.521
    },
    {
     "a": "VAM7",
     "b": "YKT6",
-    "iLIS_best": 0.489
+    "iLIS_best": 0.492
    },
    {
     "a": "VTI1",
     "b": "YKT6",
-    "iLIS_best": 0.516
+    "iLIS_best": 0.521
    }
   ],
   "chain_genes": {

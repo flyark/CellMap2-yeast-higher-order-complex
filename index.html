@@ -125,7 +125,7 @@ a{color:var(--brand)}
 <div class="wrap">
   <div class="hero">
     <h1>CellMap 2.0 Yeast Higher-Order Complex Catalog</h1>
-    <p class="sub">AlphaFold 3 predictions (3&ndash;8 chains) for candidate higher-order assemblies grown from the <em>S. cerevisiae</em> CellMap 2.0 pairwise interactome. The <strong>264</strong> assemblies listed here formed one fully connected structure with no atomic clashes. <strong>Connections</strong>: chain pairs forming an interface in the AlphaFold 3 fold (iLIS &ge; 0.10). <strong>PDB</strong>: the experimental RCSB structure holding the most subunits (at least 2); <em>partial</em> marks entries holding under 60% of subunits or inside a much larger assembly.</p>
+    <p class="sub">AlphaFold 3 predictions (3&ndash;8 chains) for candidate higher-order assemblies grown from the <em>S. cerevisiae</em> CellMap 2.0 pairwise interactome. The <strong>264</strong> assemblies listed here formed one fully connected structure with no atomic clashes. <strong>Connections</strong>: chain pairs forming an interface in the AlphaFold 3 fold (iLIS &ge; 0.10 in at least one of the 5 models). <strong>PDB</strong>: the experimental RCSB structure holding the most subunits (at least 2); <em>partial</em> marks entries holding under 60% of subunits or inside a much larger assembly.</p>
   </div>
 
   <div class="bar">
@@ -147,7 +147,7 @@ a{color:var(--brand)}
       <strong>PDB size</strong> &mdash; distinct proteins in the PDB entry (RNA and DNA excluded).<br>
       <strong>Not in PDB</strong> &mdash; subunits of this complex absent from that PDB entry.<br>
       <strong>Network Explorer</strong> &mdash; complete 3-level nested Leiden interactome across all 121,648 scored pairs (5,524 proteins, 21,137 predicted PPIs, 29 SGD GO-enriched biological theme clusters, cLIP-View interface clustering, and AlphaFold 3 complex overlays).<br>
-      <strong>Structure</strong> &mdash; opens in <a href="https://flyark.github.io/LIVIA" target="_blank" rel="noopener">LIVIA</a> with 3D model coordinates, per-pair iLIS scores, and PAE maps.<br>
+      <strong>Structure</strong> &mdash; opens in <a href="https://flyark.github.io/LIVIA" target="_blank" rel="noopener">LIVIA</a> with all 5 ranked models, per-model scores, and PAE maps.<br>
       <a href="data/cluster_available.json" download>Download full manifest (JSON)</a> &middot;
       <a href="https://github.com/flyark/CellMap2-yeast-higher-order-complex" target="_blank" rel="noopener">Catalog source</a> &middot;
       <a href="https://github.com/flyark/CellMap2-yeast-cluster-structures" target="_blank" rel="noopener">Structure bundles</a>
@@ -245,7 +245,7 @@ function isCrossCluster(members, geneCluster){
 }
 
 Promise.all([
-  fetch('data/cluster_available.json?v=9').then(r=>r.json()),
+  fetch('data/cluster_available.json?v=10').then(r=>r.json()),
   fetch('data/gene_to_cluster.json?v=1').then(r=>r.json()),
 ]).then(([data, geneCluster])=>{
   ROWS = Object.entries(data)
